@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: hilbert-grundlagen-1899
+scan: {provider: internet-archive, provider_id: "grundlagendergeo00hilb", sha256: aaa12504cd167b17e2837a1c849c8178889449f5c8ee02eee8127cfef0758892}
