@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: David Hilbert, Grundlagen der Geometrie, Leipzig, Teubner, 1899. -->
+<!-- Catalog record: books/hilbert-grundlagen-1899.yml.  Scan: internet-archive grundlagendergeo00hilb. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-hilbert-grundlagen-1899">
+        <title>Grundlagen der Geometrie</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>David Hilbert</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Einleitung, printed pages 3 -->
+            <xi:include href="entries/einleitung.ptx"/>
+            <!-- Original: Inhalt, printed pages 91-92 -->
+            <xi:include href="entries/inhalt.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Die fünf Axiomgruppen, printed pages 6-7 -->
+        <xi:include href="entries/kap1.ptx"/>
+        <!-- Original: II. Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome, printed pages 19-26 -->
+        <xi:include href="entries/kap2.ptx"/>
+        <!-- Original: III. Die Lehre von den Proportionen, printed pages 26-39 -->
+        <xi:include href="entries/kap3.ptx"/>
+        <!-- Original: IV. Die Lehre von den Flächeninhalten in der Ebene, printed pages 40-49 -->
+        <xi:include href="entries/kap4.ptx"/>
+        <!-- Original: V. Der Desarguessche Satz, printed pages 49-71 -->
+        <xi:include href="entries/kap5.ptx"/>
+        <!-- Original: VI. Der Pascalsche Satz, printed pages 71-77 -->
+        <xi:include href="entries/kap6.ptx"/>
+        <!-- Original: VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V, printed pages 78-88 -->
+        <xi:include href="entries/kap7.ptx"/>
+
+        <backmatter>
+            <!-- Original: Schlusswort, printed pages 89-90 -->
+            <xi:include href="entries/schlusswort.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
