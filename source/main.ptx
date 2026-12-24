@@ -15,12 +15,14 @@
         <title>Grundlagen der Geometrie</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>David Hilbert</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Einleitung, printed pages 3 -->
             <xi:include href="entries/einleitung.ptx"/>
             <!-- Original: Inhalt, printed pages 91-92 -->
