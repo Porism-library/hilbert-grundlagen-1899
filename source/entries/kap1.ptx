@@ -2,7 +2,924 @@
 <!-- Original: I. Die fünf Axiomgruppen -->
 <chapter xml:id="kap1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die fünf Axiomgruppen</title>
-    <p>
-        Not yet transcribed (printed pages 6-7).
-    </p>
+    <!-- page [4] (PDF 10) -->
+    <!-- Original: Kapitel I. Die fünf Axiomgruppen. -->
+    <!-- Letterspaced (gesperrt) words are marked em, like the italic ones. -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="kap1-sec-1">
+        <title>Die Elemente der Geometrie und die fünf Axiomgruppen</title>
+
+        <p>
+            <em>Erklärung.</em> Wir denken drei verschiedene Systeme von Dingen: die Dinge des <em>ersten</em> Systems nennen wir <em>Punkte</em> und bezeichnen sie mit <m>A, B, C, \ldots</m>; die Dinge des <em>zweiten</em> Systems nennen wir <em>Gerade</em> und bezeichnen sie mit <m>a, b, c, \ldots</m>; die Dinge des <em>dritten</em> Systems nennen wir <em>Ebenen</em> und bezeichnen sie mit <m>\alpha, \beta, \gamma, \ldots</m>; die Punkte heissen auch die <em>Elemente der linearen Geometrie</em>, die Punkte und Geraden heissen die <em>Elemente der ebenen Geometrie</em> und die Punkte, Geraden und Ebenen heissen die <em>Elemente der räumlichen Geometrie</em> oder <em>des Raumes</em>.
+        </p>
+        <p>
+            Wir denken die Punkte, Geraden, Ebenen in gewissen gegenseitigen Beziehungen und bezeichnen diese Beziehungen durch Worte wie <q><em>liegen</em></q>, <q><em>zwischen</em></q>, <q><em>parallel</em></q>, <q><em>congruent</em></q>, <q><em>stetig</em></q>; die genaue und vollständige Beschreibung dieser Beziehungen erfolgt durch die <em>Axiome der Geometrie</em>.
+        </p>
+        <p>
+            Die Axiome der Geometrie gliedern sich in fünf Gruppen; jede einzelne dieser Gruppen drückt gewisse zusammengehörige Grundthatsachen unserer Anschauung aus. Wir benennen diese Gruppen von Axiomen in folgender Weise:
+            <dl width="narrow">
+                <li>
+                    <title>I 1<mdash/>7.</title>
+                    <p>Axiome der <em>Verknüpfung</em>,</p>
+                </li>
+                <li>
+                    <title>II 1<mdash/>5.</title>
+                    <p>Axiome der <em>Anordnung</em>,</p>
+                </li>
+                <li>
+                    <title>III.</title>
+                    <p>Axiom der <em>Parallelen</em> (<em>Euklidisches</em> Axiom),</p>
+                </li>
+                <li>
+                    <title>IV 1<mdash/>6.</title>
+                    <p>Axiome der <em>Congruenz</em>,</p>
+                </li>
+                <li>
+                    <title>V.</title>
+                    <p>Axiom der <em>Stetigkeit</em> (<em>Archimedisches</em> Axiom).</p>
+                </li>
+            </dl>
+        </p>
+    </section>
+
+    <!-- page 5 (PDF 11) -->
+    <!-- Original: § 2. -->
+    <section xml:id="kap1-sec-2">
+        <title>Die Axiomgruppe I: Axiome der Verknüpfung</title>
+
+        <p>
+            Die Axiome dieser Gruppe stellen zwischen den oben erklärten Begriffen Punkte, Geraden und Ebenen eine <em>Verknüpfung</em> her und lauten wie folgt:
+        </p>
+
+        <!-- Original: I 1. -->
+        <axiom xml:id="kap1-axiom-I1">
+            <title>I 1</title>
+            <statement>
+                <p>
+                    Zwei von einander verschiedene Punkte <m>A</m>, <m>B</m> bestimmen stets eine Gerade <m>a</m>; wir setzen <m>AB = a</m> oder <m>BA = a</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            Statt <q><em>bestimmen</em></q> werden wir auch andere Wendungen brauchen, z. B. <m>A</m> <q><em>liegt auf</em></q> <m>a</m>, <m>A</m> <q><em>ist ein Punkt von</em></q> <m>a</m>, <m>a</m> <q><em>geht durch</em></q> <m>A</m> <q><em>und durch</em></q> <m>B</m>, <m>a</m> <q><em>verbindet</em></q> <m>A</m> <q><em>und</em></q> oder <q><em>mit</em></q> <m>B</m> u. s. w. Wenn <m>A</m> auf <m>a</m> und ausserdem auf einer anderen Geraden <m>b</m> liegt, so gebrauchen wir auch die Wendung: <q><em>die Geraden</em></q> <m>a</m> <q><em>und</em></q> <m>b</m> <q><em>haben den Punkt <m>A</m> gemein</em></q> u. s. w.
+        </p>
+
+        <!-- Original: I 2. -->
+        <axiom xml:id="kap1-axiom-I2">
+            <title>I 2</title>
+            <statement>
+                <p>
+                    Irgend zwei von einander verschiedene Punkte einer Geraden bestimmen diese Gerade; d. h. wenn <m>AB = a</m> und <m>AC = a</m>, und <m>B \neq C</m>, so ist auch <m>BC = a</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: I 3. -->
+        <axiom xml:id="kap1-axiom-I3">
+            <title>I 3</title>
+            <statement>
+                <p>
+                    Drei nicht auf ein und derselben Geraden liegende Punkte <m>A, B, C</m> bestimmen stets eine Ebene <m>\alpha</m>; wir setzen <m>ABC = \alpha</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            Wir gebrauchen auch die Wendungen: <m>A, B, C</m> <q><em>liegen in</em></q> <m>\alpha</m>; <m>A, B, C</m> <q><em>sind Punkte von</em></q> <m>\alpha</m> u. s. w.
+        </p>
+
+        <!-- Original: I 4. -->
+        <axiom xml:id="kap1-axiom-I4">
+            <title>I 4</title>
+            <statement>
+                <p>
+                    Irgend drei Punkte <m>A, B, C</m> einer Ebene <m>\alpha</m>, die nicht auf ein und derselben Geraden liegen, bestimmen diese Ebene <m>\alpha</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: I 5. -->
+        <axiom xml:id="kap1-axiom-I5">
+            <title>I 5</title>
+            <statement>
+                <p>
+                    Wenn zwei Punkte <m>A</m>, <m>B</m> einer Geraden <m>a</m> in einer Ebene <m>\alpha</m> liegen, so liegt jeder Punkt von <m>a</m> in <m>\alpha</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            In diesem Falle sagen wir: <em>die Gerade <m>a</m> liegt in der Ebene <m>\alpha</m></em> u. s. w.
+        </p>
+
+        <!-- Original: I 6. -->
+        <axiom xml:id="kap1-axiom-I6">
+            <title>I 6</title>
+            <statement>
+                <p>
+                    Wenn zwei Ebenen <m>\alpha</m>, <m>\beta</m> einen Punkt <m>A</m> gemein haben, so haben sie wenigstens noch einen weiteren Punkt <m>B</m> gemein.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: I 7. -->
+        <axiom xml:id="kap1-axiom-I7">
+            <title>I 7</title>
+            <statement>
+                <p>
+                    Auf jeder Geraden giebt es wenigstens zwei Punkte, in jeder Ebene wenigstens drei nicht auf einer Geraden gelegene Punkte und im Raum giebt es wenigstens vier nicht in einer Ebene gelegene Punkte.
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            Die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref> enthalten nur Aussagen über die Punkte und Geraden, d. h. über die Elemente der ebenen Geometrie und mögen daher die <em>ebenen Axiome der Gruppe</em> I heissen, zum Unterschied von den Axiomen <xref ref="kap1-axiom-I3" text="custom">I 3<mdash/>7</xref>, die ich kurz als die <em>räumlichen Axiome</em> bezeichne.
+        </p>
+        <p>
+            Von den Sätzen, die aus den Axiomen <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>7</xref> folgen, erwähne ich nur diese beiden:
+        </p>
+
+        <!-- page 6 (PDF 12) -->
+        <!-- Original: Satz 1. -->
+        <theorem xml:id="kap1-satz-1">
+            <statement>
+                <p>
+                    Zwei Geraden einer Ebene haben einen oder keinen Punkt gemein; zwei Ebenen haben keinen Punkt oder eine Gerade gemein; eine Ebene und eine nicht in ihr liegende Gerade haben keinen oder einen Punkt gemein.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Satz 2. -->
+        <theorem xml:id="kap1-satz-2">
+            <statement>
+                <p>
+                    Durch eine Gerade und einen nicht auf ihr liegenden Punkt, so wie auch durch zwei verschiedene Geraden mit einem gemeinsamen Punkt giebt es stets eine und nur eine Ebene.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="kap1-sec-3">
+        <title>Die Axiomgruppe II: Axiome der Anordnung</title>
+
+        <p>
+            <!-- The footnote mark 1) is printed on the section title; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Die Axiome dieser Gruppe<!-- Original: footnote 1), PDF 12 --><fn xml:id="kap1-fn-pasch">Diese Axiome hat zuerst <em>M. Pasch</em> in seinen <pubtitle>Vorlesungen über neuere Geometrie</pubtitle>, Leipzig 1882, ausführlich untersucht. Insbesondere rührt das Axiom <xref ref="kap1-axiom-II5" text="custom">II 5</xref> von <em>M. Pasch</em> her.</fn> definiren den Begriff <q>zwischen</q> und ermöglichen auf Grund dieses Begriffes die <em>Anordnung</em> der Punkte auf einer Geraden, in einer Ebene und im Raume.
+        </p>
+        <p>
+            <em>Erklärung.</em> Die Punkte einer Geraden stehen in gewissen Beziehungen zu einander, zu deren Beschreibung uns insbesondere das Wort <q><em>zwischen</em></q> dient.
+        </p>
+
+        <!-- Original: II 1. -->
+        <axiom xml:id="kap1-axiom-II1">
+            <title>II 1</title>
+            <statement>
+                <p>
+                    Wenn <m>A, B, C</m> Punkte einer Geraden sind, und <m>B</m> zwischen <m>A</m> und <m>C</m> liegt, so liegt <m>B</m> auch zwischen <m>C</m> und <m>A</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: Fig. 1. (set beside II 1) -->
+        <figure xml:id="kap1-fig-1">
+            <caption/>
+            <image source="kap1-figure-1" width="61%">
+                <shortdescription>Eine waagrechte Gerade mit drei markierten Punkten A, B, C von links nach rechts.</shortdescription>
+            </image>
+        </figure>
+
+        <!-- Original: II 2. -->
+        <axiom xml:id="kap1-axiom-II2">
+            <title>II 2</title>
+            <statement>
+                <p>
+                    Wenn <m>A</m> und <m>C</m> zwei Punkte einer Geraden sind, so giebt es stets wenigstens einen Punkt <m>B</m>, der zwischen <m>A</m> und <m>C</m> liegt und wenigstens einen Punkt <m>D</m>, so dass <m>C</m> zwischen <m>A</m> und <m>D</m> liegt.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: Fig. 2. (set beside II 2) -->
+        <figure xml:id="kap1-fig-2">
+            <caption/>
+            <image source="kap1-figure-2" width="64%">
+                <shortdescription>Eine waagrechte Gerade mit vier markierten Punkten A, B, C, D von links nach rechts.</shortdescription>
+            </image>
+        </figure>
+
+        <!-- Original: II 3. -->
+        <axiom xml:id="kap1-axiom-II3">
+            <title>II 3</title>
+            <statement>
+                <p>
+                    Unter irgend drei Punkten einer Geraden giebt es stets einen und nur einen, der zwischen den beiden andern liegt.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: II 4. -->
+        <axiom xml:id="kap1-axiom-II4">
+            <title>II 4</title>
+            <statement>
+                <p>
+                    Irgend vier Punkte <m>A, B, C, D</m> einer Geraden können stets so angeordnet werden, dass <m>B</m> zwischen <m>A</m> und <m>C</m> und auch zwischen <m>A</m> und <m>D</m> und ferner <m>C</m> zwischen <m>A</m> und <m>D</m> und auch zwischen <m>B</m> und <m>D</m> liegt.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: Definition. (run-in, letterspaced) -->
+        <definition xml:id="kap1-def-strecke">
+            <statement>
+                <p>
+                    Das System zweier Punkte <m>A</m> und <m>B</m>, die auf einer Geraden <m>a</m> liegen, nennen wir eine <em>Strecke</em> und bezeichnen dieselbe mit <m>AB</m> oder <m>BA</m>. Die Punkte zwischen <m>A</m> und <m>B</m> heissen Punkte der Strecke <m>AB</m> oder auch <em>innerhalb</em> der Strecke <m>AB</m> gelegen;
+                    <!-- page 7 (PDF 13) -->
+                    alle übrigen Punkte der Geraden <m>a</m> heissen <em>ausserhalb</em> der Strecke <m>AB</m> gelegen. Die Punkte <m>A</m>, <m>B</m> heissen <em>Endpunkte</em> der Strecke <m>AB</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: II 5. -->
+        <axiom xml:id="kap1-axiom-II5">
+            <title>II 5</title>
+            <statement>
+                <p>
+                    Es seien <m>A, B, C</m> drei nicht in gerader Linie gelegene Punkte und <m>a</m> eine Gerade in der Ebene <m>ABC</m>, die keinen der Punkte <m>A, B, C</m> trifft: wenn dann die Gerade <m>a</m> durch einen Punkt innerhalb der Strecke <m>AB</m> geht, so geht sie stets entweder durch einen Punkt der Strecke <m>BC</m> oder durch einen Punkt der Strecke <m>AC</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: Fig. 3. (set beside II 5) -->
+        <figure xml:id="kap1-fig-3">
+            <caption/>
+            <image source="kap1-figure-3" width="44%">
+                <description>
+                    <p>Ein Dreieck mit den Ecken <m>A</m> (links), <m>B</m> (rechts) und <m>C</m> (oben). Eine Gerade <m>a</m>, deren Bezeichnung in Schreibschrift unten steht, läuft schräg von unten nach oben durch das Dreieck: sie schneidet die Seite <m>AB</m> und die Seite <m>BC</m> und trifft keine der Ecken.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Die Axiome <xref ref="kap1-axiom-II1" text="custom">II 1<mdash/>4</xref> enthalten nur Aussagen über die Punkte auf einer Geraden und mögen daher die <em>linearen Axiome der Gruppe</em> II heissen; das Axiom <xref ref="kap1-axiom-II5" text="custom">II 5</xref> enthält eine Aussage über die Elemente der ebenen Geometrie und heisse daher das <em>ebene Axiom der Gruppe</em> II.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="kap1-sec-4">
+        <title>Folgerungen aus den Axiomen der Verknüpfung und der Anordnung</title>
+
+        <p>
+            Zunächst leiten wir aus den linearen Axiomen <xref ref="kap1-axiom-II1" text="custom">II 1<mdash/>4</xref> ohne Mühe folgende Sätze ab:
+        </p>
+
+        <!-- Original: Satz 3. -->
+        <theorem xml:id="kap1-satz-3">
+            <statement>
+                <p>
+                    Zwischen irgend zwei Punkten einer Geraden giebt es stets unbegrenzt viele Punkte.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Satz 4. -->
+        <theorem xml:id="kap1-satz-4">
+            <statement>
+                <p>
+                    Sind irgend eine endliche Anzahl von Punkten einer Geraden gegeben, so lassen sich dieselben stets in einer Reihe <m>A, B, C, D, E, \ldots, K</m> anordnen, sodass <m>B</m> zwischen <m>A</m> einerseits und <m>C, D, E, \ldots, K</m> andererseits, ferner <m>C</m> zwischen <m>A, B</m> einerseits und <m>D, E, \ldots, K</m> andererseits, sodann <m>D</m> zwischen <m>A, B, C</m> einerseits und <m>E, \ldots, K</m> andererseits u. s. w. liegt. Ausser dieser Anordnung giebt es nur noch die umgekehrte Anordnung <m>K, \ldots, E, D, C, B, A</m>, die von der nämlichen Beschaffenheit ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 4. (set inside the statement of Satz 4) -->
+        <figure xml:id="kap1-fig-4">
+            <caption/>
+            <image source="kap1-figure-4" width="80%">
+                <shortdescription>Eine waagrechte Gerade mit den Punkten A, B, C, D, E und weiter rechts K, in dieser Reihenfolge.</shortdescription>
+            </image>
+        </figure>
+
+        <!-- Original: Satz 5. -->
+        <theorem xml:id="kap1-satz-5">
+            <statement>
+                <p>
+                    Jede Gerade <m>a</m>, welche in einer Ebene <m>\alpha</m> liegt, trennt die übrigen Punkte dieser Ebene <m>\alpha</m> in zwei Gebiete, von folgender
+                    <!-- page 8 (PDF 14) -->
+                    Beschaffenheit: ein jeder Punkt <m>A</m> des einen Gebietes bestimmt mit jedem Punkt <m>B</m> des anderen Gebietes eine Strecke <m>AB</m>, innerhalb derer ein Punkt der Geraden <m>a</m> liegt; dagegen bestimmen irgend zwei Punkte <m>A</m> und <m>A'</m> ein und desselben Gebietes eine Strecke <m>AA'</m>, welche keinen Punkt von <m>a</m> enthält.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 5. (set beside Satz 5) -->
+        <figure xml:id="kap1-fig-5">
+            <caption/>
+            <image source="kap1-figure-5" width="59%">
+                <description>
+                    <p>Eine waagrechte Gerade <m>a</m>. Oberhalb liegen die Punkte <m>A</m> und <m>A'</m>, durch eine Strecke verbunden, die <m>a</m> nicht trifft; von <m>A</m> führt eine zweite Strecke zum Punkt <m>B</m> unterhalb der Geraden und schneidet dabei <m>a</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            <em>Erklärung.</em> Es seien <m>A, A', O, B</m> vier Punkte einer Geraden <m>a</m>, so dass <m>O</m> zwischen <m>A</m> und <m>B</m>, aber nicht zwischen <m>A</m> und <m>A'</m> liegt; dann sagen wir: die Punkte <m>A, A'</m> liegen <em>in der Geraden <m>a</m> auf ein und derselben Seite vom Punkte <m>O</m></em>, und die Punkte <m>A, B</m> liegen <em>in der Geraden <m>a</m> auf verschiedenen Seiten vom Punkte <m>O</m></em>. Die sämtlichen auf ein und derselben Seite von <m>O</m> gelegenen Punkte der Geraden <m>a</m> heissen auch ein von <m>O</m> ausgehender <em>Halbstrahl</em>; somit trennt jeder Punkt einer Geraden diese in zwei Halbstrahlen.
+        </p>
+
+        <!-- Original: Fig. 6. (set beside the Erklärung above) -->
+        <figure xml:id="kap1-fig-6">
+            <caption/>
+            <image source="kap1-figure-6" width="63%">
+                <shortdescription>Eine waagrechte Gerade mit den Punkten A, A', O, B von links nach rechts.</shortdescription>
+            </image>
+        </figure>
+
+        <p>
+            Indem wir die Bezeichnungen des Satzes <xref ref="kap1-satz-5" text="custom">5</xref> benutzen, sagen wir: die Punkte <m>A, A'</m> liegen <em>in der Ebene <m>\alpha</m> auf ein und derselben Seite von der Geraden <m>a</m></em> und die Punkte <m>A, B</m> liegen <em>in der Ebene <m>\alpha</m> auf verschiedenen Seiten von der Geraden <m>a</m></em>.
+        </p>
+
+        <!-- Original: Definition. (run-in, letterspaced) -->
+        <definition xml:id="kap1-def-streckenzug">
+            <statement>
+                <p>
+                    Ein System von Strecken <m>AB, BC, CD, \ldots, KL</m> heisst ein <em>Streckenzug</em>, der die Punkte <m>A</m> und <m>L</m> miteinander verbindet; dieser Streckenzug wird auch kurz mit <m>ABCD \ldots KL</m> bezeichnet. Die Punkte innerhalb der Strecken <m>AB, BC, CD, .. KL</m>, sowie die Punkte <m>A, B, C, D, \ldots, K, L</m> heissen insgesamt die <em>Punkte des Streckenzuges</em>. Fällt insbesondere der Punkt <m>L</m> mit dem Punkt <m>A</m> zusammen, so wird der Streckenzug ein <em>Polygon</em> genannt und als Polygon <m>ABCD \ldots K</m> bezeichnet. Die Strecken <m>AB, BC, CD, \ldots, KA</m> heissen auch die <em>Seiten des Polygons</em>. Die Punkte <m>A, B, C, D, \ldots, K</m> heissen die <em>Ecken des Polygons</em>. Polygone mit <m>3, 4, \ldots, n</m> Ecken heissen bez. <em>Dreiecke</em>, <em>Vierecke</em>, <m>\ldots</m>, <em><m>n</m>-Ecke</em>.
+                    <!-- "CD, .. KL": two dots, no comma before KL, as printed (PDF 14). -->
+                </p>
+                <p>
+                    <!-- "verbindet" and "einander" in this definition: the page shows "verbindct", "cinander", an e whose bar did not print. -->
+                    Wenn die Ecken eines Polygons sämtlich von einander verschieden sind und keine Ecke des Polygons in eine Seite fällt und endlich irgend zwei Seiten eines Polygons keinen Punkt mit einander gemein haben, so heisst das Polygon <em>einfach</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 9 (PDF 15) -->
+        <!-- On PDF 15 the scan shows the letter c as e in many words ("einfaehe", "Eeken", "Streeke", "Besehaffenheit", "vereinfaeht", ...), while other c's on the page are normal; read as c throughout. -->
+        <p>
+            Mit Zuhülfenahme des Satzes <xref ref="kap1-satz-5" text="custom">5</xref> gelangen wir jetzt ohne erhebliche Schwierigkeit zu folgenden Sätzen:
+        </p>
+
+        <!-- Original: Satz 6. -->
+        <theorem xml:id="kap1-satz-6">
+            <statement>
+                <p>
+                    Ein jedes einfache Polygon, dessen Ecken sämtlich in einer Ebene <m>\alpha</m> liegen, trennt die Punkte dieser Ebene <m>\alpha</m>, die nicht dem Streckenzuge des Polygons angehören, in zwei Gebiete, ein Inneres und ein Aeusseres, von folgender Beschaffenheit: ist <m>A</m> ein Punkt des Inneren (<em>innerer Punkt</em>) und <m>B</m> ein Punkt des Aeusseren (<em>äusserer Punkt</em>), so hat jeder Streckenzug, der <m>A</m> mit <m>B</m> verbindet, mindestens einen Punkt mit dem Polygon gemein; sind dagegen <m>A, A'</m> zwei Punkte des Inneren und <m>B, B'</m> zwei Punkte des Aeusseren, so giebt es stets Streckenzüge, die <m>A</m> mit <m>A'</m> und <m>B</m> mit <m>B'</m> verbinden und keinen Punkt mit dem Polygon gemein haben. Es giebt Gerade in <m>\alpha</m>, die ganz im Aeusseren des Polygons verlaufen, dagegen keine solche Gerade, die ganz im Inneren des Polygons verläuft.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 7. (set beside Satz 6) -->
+        <figure xml:id="kap1-fig-7">
+            <caption/>
+            <image source="kap1-figure-7" width="57%">
+                <description>
+                    <p>Ein einfaches, nicht konvexes Polygon mit einer tiefen, spitzen Einbuchtung. Der Punkt <m>A</m> liegt im Inneren nahe der Einbuchtung, <m>A'</m> im Inneren weiter rechts; ein Streckenzug verbindet <m>A</m> mit <m>A'</m>, ohne das Polygon zu treffen. Der Punkt <m>B</m> liegt links aussen, <m>B'</m> rechts aussen; ein Streckenzug, der aussen um das Polygon herumführt, verbindet <m>B</m> mit <m>B'</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Satz 7. -->
+        <theorem xml:id="kap1-satz-7">
+            <statement>
+                <p>
+                    Jede Ebene <m>\alpha</m> trennt die übrigen Punkte des Raumes in zwei Gebiete von folgender Beschaffenheit: jeder Punkt <m>A</m> des einen Gebietes bestimmt mit jedem Punkt <m>B</m> des andern Gebietes eine Strecke <m>AB</m>, innerhalb derer ein Punkt von <m>\alpha</m> liegt; dagegen bestimmen irgend zwei Punkte <m>A</m> und <m>A'</m> eines und desselben Gebietes stets eine Strecke <m>AA'</m>, die keinen Punkt von <m>\alpha</m> enthält.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Erklärung.</em> Indem wir die Bezeichnungen dieses Satzes <xref ref="kap1-satz-7" text="custom">7</xref> benutzen, sagen wir: die Punkte <m>A, A'</m> liegen im Raume <em>auf ein und derselben Seite von der Ebene <m>\alpha</m></em> und die Punkte <m>A, B</m> liegen im Raume <em>auf verschiedenen Seiten von der Ebene <m>\alpha</m></em>.
+        </p>
+        <p>
+            Der Satz <xref ref="kap1-satz-7" text="custom">7</xref> bringt die wichtigsten Thatsachen betreffs der Anordnung der Elemente im <em>Raume</em> zum Ausdruck; diese Thatsachen sind daher lediglich Folgerungen aus den bisher behandelten Axiomen und es bedurfte in der Gruppe II keines neuen <em>räumlichen</em> Axioms.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="kap1-sec-5">
+        <title>Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)</title>
+
+        <p>
+            Die Einführung dieses Axioms <em>vereinfacht</em> die Grundlagen und <em>erleichtert</em> den Aufbau der Geometrie in erheblichem Masse; wir sprechen dasselbe wie folgt aus:
+        </p>
+
+        <!-- page 10 (PDF 16) -->
+        <!-- Original: III. -->
+        <axiom xml:id="kap1-axiom-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    In einer Ebene <m>\alpha</m> lässt sich durch einen Punkt <m>A</m> ausserhalb einer Geraden <m>a</m> stets eine und nur eine Gerade ziehen, welche jene Gerade <m>a</m> nicht schneidet; dieselbe heisst die Parallele zu <m>a</m> durch den Punkt <m>A</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            Diese Fassung des Parallelenaxioms enthält zwei Aussagen; nach der <em>ersteren</em> giebt es in der Ebene <m>\alpha</m> durch <m>A</m> stets eine Gerade, die <m>a</m> nicht trifft, und <em>zweitens</em> wird ausgesprochen, dass keine andere solche Gerade möglich ist.
+        </p>
+        <p>
+            Die zweite Aussage unseres Axioms ist die wesentliche; sie nimmt auch folgende Fassung an:
+        </p>
+
+        <!-- Original: Satz 8. -->
+        <theorem xml:id="kap1-satz-8">
+            <statement>
+                <p>
+                    Wenn zwei Geraden <m>a</m>, <m>b</m> in einer Ebene eine dritte Gerade <m>c</m> derselben Ebene nicht treffen, so treffen sie sich auch einander nicht.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <!-- "würden", "dieser": the page shows "würdcn", "diescr" (an e whose bar did not print). -->
+            In der That hätten <m>a</m>, <m>b</m> einen Punkt <m>A</m> gemein, so würden durch <m>A</m> in derselben Ebene die beiden Geraden <m>a</m>, <m>b</m> möglich sein, die <m>c</m> nicht treffen; dieser Umstand widerspräche der zweiten Aussage des Parallelenaxioms in unserer ursprünglichen Fassung. Auch folgt umgekehrt aus Satz <xref ref="kap1-satz-8" text="custom">8</xref> die zweite Aussage des Parallelenaxioms in unserer ursprünglichen Fassung.
+        </p>
+        <p>
+            Das Parallelenaxiom <xref ref="kap1-axiom-III" text="custom">III</xref> ist ein <em>ebenes Axiom</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="kap1-sec-6">
+        <title>Die Axiomgruppe IV: Axiome der Congruenz</title>
+
+        <p>
+            <!-- "Die": the page shows "Dic" (an e whose bar did not print); likewise "Strecke", "werden" below show "Strccke", "werdcn". -->
+            Die Axiome dieser Gruppe definieren den Begriff der Congruenz oder der Bewegung.
+        </p>
+        <p>
+            <em>Erklärung.</em> Die Strecken stehen in gewissen Beziehungen zu einander, zu deren Beschreibung uns insbesondere das Wort <q><em>congruent</em></q> dient.
+        </p>
+
+        <!-- Original: IV 1. -->
+        <axiom xml:id="kap1-axiom-IV1">
+            <title>IV 1</title>
+            <statement>
+                <p>
+                    Wenn <m>A</m>, <m>B</m> zwei Punkte auf einer Geraden <m>a</m> und ferner <m>A'</m> ein Punkt auf derselben oder einer anderen Geraden <m>a'</m> ist, so kann man auf einer gegebenen Seite der Geraden <m>a'</m> von <m>A'</m> stets <em>einen und nur einen</em> Punkt <m>B'</m> finden, so dass die Strecke <m>AB</m> (oder <m>BA</m>) der Strecke <m>A'B'</m> congruent ist, in Zeichen:
+                    <md>
+                        <mrow>AB \equiv A'B'.</mrow>
+                    </md>
+                    Jede Strecke ist sich selbst congruent, d. h. es ist stets:
+                    <md>
+                        <mrow>AB \equiv AB.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            Wir sagen auch kürzer, dass eine jede Strecke auf einer gegebenen Seite einer gegebenen Geraden von einem gegebenen Punkte in eindeutig bestimmter Weise <em>abgetragen</em> werden kann.
+        </p>
+
+        <!-- page 11 (PDF 17) -->
+        <!-- Original: IV 2. -->
+        <axiom xml:id="kap1-axiom-IV2">
+            <title>IV 2</title>
+            <statement>
+                <p>
+                    Wenn eine Strecke <m>AB</m> sowohl der Strecke <m>A'B'</m> als auch der Strecke <m>A''B''</m> congruent ist, so ist auch <m>A'B'</m> der Strecke <m>A''B''</m> congruent, d. h.: wenn <m>AB \equiv A'B'</m> und <m>AB \equiv A''B''</m>, so ist auch <m>A'B' \equiv A''B''</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: IV 3. -->
+        <axiom xml:id="kap1-axiom-IV3">
+            <title>IV 3</title>
+            <statement>
+                <p>
+                    Es seien <m>AB</m> und <m>BC</m> zwei Strecken ohne gemeinsame Punkte auf der Geraden <m>a</m> und ferner <m>A'B'</m> und <m>B'C'</m> zwei Strecken auf derselben oder einer anderen Geraden <m>a'</m> ebenfalls ohne gemeinsame Punkte; wenn dann <m>AB \equiv A'B'</m> und <m>BC \equiv B'C'</m> ist, so ist auch stets <m>AC \equiv A'C'</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: Fig. 8. (set inside the statement of IV 3) -->
+        <figure xml:id="kap1-fig-8">
+            <caption/>
+            <image source="kap1-figure-8" width="68%">
+                <shortdescription>Zwei parallele waagrechte Geraden a und a', auf der oberen die Punkte A, B, C, auf der unteren A', B', C'.</shortdescription>
+            </image>
+        </figure>
+
+        <!-- Original: Definition. (run-in, letterspaced) -->
+        <definition xml:id="kap1-def-winkel">
+            <statement>
+                <p>
+                    Es sei <m>\alpha</m> eine beliebige Ebene und <m>h</m>, <m>k</m> seien irgend zwei verschiedene von einem Punkte <m>O</m> ausgehende Halbstrahlen in <m>\alpha</m>, die <em>verschiedenen</em> Geraden angehören. Das System dieser beiden Halbstrahlen <m>h</m>, <m>k</m> nennen wir einen <em>Winkel</em> und bezeichnen denselben mit <m>\sphericalangle(h, k)</m> oder <m>\sphericalangle(k, h)</m>. Aus den Axiomen <xref ref="kap1-axiom-II1" text="custom">II 1<mdash/>5</xref> kann leicht geschlossen werden, dass die Halbstrahlen <m>h</m> und <m>k</m>, zusammengenommen mit dem Punkt <m>O</m> die übrigen Punkte der Ebene <m>\alpha</m> in zwei Gebiete von folgender Beschaffenheit teilen: Ist <m>A</m> ein Punkt des einen und <m>B</m> ein Punkt des anderen Gebietes, so geht jeder Streckenzug, der <m>A</m> mit <m>B</m> verbindet, entweder durch <m>O</m> oder hat mit <m>h</m> oder <m>k</m> wenigstens einen Punkt gemein; sind dagegen <m>A</m>, <m>A'</m> Punkte desselben Gebietes, so giebt es stets einen Streckenzug, der <m>A</m> mit <m>A'</m> verbindet und weder durch <m>O</m>, noch durch einen Punkt der Halbstrahlen <m>h</m>, <m>k</m> hindurchläuft. Eines dieser beiden Gebiete ist vor dem anderen ausgezeichnet, indem jede Strecke, die irgend zwei Punkte dieses ausgezeichneten Gebietes verbindet, stets ganz in demselben liegt; dieses ausgezeichnete Gebiet heisse das <em>Innere</em> des Winkels <m>(h, k)</m> zum Unterschiede von dem anderen Gebiete, welches das <em>Aeussere</em> des Winkels <m>(h, k)</m> genannt werden möge. Die Halbstrahlen <m>h</m>, <m>k</m> heissen <em>Schenkel</em> des Winkels und der Punkt <m>O</m> heisst der <em>Scheitel</em> des Winkels.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: IV 4. -->
+        <axiom xml:id="kap1-axiom-IV4">
+            <title>IV 4</title>
+            <statement>
+                <p>
+                    Es sei ein Winkel <m>\sphericalangle(h, k)</m> in einer Ebene <m>\alpha</m> und eine Gerade <m>a'</m> in einer Ebene <m>\alpha'</m>, sowie eine bestimmte Seite von <m>a'</m> auf <m>\alpha'</m> gegeben. Es bedeute <m>h'</m> einen Halbstrahl der Geraden <m>a'</m>, der vom Punkte <m>O'</m> ausgeht: dann giebt es in der Ebene <m>\alpha'</m> <em>einen und nur einen</em> Halbstrahl <m>k'</m>, so dass der Winkel <m>(h, k)</m> (oder <m>(k, h)</m>) congruent
+                    <!-- page 12 (PDF 18) -->
+                    dem Winkel <m>(h', k')</m> ist und zugleich alle inneren Punkte des Winkels <m>(h', k')</m> auf der gegebenen Seite von <m>a'</m> liegen, in Zeichen:
+                    <md>
+                        <mrow>\sphericalangle(h, k) \equiv \sphericalangle(h', k').</mrow>
+                    </md>
+                    Jeder Winkel ist sich selbst congruent, d. h. es ist stets
+                    <md>
+                        <mrow>\sphericalangle(h, k) \equiv \sphericalangle(h, k).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            Wir sagen auch kurz, dass ein jeder Winkel in einer gegebenen Ebene nach einer gegebenen Seite an einen gegebenen Halbstrahl auf eine eindeutig bestimmte Weise <em>abgetragen</em> werden kann.
+        </p>
+
+        <!-- Original: IV 5. -->
+        <axiom xml:id="kap1-axiom-IV5">
+            <title>IV 5</title>
+            <statement>
+                <p>
+                    Wenn ein Winkel <m>(h, k)</m> sowohl dem Winkel <m>(h', k')</m> als auch dem Winkel <m>(h'', k'')</m> congruent ist, so ist auch der Winkel <m>(h', k')</m> dem Winkel <m>(h'', k'')</m> congruent, d. h. wenn <m>\sphericalangle(h, k) \equiv \sphericalangle(h', k')</m> und <m>\sphericalangle(h, k) \equiv \sphericalangle(h'', k'')</m> ist, so ist auch stets <m>\sphericalangle(h', k') \equiv \sphericalangle(h'', k'')</m>.
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            <em>Erklärung.</em> Es sei ein Dreieck <m>ABC</m> vorgelegt; wir bezeichnen die beiden von <m>A</m> ausgehenden durch <m>B</m> und <m>C</m> laufenden Halbstrahlen mit <m>h</m> bez. <m>k</m>. Der Winkel <m>(h, k)</m> heisst dann der von den Seiten <m>AB</m> und <m>AC</m> eingeschlossene oder der der Seite <m>BC</m> gegenüberliegende Winkel des Dreieckes <m>ABC</m>; er enthält in seinem Inneren sämtliche innere Punkte des Dreieckes <m>ABC</m> und wird mit <m>\sphericalangle BAC</m> oder <m>\sphericalangle A</m> bezeichnet.
+        </p>
+
+        <!-- Original: IV 6. -->
+        <axiom xml:id="kap1-axiom-IV6">
+            <title>IV 6</title>
+            <statement>
+                <p>
+                    Wenn für zwei Dreiecke <m>ABC</m> und <m>A'B'C'</m> die Congruenzen
+                    <md>
+                        <mrow>AB \equiv A'B', \quad AC \equiv A'C', \quad \sphericalangle BAC \equiv \sphericalangle B'A'C'</mrow>
+                    </md>
+                    gelten, so sind auch stets die Congruenzen
+                    <md>
+                        <mrow>\sphericalangle ABC \equiv \sphericalangle A'B'C' \text{ und } \sphericalangle ACB \equiv \sphericalangle A'C'B'</mrow>
+                    </md>
+                    erfüllt.
+                </p>
+            </statement>
+        </axiom>
+
+        <p>
+            Die Axiome <xref ref="kap1-axiom-IV1" text="custom">IV 1<mdash/>3</xref> enthalten nur Aussagen über die Congruenz von Strecken auf Geraden; sie mögen daher die <em>linearen</em> Axiome der Gruppe IV heissen. Die Axiome IV <xref ref="kap1-axiom-IV4" text="custom">4</xref>, <xref ref="kap1-axiom-IV5" text="custom">5</xref> enthalten Aussagen über die Congruenz von Winkeln. Das Axiom <xref ref="kap1-axiom-IV6" text="custom">IV 6</xref> knüpft das Band zwischen den Begriffen der Congruenz von Strecken und von Winkeln. Die Axiome <xref ref="kap1-axiom-IV3" text="custom">IV 3<mdash/>6</xref> enthalten Aussagen über die Elemente der ebenen Geometrie und mögen daher die <em>ebenen</em> Axiome der Gruppe IV heissen.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="kap1-sec-7">
+        <title>Folgerungen aus den Axiomen der Congruenz</title>
+
+        <p>
+            <em>Erklärung.</em> Es sei die Strecke <m>AB</m> congruent der Strecke <m>A'B'</m>. Da nach Axiom <xref ref="kap1-axiom-IV1" text="custom">IV 1</xref> auch die Strecke <m>AB</m> congruent <m>AB</m>
+            <!-- page 13 (PDF 19) -->
+            ist, so folgt aus Axiom <xref ref="kap1-axiom-IV2" text="custom">IV 2</xref> <m>A'B'</m> congruent <m>AB</m>; wir sagen: die beiden Strecken <m>AB</m> und <m>A'B'</m> sind <em>unter einander congruent</em>.
+        </p>
+        <p>
+            <em>Erklärung.</em> Sind <m>A, B, C, D, \ldots, K, L</m> auf <m>a</m> und <m>A', B', C', D', \ldots, K', L'</m> auf <m>a'</m> zwei Reihen von Punkten, so dass die sämtlichen entsprechenden Strecken <m>AB</m> und <m>A'B'</m>, <m>AC</m> und <m>A'C'</m>, <m>BC</m> und <m>B'C'</m>, <m>\ldots</m>, <m>KL</m> und <m>K'L'</m> bez. einander congruent sind, so heissen die beiden Reihen von Punkten <em>unter einander congruent</em>; <m>A</m> und <m>A'</m>, <m>B</m> und <m>B'</m>, <m>\ldots</m>, <m>L</m> und <m>L'</m> heissen die <em>entsprechenden Punkte</em> der congruenten Punktreihen.
+        </p>
+        <p>
+            Aus den linearen Axiomen <xref ref="kap1-axiom-IV1" text="custom">IV 1<mdash/>3</xref> schliessen wir leicht folgende Sätze:
+        </p>
+
+        <!-- Original: Satz 9. -->
+        <theorem xml:id="kap1-satz-9">
+            <statement>
+                <p>
+                    Ist von zwei congruenten Punktreihen <m>A, B, \ldots, K, L</m> und <m>A', B', \ldots, K', L'</m> die erste so geordnet, dass <m>B</m> zwischen <m>A</m> einerseits und <m>C, D, \ldots, K, L</m> andererseits, <m>C</m> zwischen <m>A, B</m> einerseits und <m>D, \ldots, K, L</m> andererseits, u. s. w. liegt, so sind die Punkte <m>A', B', \ldots, K', L'</m> auf die gleiche Weise geordnet, d. h. <m>B'</m> liegt zwischen <m>A'</m> einerseits und <m>C', D', \ldots, K', L'</m> andererseits, <m>C'</m> zwischen <m>A', B'</m> einerseits und <m>D', \ldots, K', L'</m> andererseits u. s. w.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Erklärung.</em> Es sei Winkel <m>(h, k)</m> congruent dem Winkel <m>(h', k')</m>. Da nach Axiom <xref ref="kap1-axiom-IV4" text="custom">IV 4</xref> der Winkel <m>(h, k)</m> congruent <m>\sphericalangle(h, k)</m> ist, so folgt aus Axiom <xref ref="kap1-axiom-IV5" text="custom">IV 5</xref>, dass <m>\sphericalangle(h', k')</m> congruent <m>\sphericalangle(h, k)</m> ist; wir sagen: die beiden Winkel <m>(h, k)</m> und <m>(h', k')</m> sind <em>unter einander congruent</em>.
+        </p>
+
+        <!-- Original: Definition. (run-in, letterspaced) -->
+        <definition xml:id="kap1-def-nebenwinkel">
+            <statement>
+                <p>
+                    Zwei Winkel, die den Scheitel und einen Schenkel gemein haben und deren nicht gemeinsame Schenkel eine gerade Linie bilden, heissen <em>Nebenwinkel</em>. Zwei Winkel mit gemeinsamem Scheitel, deren Schenkel je eine Gerade bilden, heissen <em>Scheitelwinkel</em>. Ein Winkel, welcher einem seiner Nebenwinkel congruent ist, heisst ein <em>rechter Winkel</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            <em>Erklärung.</em> Zwei Dreiecke <m>ABC</m> und <m>A'B'C'</m> heissen einander <em>congruent</em>, wenn sämtliche Congruenzen
+            <md>
+                <mrow>AB \equiv A'B', \quad AC \equiv A'C', \quad BC \equiv B'C',</mrow>
+                <mrow>\sphericalangle A \equiv \sphericalangle A', \quad \sphericalangle B \equiv \sphericalangle B', \quad \sphericalangle C \equiv \sphericalangle C'</mrow>
+            </md>
+            erfüllt sind.
+        </p>
+
+        <!-- Original: Satz 10 (Erster Congruenzsatz für Dreiecke). -->
+        <theorem xml:id="kap1-satz-10">
+            <title>Erster Congruenzsatz für Dreiecke</title>
+            <statement>
+                <p>
+                    Wenn für zwei Dreiecke <m>ABC</m> und <m>A'B'C'</m> die Congruenzen
+                    <md>
+                        <mrow>AB \equiv A'B', \quad AC \equiv A'C', \quad \sphericalangle A \equiv \sphericalangle A'</mrow>
+                    </md>
+                    gelten, so sind die beiden Dreiecke einander congruent.
+                </p>
+            </statement>
+            <!-- page 14 (PDF 20) -->
+            <proof>
+                <p>
+                    Nach Axiom <xref ref="kap1-axiom-IV6" text="custom">IV 6</xref> sind die Congruenzen
+                    <md>
+                        <mrow>\sphericalangle B \equiv \sphericalangle B' \text{ und } \sphericalangle C \equiv \sphericalangle C'</mrow>
+                    </md>
+                    erfüllt und es bedarf somit nur des Nachweises, dass die Seiten <m>BC</m> und <m>B'C'</m> einander congruent sind. Nehmen wir nun im Gegenteil an, es wäre etwa <m>BC</m> nicht congruent <m>B'C'</m> und bestimmen auf <m>B'C'</m> den Punkt <m>D'</m>, so dass <m>BC \equiv B'D'</m> wird, so stimmen die beiden Dreiecke <m>ABC</m> und <m>A'B'D'</m> in zwei Seiten und dem von ihnen eingeschlossenen Winkel überein; nach Axiom <xref ref="kap1-axiom-IV6" text="custom">IV 6</xref> sind mithin insbesondere die beiden Winkel <m>\sphericalangle BAC</m> und <m>\sphericalangle B'A'D'</m> einander congruent. Nach Axiom <xref ref="kap1-axiom-IV5" text="custom">IV 5</xref> müssten mithin auch die beiden Winkel <m>\sphericalangle B'A'C'</m> und <m>\sphericalangle B'A'D'</m> einander congruent ausfallen; dies ist nicht möglich, da nach Axiom <xref ref="kap1-axiom-IV4" text="custom">IV 4</xref> ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf <em>eine</em> Weise abgetragen werden kann. Damit ist der Beweis für Satz <xref ref="kap1-satz-10" text="custom">10</xref> vollständig erbracht.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 9. (set inside the proof of Satz 10) -->
+        <figure xml:id="kap1-fig-9">
+            <caption/>
+            <image source="kap1-figure-9" width="100%">
+                <description>
+                    <p>Zwei Dreiecke nebeneinander. Links das Dreieck <m>ABC</m> mit der Grundseite <m>AB</m> und der Spitze <m>C</m>. Rechts das Dreieck <m>A'B'C'</m>; auf der Seite <m>B'C'</m> liegt nahe bei <m>C'</m> der Punkt <m>D'</m>, und eine gestrichelte Strecke verbindet <m>A'</m> mit <m>D'</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Ebenso leicht beweisen wir die weitere Thatsache:
+        </p>
+
+        <!-- Original: Satz 11 (Zweiter Congruenzsatz für Dreiecke). -->
+        <theorem xml:id="kap1-satz-11">
+            <title>Zweiter Congruenzsatz für Dreiecke</title>
+            <statement>
+                <p>
+                    Wenn in zwei Dreiecken je eine Seite und die beiden anliegenden Winkel congruent ausfallen, so sind die Dreiecke stets congruent.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wir sind nunmehr im Stande, die folgenden wichtigen Thatsachen zu beweisen:
+        </p>
+
+        <!-- Original: Satz 12. -->
+        <theorem xml:id="kap1-satz-12">
+            <statement>
+                <p>
+                    Wenn zwei Winkel <m>\sphericalangle ABC</m> und <m>\sphericalangle A'B'C'</m> einander congruent sind, so sind auch ihre Nebenwinkel <m>\sphericalangle CBD</m> und <m>\sphericalangle C'B'D'</m> einander congruent.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wir wählen die Punkte <m>A'</m>, <m>C'</m>, <m>D'</m> auf den durch <m>B'</m> gehenden Schenkeln derart, dass
+                    <!-- page 15 (PDF 21) -->
+                    <md>
+                        <mrow>A'B' \equiv AB, \quad C'B' \equiv CB, \quad D'B' \equiv DB</mrow>
+                    </md>
+                    wird. In den beiden Dreiecken <m>ABC</m> und <m>A'B'C'</m> sind dann die Seiten <m>AB</m> und <m>CB</m> bez. den Seiten <m>A'B'</m> und <m>C'B'</m> congruent und, da überdies die von diesen Seiten eingeschlossenen Winkel nach Voraussetzung einander congruent sein sollen, so folgt nach Satz <xref ref="kap1-satz-10" text="custom">10</xref> die Congruenz jener Dreiecke, d. h. es gelten die Congruenzen
+                    <md>
+                        <mrow>AC \equiv A'C' \text{ und } \sphericalangle BAC \equiv \sphericalangle B'A'C'.</mrow>
+                    </md>
+                    Da andererseits nach Axiom <xref ref="kap1-axiom-IV3" text="custom">IV 3</xref> die Strecken <m>AD</m> und <m>A'D'</m> einander congruent sind, so folgt wiederum aus Satz <xref ref="kap1-satz-10" text="custom">10</xref> die Congruenz der Dreiecke <m>CAD</m> und <m>C'A'D'</m>, d. h. es gelten die Congruenzen
+                    <md>
+                        <mrow>CD \equiv C'D' \text{ und } \sphericalangle ADC \equiv \sphericalangle A'D'C'</mrow>
+                    </md>
+                    und hieraus folgt mittels Betrachtung der Dreiecke <m>BCD</m> und <m>B'C'D'</m> nach Axiom <xref ref="kap1-axiom-IV6" text="custom">IV 6</xref> die Congruenz der Winkel <m>\sphericalangle CBD</m> und <m>\sphericalangle C'B'D'</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 10. (set between Satz 12 and its proof) -->
+        <figure xml:id="kap1-fig-10">
+            <caption/>
+            <image source="kap1-figure-10" width="96%">
+                <description>
+                    <p>Zwei gleich gebaute Figuren nebeneinander. Links eine Gerade durch <m>A</m>, <m>B</m>, <m>D</m> und darüber der Punkt <m>C</m>, verbunden mit <m>A</m>, <m>B</m> und <m>D</m>; bei <m>B</m> sind die Winkel <m>ABC</m> und <m>CBD</m> durch Bögen (einfach und doppelt) bezeichnet. Rechts dieselbe Figur mit <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Eine unmittelbare Folgerung aus Satz <xref ref="kap1-satz-12" text="custom">12</xref> ist der Satz von der Congruenz der Scheitelwinkel.
+        </p>
+
+        <!-- Original: Satz 13. -->
+        <theorem xml:id="kap1-satz-13">
+            <statement>
+                <p>
+                    <!-- "Winkels": the final s is printed lowered, like a subscript, at the line end (PDF 21). -->
+                    Es sei der Winkel <m>(h, k)</m> in der Ebene <m>\alpha</m> dem Winkel <m>(h', k')</m> in der Ebene <m>\alpha'</m> congruent und ferner sei <m>l</m> ein Halbstrahl der Ebene <m>\alpha</m>, der vom Scheitel des Winkels <m>(h, k)</m> ausgeht und im Inneren dieses Winkels verläuft: dann giebt es stets einen Halbstrahl <m>l'</m> in der Ebene <m>\alpha'</m>, der vom Scheitel des Winkels <m>(h', k')</m> ausgeht, und im Inneren dieses Winkels <m>(h', k')</m> verläuft, so dass
+                    <md>
+                        <mrow>\sphericalangle(h, l) \equiv \sphericalangle(h', l') \text{ und } \sphericalangle(k, l) \equiv \sphericalangle(k', l')</mrow>
+                    </md>
+                    wird.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wir bezeichnen die Scheitel der Winkel <m>(h, k)</m> und <m>(h', k')</m> bez. mit <m>O</m>, <m>O'</m> und bestimmen dann auf den Schenkeln <m>h, k, h', k'</m> die Punkte <m>A, B, A', B'</m> derart, dass die Congruenzen
+                    <md>
+                        <mrow>OA \equiv O'A' \text{ und } OB \equiv O'B'</mrow>
+                    </md>
+                    <!-- page 16 (PDF 22) -->
+                    erfüllt sind. Wegen der Congruenz der Dreiecke <m>OAB</m> und <m>O'A'B'</m> wird
+                    <md>
+                        <mrow>AB \equiv A'B', \quad \sphericalangle OAB \equiv \sphericalangle O'A'B', \quad \sphericalangle OBA \equiv \sphericalangle O'B'A'.</mrow>
+                    </md>
+                    Die Gerade <m>AB</m> schneide <m>l</m> in <m>C</m>; bestimmen wir dann auf der Strecke <m>A'B'</m> den Punkt <m>C'</m>, so dass <m>A'C' \equiv AC</m> wird, so ist <m>O'C'</m> der gesuchte Halbstrahl <m>l'</m>. In der That, aus <m>AC \equiv A'C'</m> und <m>AB \equiv A'B'</m> kann mittelst Axiom <xref ref="kap1-axiom-IV3" text="custom">IV 3</xref> leicht die Congruenz <m>BC \equiv B'C'</m> geschlossen werden; nunmehr erweisen sich die Dreiecke <m>OAC</m> und <m>O'A'C'</m>, sowie ferner die Dreiecke <m>OBC</m> und <m>O'B'C'</m> unter einander congruent; hieraus ergeben sich die Behauptungen des Satzes <xref ref="kap1-satz-13" text="custom">13</xref>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 11. (set inside the statement of Satz 13) -->
+        <figure xml:id="kap1-fig-11">
+            <caption/>
+            <image source="kap1-figure-11" width="100%">
+                <description>
+                    <p>Zwei gleich gebaute Figuren nebeneinander. Links gehen vom Scheitel <m>O</m> die Halbstrahlen <m>h</m> (waagrecht nach rechts, mit dem Punkt <m>A</m>), <m>k</m> (schräg nach links oben, mit dem Punkt <m>B</m>) und dazwischen <m>l</m> aus; die Strecke <m>AB</m> schneidet <m>l</m> im Punkt <m>C</m>. Rechts dieselbe Figur mit <m>O'</m>, <m>h'</m>, <m>k'</m>, <m>l'</m>, <m>A'</m>, <m>B'</m>, <m>C'</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Auf ähnliche Art gelangen wir zu folgender Thatsache:
+        </p>
+
+        <!-- Original: Satz 14. -->
+        <theorem xml:id="kap1-satz-14">
+            <statement>
+                <p>
+                    Es seien einerseits <m>h, k, l</m> und andererseits <m>h', k', l'</m> je drei von einem Punkte ausgehende und je in einer Ebene gelegene Halbstrahlen: wenn dann die Congruenzen
+                    <md>
+                        <mrow>\sphericalangle(h, l) \equiv \sphericalangle(h', l') \text{ und } \sphericalangle(k, l) \equiv \sphericalangle(k', l')</mrow>
+                    </md>
+                    erfüllt sind, so ist stets auch
+                    <md>
+                        <mrow>\sphericalangle(h, k) \equiv \sphericalangle(h', k').</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Auf Grund der Sätze <xref ref="kap1-satz-12" text="custom">12</xref> und <xref ref="kap1-satz-13" text="custom">13</xref> gelingt der Nachweis des folgenden einfachen Satzes, den <em>Euklid</em> <mdash/> meiner Meinung nach mit Unrecht <mdash/> unter die Axiome gestellt hat:
+        </p>
+
+        <!-- Original: Satz 15. -->
+        <theorem xml:id="kap1-satz-15">
+            <statement>
+                <p>
+                    Alle rechten Winkel sind einander congruent.
+                </p>
+            </statement>
+            <!-- Original: "Beweis:" with a colon (PDF 22). -->
+            <proof>
+                <p>
+                    Der Winkel <m>BAD</m> sei seinem Nebenwinkel <m>CAD</m> congruent und desgleichen sei der Winkel <m>B'A'D'</m> seinem Nebenwinkel <m>C'A'D'</m> congruent; es sind dann <m>\sphericalangle BAD</m>, <m>\sphericalangle CAD</m>, <m>\sphericalangle B'A'D'</m>, <m>\sphericalangle C'A'D'</m> sämtlich rechte Winkel. Wir nehmen im Gegensatz zu unserer Behauptung an, es wäre der rechte Winkel <m>B'A'D'</m> nicht congruent dem rechten Winkel <m>BAD</m> und tragen dann <m>\sphericalangle B'A'D'</m> an den Halbstrahl <m>AB</m> an, so dass der entstehende Schenkel <m>AD''</m> entweder in das Innere des Winkels <m>BAD</m> oder des Winkels <m>CAD</m>
+                    <!-- page 17 (PDF 23) -->
+                    fällt; es treffe etwa die erstere Möglichkeit zu. Wegen der Congruenz der Winkel <m>B'A'D'</m> und <m>BAD''</m> folgt nach Satz <xref ref="kap1-satz-12" text="custom">12</xref>, dass auch der Winkel <m>C'A'D'</m> dem Winkel <m>CAD''</m> congruent ist, und da die Winkel <m>B'A'D'</m> und <m>C'A'D'</m> einander congruent sein sollen, so lehrt Axiom <xref ref="kap1-axiom-IV5" text="custom">IV 5</xref>, dass auch der Winkel <m>BAD''</m> dem Winkel <m>CAD''</m> congruent sein muss. Da ferner <m>\sphericalangle BAD</m> congruent <m>\sphericalangle CAD</m> ist, so können wir nach Satz <xref ref="kap1-satz-13" text="custom">13</xref> innerhalb des Winkels <m>CAD</m> einen von <m>A</m> ausgehenden Halbstrahl <m>AD'''</m> finden, so dass <m>\sphericalangle BAD''</m> congruent <m>\sphericalangle CAD'''</m> und zugleich <m>\sphericalangle DAD''</m> congruent <m>\sphericalangle DAD'''</m> wird. Nun war aber <m>\sphericalangle BAD''</m> congruent <m>\sphericalangle CAD''</m> und somit müsste nach Axiom <xref ref="kap1-axiom-IV5" text="custom">IV 5</xref> auch <m>\sphericalangle CAD''</m> congruent <m>\sphericalangle CAD'''</m> sein; das ist nicht möglich, weil nach Axiom <xref ref="kap1-axiom-IV4" text="custom">IV 4</xref> ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf <em>eine</em> Weise abgetragen werden kann; hiermit ist der Beweis für Satz <xref ref="kap1-satz-15" text="custom">15</xref> erbracht.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 12. (set inside the proof of Satz 15, PDF 22) -->
+        <figure xml:id="kap1-fig-12">
+            <caption/>
+            <image source="kap1-figure-12" width="100%">
+                <description>
+                    <p>Zwei Figuren nebeneinander. Links eine waagrechte Gerade durch <m>B</m>, <m>A</m>, <m>C</m>; in <m>A</m> steht senkrecht der Halbstrahl nach <m>D</m>, links und rechts daneben, gestrichelt und leicht geneigt, die Halbstrahlen nach <m>D''</m> und <m>D'''</m>. Rechts eine waagrechte Gerade durch <m>B'</m>, <m>A'</m>, <m>C'</m> mit dem senkrechten Halbstrahl von <m>A'</m> nach <m>D'</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Wir können jetzt die Bezeichnungen <q><em>spitzer Winkel</em></q> und <q><em>stumpfer Winkel</em></q> in bekannter Weise einführen.
+        </p>
+        <p>
+            Der Satz von der Congruenz der Basiswinkel <m>\sphericalangle A</m> und <m>\sphericalangle B</m> im gleichschenkligen Dreiecke <m>ABC</m> folgt unmittelbar durch Anwendung des Axioms <xref ref="kap1-axiom-IV6" text="custom">IV 6</xref> auf Dreieck <m>ABC</m> und Dreieck <m>BAC</m>. Mit Hülfe dieses Satzes und unter Hinzuziehung des Satzes <xref ref="kap1-satz-14" text="custom">14</xref> beweisen wir dann leicht in bekannter Weise die folgende Thatsache:
+        </p>
+
+        <!-- Original: Satz 16 (Dritter Congruenzsatz für Dreiecke). -->
+        <theorem xml:id="kap1-satz-16">
+            <title>Dritter Congruenzsatz für Dreiecke</title>
+            <statement>
+                <p>
+                    Wenn in zwei Dreiecken die drei Seiten entsprechend congruent ausfallen, so sind die Dreiecke congruent.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Erklärung.</em> Irgend eine endliche Anzahl von Punkten heisst eine <em>Figur</em>; liegen alle Punkte der Figur in einer Ebene, so heisst sie eine <em>ebene Figur</em>.
+        </p>
+        <p>
+            Zwei Figuren heissen <em>congruent</em>, wenn ihre Punkte sich paarweise einander so zuordnen lassen, dass die auf diese Weise einander zugeordneten Strecken und Winkel sämtlich einander congruent sind.
+        </p>
+        <p>
+            Congruente Figuren haben, wie man aus den Sätzen <xref ref="kap1-satz-12" text="custom">12</xref> und <xref ref="kap1-satz-9" text="custom">9</xref> erkennt, folgende Eigenschaften: Drei Punkte einer Geraden liegen auch in jeder congruenten Figur auf einer Geraden. Die Anordnung der Punkte in entsprechenden Ebenen in Bezug auf entsprechende Gerade ist in congruenten Figuren die nämliche; das Gleiche gilt von der Reihenfolge entsprechender Punkte in entsprechenden Geraden.
+        </p>
+        <p>
+            Der allgemeinste Congruenzsatz für die Ebene und für den Raum drückt sich, wie folgt, aus:
+        </p>
+
+        <!-- page 18 (PDF 24) -->
+        <!-- Original: Satz 17. -->
+        <theorem xml:id="kap1-satz-17">
+            <statement>
+                <p>
+                    Wenn <m>(A, B, C, \ldots)</m> und <m>(A', B', C', \ldots)</m> congruente ebene Figuren sind und <m>P</m> einen Punkt in der Ebene der ersten bedeutet, so lässt sich in der Ebene der zweiten Figur stets ein Punkt <m>P'</m> finden derart, dass <m>(A, B, C, \ldots, P)</m> und <m>(A', B', C', \ldots, P')</m> wieder congruente Figuren sind. Enthalten die beiden Figuren wenigstens drei nicht auf einer Geraden liegende Punkte, so ist die Construction von <m>P'</m> nur auf <em>eine</em> Weise möglich.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Satz 18. -->
+        <theorem xml:id="kap1-satz-18">
+            <statement>
+                <p>
+                    <!-- "(A, B, C ...)": no comma after C, as printed (PDF 24). -->
+                    Wenn <m>(A, B, C, \ldots)</m> und <m>(A', B', C', \ldots)</m> congruente Figuren sind und <m>P</m> einen beliebigen Punkt bedeutet, so lässt sich stets ein Punkt <m>P'</m> finden, so dass die Figuren <m>(A, B, C, \ldots, P)</m> und <m>(A', B', C', \ldots, P')</m> congruent sind. Enthält die Figur <m>(A, B, C \ldots)</m> mindestens vier nicht in einer Ebene liegende Punkte, so ist die Construction von <m>P'</m> nur auf <em>eine</em> Weise möglich.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Dieser Satz enthält das wichtige Resultat, dass die sämtlichen <em>räumlichen</em> Thatsachen der Congruenz, d. h. der Bewegung im <em>Raume</em> <mdash/> mit Hinzuziehung der Axiomgruppen I und II <mdash/> lediglich Folgerungen aus den sechs oben aufgestellten <em>linearen</em> und <em>ebenen</em> Axiomen der Congruenz sind, also das Parallelenaxiom zu ihrer Feststellung nicht notwendig ist.
+        </p>
+        <p>
+            Nehmen wir zu den Congruenzaxiomen noch das Parallelenaxiom <xref ref="kap1-axiom-III" text="custom">III</xref> hinzu, so gelangen wir leicht zu den bekannten Thatsachen:
+        </p>
+
+        <!-- Original: Satz 19. -->
+        <theorem xml:id="kap1-satz-19">
+            <statement>
+                <p>
+                    Wenn zwei Parallelen von einer dritten Geraden geschnitten werden, so sind die Gegenwinkel und Wechselwinkel congruent, und umgekehrt: die Congruenz der Gegen- und Wechselwinkel hat zur Folge, dass die Geraden parallel sind.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Satz 20. -->
+        <theorem xml:id="kap1-satz-20">
+            <statement>
+                <p>
+                    Die Winkel eines Dreiecks machen zusammen zwei Rechte aus.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Definition. (run-in, letterspaced) -->
+        <definition xml:id="kap1-def-kreis">
+            <statement>
+                <p>
+                    Wenn <m>M</m> ein beliebiger Punkt in einer Ebene <m>\alpha</m> ist, so heisst die Gesamtheit aller Punkte <m>A</m>, für welche die Strecken <m>MA</m> einander congruent sind, ein <em>Kreis</em>; <m>M</m> heisst der <em>Mittelpunkt des Kreises</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Auf Grund dieser Definition folgen mit Hülfe der Axiomgruppen III<mdash/>IV leicht die bekannten Sätze über den Kreis, insbesondere die Möglichkeit der Konstruktion eines Kreises durch irgend drei nicht in einer Geraden gelegene Punkte sowie der Satz über die Congruenz aller Peripheriewinkel über der nämlichen Sehne und der Satz von den Winkeln im Kreisviereck.
+        </p>
+    </section>
+
+    <!-- page 19 (PDF 25) -->
+    <!-- Original: § 8. -->
+    <section xml:id="kap1-sec-8">
+        <title>Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom)</title>
+
+        <p>
+            <!-- On PDF 25 many e's print without their bar ("dic", "Geometric", "cntweder", "Strcckencongruenz", "gleichc"): read as e. -->
+            Dieses Axiom ermöglicht die Einführung des Stetigkeitsbegriffes in die Geometrie; um dasselbe auszusprechen, müssen wir zuvor eine Festsetzung über die Gleichheit zweier Strecken auf einer Geraden treffen. Zu dem Zwecke können wir entweder die Axiome über Streckencongruenz zu Grunde legen und dementsprechend congruente Strecken als <q><em>gleiche</em></q> bezeichnen oder auf Grund der Axiomgruppen I<mdash/>II durch geeignete Constructionen (vgl. Kap. V § 24<!-- XREF: § 24 in entry kap5 (Kapitel V, Der Desarguessche Satz) -->) festsetzen, wie eine Strecke von einem Punkte einer gegebenen Geraden abzutragen ist, so dass eine bestimmte neue ihr <q><em>gleiche</em></q> Strecke entsteht. Nach einer solchen Festsetzung lautet das Archimedische Axiom, wie folgt:
+        </p>
+
+        <!-- Original: V. -->
+        <axiom xml:id="kap1-axiom-V">
+            <title>V</title>
+            <statement>
+                <p>
+                    Es sei <m>A_1</m> ein beliebiger Punkt auf einer Geraden zwischen den beliebig gegebenen Punkten <m>A</m> und <m>B</m>; man construire dann die Punkte <m>A_2, A_3, A_4, \ldots</m>, so dass <m>A_1</m> zwischen <m>A</m> und <m>A_2</m>, ferner <m>A_2</m> zwischen <m>A_1</m> und <m>A_3</m>, ferner <m>A_3</m> zwischen <m>A_2</m> und <m>A_4</m> u. s. w. liegt und überdies die Strecken
+                    <md>
+                        <mrow>AA_1, A_1A_2, A_2A_3, A_3A_4, \ldots</mrow>
+                    </md>
+                    einander gleich sind: dann giebt es in der Reihe der Punkte <m>A_2, A_3, A_4, \ldots</m> stets einen solchen Punkt <m>A_n</m>, dass <m>B</m> zwischen <m>A</m> und <m>A_n</m> liegt.
+                    <!-- "Punkte A_2, A_3, A_4, ...": the series begins with A_2, not A_1, as printed (checked at 600 dpi, PDF 25). -->
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: Fig. 13. (set inside the statement of V) -->
+        <figure xml:id="kap1-fig-13">
+            <caption/>
+            <image source="kap1-figure-13" width="100%">
+                <shortdescription>Eine waagrechte Gerade mit den Punkten A, A1, A2, A3, A4 und weit rechts An-1, B, An.</shortdescription>
+            </image>
+        </figure>
+
+        <p>
+            Das Archimedische Axiom ist ein <em>lineares</em> Axiom.
+        </p>
+    </section>
 </chapter>

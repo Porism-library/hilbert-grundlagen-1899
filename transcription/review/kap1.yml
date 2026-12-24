@@ -1,0 +1,3 @@
+entry: kap1
+decisions: []
+summary: "The single reviewer (claude) reported no findings for PDF pages 10-25. A spot check of axiom V on PDF 25 against the scan (where the OCR reads 'A und D') confirmed the transcription's 'A und B' and the display, so nothing was changed."
