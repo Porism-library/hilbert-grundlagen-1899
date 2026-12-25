@@ -1,7 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="einleitung" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Einleitung</title>
-    <p>
-        Not yet transcribed (printed pages 3).
+    <!-- page 3 (PDF 9); the page prints no folio, only the signature mark "1*" at its foot -->
+    <!-- The motto from Kant is printed above the heading, in small type at the right. -->
+    <!-- A preface allows no epigraph in the schema, so the motto is a blockquote after the title. -->
+    <blockquote xml:id="einleitung-motto">
+        <!-- "Anschauungen": the page shows "Anschauungon", the e without a visible crossbar (worn or broken e in the small type) -->
+        <p>So fängt denn alle menschliche Erkenntnis mit Anschauungen an, geht von da zu Begriffen und endigt mit Ideen.</p>
+        <attribution>
+            <line>Kant, Kritik der reinen Vernunft,</line>
+            <line>Elementarlehre 2. T. 2. Abt.</line>
+        </attribution>
+    </blockquote>
+
+    <p xml:id="einleitung-p-1">
+        Die Geometrie bedarf <mdash/> ebenso wie die Arithmetik <mdash/> zu
+        ihrem folgerichtigen Aufbau nur weniger und einfacher Grundthatsachen.
+        Diese Grundthatsachen heissen <em>Axiome</em> der Geometrie.
+        Die Aufstellung der Axiome der Geometrie und die
+        Erforschung ihres Zusammenhanges ist eine Aufgabe, die seit <em>Euklid</em>
+        in zahlreichen vortrefflichen Abhandlungen der mathematischen
+        Litteratur<fn xml:id="einleitung-fn-1">Man vergleiche die zusammenfassenden und erläuternden Berichte von
+        <em>G. Veronese</em>, <q>Grundzüge der Geometrie</q>, deutsch von <em>A. Schepp</em>, Leipzig 1894
+        (Anhang), und <em>F. Klein</em>, <articletitle>Zur ersten Verteilung des <em>Lobatschefskiy</em>-Preises</articletitle>,
+        <pubtitle>Math. Ann.</pubtitle> Bd. 50.</fn> sich erörtert findet.
+        Die bezeichnete Aufgabe läuft
+        auf die logische Analyse unserer räumlichen Anschauung hinaus.
+    </p>
+
+    <p xml:id="einleitung-p-2">
+        Die vorliegende Untersuchung ist ein neuer Versuch, für die
+        Geometrie ein <em>einfaches</em> und <em>vollständiges</em> System von
+        einander <em>unabhängiger</em> Axiome aufzustellen und aus denselben
+        die wichtigsten geometrischen Sätze in der Weise abzuleiten,
+        dass dabei die Bedeutung der verschiedenen Axiomgruppen und
+        die Tragweite der aus den einzelnen Axiomen zu ziehenden
+        Folgerungen möglichst klar zu Tage tritt.
     </p>
 </preface>
