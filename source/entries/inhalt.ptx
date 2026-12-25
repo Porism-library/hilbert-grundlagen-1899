@@ -1,7 +1,265 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="inhalt" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 91 (PDF 97) -->
+    <!-- The table of contents, printed at the end of the volume (pp. 91-92).  Each section -->
+    <!-- number links to its section where that section is already transcribed; elsewhere -->
+    <!-- an XREF comment names the target.  Chapter headings link to their chapters.      -->
+    <!-- The heading is printed "Inhalt." in spaced type; PreTeXt supplies its own punctuation. -->
     <title>Inhalt</title>
-    <p>
-        Not yet transcribed (printed pages 91-92).
-    </p>
+    <tabular>
+        <col width="10%"/>
+        <col width="80%"/>
+        <col width="10%" halign="right"/>
+        <row>
+            <cell/>
+            <cell/>
+            <cell>Seite</cell>
+        </row>
+        <row>
+            <cell colspan="2"><xref ref="einleitung" text="custom">Einleitung</xref></cell>
+            <cell><xref ref="einleitung" text="custom">3</xref></cell>
+        </row>
+
+        <!-- Original: Kapitel I, set centred in bold sans-serif type -->
+        <row>
+            <cell colspan="3" halign="center"><xref ref="kap1" text="custom">Kapitel I.</xref>  Die fünf Axiomgruppen.</cell>
+        </row>
+        <row>
+            <cell><xref ref="kap1-sec-1" text="custom">§ 1.</xref></cell>
+            <cell>Die Elemente der Geometrie und die fünf Axiomgruppen</cell>
+            <cell>4</cell>
+        </row>
+        <row>
+            <cell><xref ref="kap1-sec-2" text="custom">§ 2.</xref></cell>
+            <cell>Die Axiomgruppe I: Axiome der Verknüpfung</cell>
+            <cell>5</cell>
+        </row>
+        <row>
+            <cell><xref ref="kap1-sec-3" text="custom">§ 3.</xref></cell>
+            <cell>Die Axiomgruppe II: Axiome der Anordnung</cell>
+            <cell>6</cell>
+        </row>
+        <row>
+            <cell><xref ref="kap1-sec-4" text="custom">§ 4.</xref></cell>
+            <cell>Folgerungen aus den Axiomen der Verknüpfung und der Anordnung</cell>
+            <cell>7</cell>
+        </row>
+        <row>
+            <cell><xref ref="kap1-sec-5" text="custom">§ 5.</xref></cell>
+            <cell>Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)</cell>
+            <cell>9</cell>
+        </row>
+        <row>
+            <!-- After "Congruenz" the page shows a small stray tick, a speck in the print: not transcribed. -->
+            <cell><xref ref="kap1-sec-6" text="custom">§ 6.</xref></cell>
+            <cell>Die Axiomgruppe IV: Axiome der Congruenz</cell>
+            <cell>10</cell>
+        </row>
+        <row>
+            <cell><xref ref="kap1-sec-7" text="custom">§ 7.</xref></cell>
+            <cell>Folgerungen aus den Axiomen der Congruenz</cell>
+            <cell>12</cell>
+        </row>
+        <row>
+            <cell><xref ref="kap1-sec-8" text="custom">§ 8.</xref></cell>
+            <cell>Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom)</cell>
+            <cell>19</cell>
+        </row>
+
+        <!-- Original: Kapitel II, heading set on two lines -->
+        <row>
+            <cell colspan="3" halign="center"><xref ref="kap2" text="custom">Kapitel II.</xref>  Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome.</cell>
+        </row>
+        <row>
+            <cell>§ 9<!-- XREF: kap2, § 9 -->.</cell>
+            <cell>Die Widerspruchslosigkeit der Axiome</cell>
+            <cell>19</cell>
+        </row>
+        <row>
+            <cell>§ 10<!-- XREF: kap2, § 10 -->.</cell>
+            <cell>Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)</cell>
+            <cell>21</cell>
+        </row>
+        <row>
+            <cell>§ 11<!-- XREF: kap2, § 11 -->.</cell>
+            <cell>Die Unabhängigkeit der Congruenzaxiome</cell>
+            <cell>23</cell>
+        </row>
+        <row>
+            <!-- "Nicht - Archimedische" is printed with spaces round the hyphen (spacing of a justified line). -->
+            <cell>§ 12<!-- XREF: kap2, § 12 -->.</cell>
+            <cell>Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)</cell>
+            <cell>24</cell>
+        </row>
+
+        <!-- Original: Kapitel III -->
+        <row>
+            <cell colspan="3" halign="center"><xref ref="kap3" text="custom">Kapitel III.</xref>  Die Lehre von den Proportionen.</cell>
+        </row>
+        <row>
+            <cell>§ 13<!-- XREF: kap3, § 13 -->.</cell>
+            <cell>Complexe Zahlensysteme</cell>
+            <cell>26</cell>
+        </row>
+        <row>
+            <cell>§ 14<!-- XREF: kap3, § 14 -->.</cell>
+            <cell>Beweis des Pascalschen Satzes</cell>
+            <cell>28</cell>
+        </row>
+        <row>
+            <cell>§ 15<!-- XREF: kap3, § 15 -->.</cell>
+            <cell>Die Streckenrechnung auf Grund des Pascalschen Satzes</cell>
+            <cell>32</cell>
+        </row>
+        <row>
+            <cell>§ 16<!-- XREF: kap3, § 16 -->.</cell>
+            <cell>Die Proportionen und die Aehnlichkeitssätze</cell>
+            <cell>35</cell>
+        </row>
+        <row>
+            <cell>§ 17<!-- XREF: kap3, § 17 -->.</cell>
+            <cell>Die Gleichungen der Geraden und Ebenen</cell>
+            <cell>37</cell>
+        </row>
+
+        <!-- Original: Kapitel IV -->
+        <row>
+            <cell colspan="3" halign="center"><xref ref="kap4" text="custom">Kapitel IV.</xref>  Die Lehre von den Flächeninhalten in der Ebene.</cell>
+        </row>
+        <row>
+            <cell>§ 18<!-- XREF: kap4, § 18 -->.</cell>
+            <cell>Die Flächengleichheit und Inhaltsgleichheit von Polygonen</cell>
+            <cell>40</cell>
+        </row>
+        <row>
+            <cell>§ 19<!-- XREF: kap4, § 19 -->.</cell>
+            <cell>Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe</cell>
+            <cell>41</cell>
+        </row>
+        <row>
+            <cell>§ 20<!-- XREF: kap4, § 20 -->.</cell>
+            <cell>Das Flächenmass von Dreiecken und Polygonen</cell>
+            <cell>43</cell>
+        </row>
+        <row>
+            <cell>§ 21<!-- XREF: kap4, § 21 -->.</cell>
+            <cell>Die Inhaltsgleichheit und das Flächenmass</cell>
+            <cell>46</cell>
+        </row>
+
+        <!-- Original: Kapitel V -->
+        <row>
+            <cell colspan="3" halign="center"><xref ref="kap5" text="custom">Kapitel V.</xref>  Der Desarguessche Satz.</cell>
+        </row>
+        <row>
+            <cell>§ 22<!-- XREF: kap5, § 22 -->.</cell>
+            <cell>Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome</cell>
+            <cell>49</cell>
+        </row>
+        <row>
+            <cell>§ 23<!-- XREF: kap5, § 23 -->.</cell>
+            <cell>Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome</cell>
+            <cell>51</cell>
+        </row>
+        <row>
+            <cell>§ 24<!-- XREF: kap5, § 24 -->.</cell>
+            <cell>Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes</cell>
+            <cell>55</cell>
+        </row>
+        <!-- page 92 (PDF 98) -->
+        <!-- The page repeats the column head "Seite" at its top right: not transcribed again. -->
+        <row>
+            <cell>§ 25<!-- XREF: kap5, § 25 -->.</cell>
+            <cell>Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung</cell>
+            <cell>57</cell>
+        </row>
+        <row>
+            <cell>§ 26<!-- XREF: kap5, § 26 -->.</cell>
+            <cell>Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung</cell>
+            <cell>59</cell>
+        </row>
+        <row>
+            <cell>§ 27<!-- XREF: kap5, § 27 -->.</cell>
+            <cell>Die Gleichung der Geraden auf Grund der neuen Streckenrechnung</cell>
+            <cell>63</cell>
+        </row>
+        <row>
+            <cell>§ 28<!-- XREF: kap5, § 28 -->.</cell>
+            <cell>Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem</cell>
+            <cell>66</cell>
+        </row>
+        <row>
+            <cell>§ 29<!-- XREF: kap5, § 29 -->.</cell>
+            <cell>Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems</cell>
+            <cell>67</cell>
+        </row>
+        <row>
+            <cell>§ 30<!-- XREF: kap5, § 30 -->.</cell>
+            <cell>Die Bedeutung des Desarguesschen Satzes</cell>
+            <cell>70</cell>
+        </row>
+
+        <!-- Original: Kapitel VI -->
+        <row>
+            <cell colspan="3" halign="center"><xref ref="kap6" text="custom">Kapitel VI.</xref>  Der Pascalsche Satz.</cell>
+        </row>
+        <row>
+            <cell>§ 31<!-- XREF: kap6, § 31 -->.</cell>
+            <cell>Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes</cell>
+            <cell>71</cell>
+        </row>
+        <row>
+            <!-- "Zahlen-" / "system" is hyphenated at the line end; joined as in "Zahlensystem" of § 33. -->
+            <cell>§ 32<!-- XREF: kap6, § 32 -->.</cell>
+            <cell>Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem</cell>
+            <cell>72</cell>
+        </row>
+        <row>
+            <!-- "Nicht - Archimedischen" is printed with spaces round the hyphen (spacing of a justified line). -->
+            <cell>§ 33<!-- XREF: kap6, § 33 -->.</cell>
+            <cell>Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem</cell>
+            <cell>73</cell>
+        </row>
+        <row>
+            <cell>§ 34<!-- XREF: kap6, § 34 -->.</cell>
+            <cell>Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)</cell>
+            <cell>75</cell>
+        </row>
+        <row>
+            <cell>§ 35<!-- XREF: kap6, § 35 -->.</cell>
+            <cell>Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes</cell>
+            <cell>76</cell>
+        </row>
+
+        <!-- Original: Kapitel VII -->
+        <row>
+            <cell colspan="3" halign="center"><xref ref="kap7" text="custom">Kapitel VII.</xref>  Die geometrischen Konstruktionen auf Grund der Axiome I<mdash/>V.</cell>
+        </row>
+        <row>
+            <!-- "Streckenüber-" / "tragers" is hyphenated at the line end; joined as in "Streckenübertragers" of § 39. -->
+            <cell>§ 36<!-- XREF: kap7, § 36 -->.</cell>
+            <cell>Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers</cell>
+            <cell>78</cell>
+        </row>
+        <row>
+            <cell>§ 37<!-- XREF: kap7, § 37 -->.</cell>
+            <cell>Analytische Darstellung der Coordinaten konstruirbarer Punkte</cell>
+            <cell>80</cell>
+        </row>
+        <row>
+            <!-- A speck below the line between "ganzer" and "rationaler": not transcribed. -->
+            <cell>§ 38<!-- XREF: kap7, § 38 -->.</cell>
+            <cell>Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten</cell>
+            <cell>82</cell>
+        </row>
+        <row>
+            <cell>§ 39<!-- XREF: kap7, § 39 -->.</cell>
+            <cell>Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers</cell>
+            <cell>85</cell>
+        </row>
+        <row>
+            <cell colspan="2"><xref ref="schlusswort" text="custom">Schlusswort</xref></cell>
+            <cell><xref ref="schlusswort" text="custom">89</xref></cell>
+        </row>
+    </tabular>
 </preface>
