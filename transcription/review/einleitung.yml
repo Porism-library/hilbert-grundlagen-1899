@@ -1,0 +1,10 @@
+entry: einleitung
+decisions:
+  - pdf_page: 9
+    where: "footnote 1, Veronese's book title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The page prints „Grundzüge der Geometrie“ in roman between quotation marks, like the Klein title; <pubtitle> set it in italics without quotes, so it is now <q>."
+summary: "The one finding was real: in the footnote, Veronese's book title was marked as <pubtitle> though the page prints it in roman inside quotation marks. It is now <q>. The rest of the entry matches the scan."
