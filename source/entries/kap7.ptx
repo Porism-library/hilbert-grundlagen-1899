@@ -1,8 +1,372 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V -->
 <chapter xml:id="kap7" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Die geometrischen Konstruktionen auf Grund der Axiome I<ndash/>V</title>
-    <p>
-        Not yet transcribed (printed pages 78-88).
-    </p>
+    <title>Die geometrischen Konstruktionen auf Grund der Axiome I<mdash/>V</title>
+    <!-- page 78 (PDF 84) -->
+    <!-- Original: Kapitel VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. -->
+    <!-- Letterspaced (gesperrt) words are marked em, like the italic ones (kap1's convention). -->
+    <!-- Figures are cropped as kap7-figure-<printed number>; the printed "Fig. N." is left out. -->
+
+    <!-- Original: § 36. -->
+    <section xml:id="kap7-sec-36">
+        <title>Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers</title>
+
+        <p>
+            Es sei eine räumliche Geometrie vorgelegt, in der die sämtlichen Axiome I<mdash/>V gelten; wir fassen der Einfachheit wegen in diesem Kapitel eine ebene Geometrie ins Auge, die in dieser räumlichen Geometrie enthalten ist, und untersuchen dann die Frage, welche elementaren Konstruktionsaufgaben in einer solchen Geometrie notwendig ausführbar sind.
+        </p>
+        <p>
+            Auf Grund der Axiome I ist die Ausführung der folgenden Aufgabe stets möglich:
+        </p>
+
+        <!-- Original: Aufgabe 1. -->
+        <problem xml:id="kap7-aufgabe-1">
+            <statement>
+                <p>
+                    Zwei Punkte durch eine Gerade zu verbinden und den Schnittpunkt zweier Geraden zu finden, falls die Geraden nicht parallel sind.
+                </p>
+            </statement>
+        </problem>
+
+        <p>
+            Das Axiom <xref ref="kap1-axiom-III" text="custom">III</xref> ermöglicht die Ausführung der folgenden Aufgabe:
+        </p>
+
+        <!-- Original: Aufgabe 2. -->
+        <problem xml:id="kap7-aufgabe-2">
+            <statement>
+                <p>
+                    Durch einen gegebenen Punkt zu einer Geraden eine Parallele zu ziehen.
+                </p>
+            </statement>
+        </problem>
+
+        <p>
+            Auf Grund der Congruenzaxiome IV ist das Abtragen von Strecken und Winkeln möglich, d. h. es lassen sich in der vorgelegten Geometrie folgende Aufgaben lösen:
+        </p>
+
+        <!-- Original: Aufgabe 3. -->
+        <problem xml:id="kap7-aufgabe-3">
+            <statement>
+                <p>
+                    Eine gegebene Strecke auf einer gegebenen Geraden von einem Punkte aus abzutragen.
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: Aufgabe 4. -->
+        <problem xml:id="kap7-aufgabe-4">
+            <statement>
+                <p>
+                    Einen gegebenen Winkel an eine gegebene Gerade anzutragen oder eine Gerade zu konstruiren, die eine gegebene Gerade unter einem gegebenen Winkel schneidet.
+                </p>
+            </statement>
+        </problem>
+
+        <p>
+            Auf Grund der Axiome der Gruppen II und V werden keine neuen Aufgaben lösbar; wir sehen somit, dass unter ausschliesslicher Benutzung der Axiome I<mdash/>V alle und nur diejenigen Konstruktionsaufgaben lösbar sind, die sich auf die eben genannten Aufgaben <xref ref="kap7-aufgabe-1" text="custom">1<mdash/>4</xref> zurückführen lassen.
+        </p>
+        <p>
+            Wir fügen den fundamentalen Aufgaben <xref ref="kap7-aufgabe-1" text="custom">1<mdash/>4</xref> noch die folgende hinzu:
+        </p>
+
+        <!-- Original: Aufgabe 5. -->
+        <problem xml:id="kap7-aufgabe-5">
+            <statement>
+                <p>
+                    Zu einer gegebenen Geraden eine Senkrechte zu ziehen.
+                </p>
+            </statement>
+        </problem>
+
+        <!-- page 79 (PDF 85) -->
+        <p>
+            Wir erkennen unmittelbar, dass diese Aufgabe <xref ref="kap7-aufgabe-5" text="custom">5</xref> auf verschiedene Arten durch die Aufgaben <xref ref="kap7-aufgabe-1" text="custom">1<mdash/>4</xref> gelöst werden kann.
+        </p>
+        <p>
+            <!-- "dient d. h.": no comma before "d. h." on the page (zoomed, PDF 85). -->
+            Zur Ausführung der Aufgabe <xref ref="kap7-aufgabe-1" text="custom">1</xref> bedürfen wir des <em>Lineals</em>. Ein Instrument, welches zur Ausführung der Aufgabe <xref ref="kap7-aufgabe-3" text="custom">3</xref> dient d. h. das Abtragen einer Strecke auf einer gegebenen Geraden ermöglicht, nennen wir einen <em>Streckenübertrager</em>. Wir wollen nunmehr zeigen, dass die Aufgaben <xref ref="kap7-aufgabe-2" text="custom">2</xref>, <xref ref="kap7-aufgabe-4" text="custom">4</xref> und <xref ref="kap7-aufgabe-5" text="custom">5</xref> auf die Lösung der Aufgaben <xref ref="kap7-aufgabe-1" text="custom">1</xref> und <xref ref="kap7-aufgabe-3" text="custom">3</xref> zurückgeführt werden können, und mithin die sämtlichen Aufgaben <xref ref="kap7-aufgabe-1" text="custom">1<mdash/>5</xref> lediglich mittelst Lineals und Streckenübertragers lösbar sind. Wir finden damit folgendes Resultat:
+        </p>
+
+        <!-- Original: Satz 40. (statement italic in the original) -->
+        <theorem xml:id="kap7-satz-40">
+            <statement>
+                <p>
+                    Diejenigen geometrischen Konstruktionsaufgaben, die unter ausschliesslicher Benutzung der Axiome I<mdash/>V lösbar sind, lassen sich notwendig mittelst Lineals und Streckenübertragers ausführen.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Um die Aufgabe <xref ref="kap7-aufgabe-2" text="custom">2</xref> auf die Aufgaben <xref ref="kap7-aufgabe-1" text="custom">1</xref> und <xref ref="kap7-aufgabe-3" text="custom">3</xref> zurückzuführen, verbinden wir den gegebenen Punkt <m>P</m> mit irgend einem Punkte <m>A</m> der gegebenen Geraden und verlängern <m>PA</m> über <m>A</m> hinaus um sich selbst bis <m>C</m>. Sodann verbinden wir <m>C</m> mit irgend einem andern Punkte <m>B</m> der gegebenen Geraden und verlängern <m>CB</m> über <m>B</m> hinaus um sich selbst bis <m>Q</m>; die Gerade <m>PQ</m> ist die gesuchte Parallele.
+                </p>
+
+                <!-- Original: Fig. 48. (set beside the first paragraph of the proof, PDF 85) -->
+                <figure xml:id="kap7-fig-48">
+                    <caption/>
+                    <image source="kap7-figure-48" width="35%">
+                        <description>
+                            <p>
+                                Zwei waagerechte Geraden, oben die Gerade durch <m>P</m> und <m>Q</m>, darunter die gegebene Gerade mit den Punkten <m>A</m> und <m>B</m>. Von <m>P</m> geht eine Strecke durch <m>A</m> nach unten bis <m>C</m>, von <m>C</m> eine Strecke durch <m>B</m> nach oben bis <m>Q</m>; dabei ist <m>A</m> die Mitte von <m>PC</m> und <m>B</m> die Mitte von <m>CQ</m>, so dass <m>PQ</m> zur gegebenen Geraden parallel ist.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Die Aufgabe <xref ref="kap7-aufgabe-5" text="custom">5</xref> lösen wir auf folgende Weise. Es sei <m>A</m> ein beliebiger Punkt der gegebenen Geraden; dann tragen wir von <m>A</m> aus auf dieser Geraden nach beiden Seiten hin zwei gleiche Strecken <m>AB</m> und <m>AC</m> ab und bestimmen dann auf zwei beliebigen anderen
+                    <!-- page 80 (PDF 86) -->
+                    durch <m>A</m> gehenden Geraden die Punkte <m>E</m> und <m>D</m>, so dass auch die Strecken <m>AD</m> und <m>AE</m> den Strecken <m>AB</m> und <m>AC</m> gleich werden. Die Geraden <m>BD</m> und <m>CE</m> mögen sich in <m>F</m>, die Geraden <m>BE</m> und <m>CD</m> in <m>H</m> schneiden: dann ist <m>FH</m> die gesuchte Senkrechte. In der That: die Winkel <m>\sphericalangle BDC</m> und <m>\sphericalangle BEC</m> sind als Winkel im Halbkreise über <m>BC</m> Rechte und daher steht nach dem Satze vom Höhenschnittpunkt eines Dreieckes, auf das Dreieck <m>BCF</m> angewandt, auch <m>FH</m> auf <m>BC</m> senkrecht.
+                </p>
+
+                <!-- Original: Fig. 49. (set at the foot of PDF 85, before the page turns in this paragraph) -->
+                <figure xml:id="kap7-fig-49">
+                    <caption/>
+                    <image source="kap7-figure-49" width="55%">
+                        <description>
+                            <p>
+                                Eine waagerechte Gerade mit den Punkten <m>B</m>, <m>A</m>, <m>C</m>, wobei <m>A</m> die Mitte von <m>BC</m> ist. Von <m>A</m> gehen zwei Strecken nach <m>D</m> (links oben) und <m>E</m> (rechts), gleich lang wie <m>AB</m> und <m>AC</m>. Die Geraden <m>BD</m> und <m>CE</m> treffen sich oben in <m>F</m>; die Geraden <m>BE</m> und <m>CD</m> schneiden sich in <m>H</m>. Von <m>F</m> durch <m>H</m> fällt eine senkrechte Strecke auf die Gerade <m>BC</m>.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Wir können nunmehr leicht auch die Aufgabe <xref ref="kap7-aufgabe-4" text="custom">4</xref> allein mittelst Ziehens von Geraden und Abtragens von Strecken lösen; wir schlagen etwa folgendes Verfahren ein, welches nur das Ziehen von Parallelen und Fällen von Loten erfordert. Es sei <m>\beta</m> der abzutragende Winkel und <m>A</m> der Scheitel dieses Winkels. Wir ziehen die Gerade <m>l</m> durch <m>A</m> parallel zu der gegebenen Geraden, an welche der gegebene Winkel <m>\beta</m> angetragen werden soll. Von einem beliebigen Punkte <m>B</m> eines Schenkels von <m>\beta</m> fällen wir Lote auf den anderen Schenkel des Winkels <m>\beta</m> und auf <m>l</m>. Die Fusspunkte dieser Lote seien <m>D</m> und <m>C</m>. Das Fällen von Loten geschieht vermöge der Aufgaben <xref ref="kap7-aufgabe-2" text="custom">2</xref> und <xref ref="kap7-aufgabe-5" text="custom">5</xref>. Sodann fällen wir von <m>A</m> eine Senkrechte auf <m>CD</m>, ihr Fusspunkt sei <m>E</m>. Nach dem in <xref ref="kap3-sec-14" text="custom">§ 14</xref> ausgeführten Beweise ist <m>\sphericalangle CAE = \beta</m>; die Aufgabe <xref ref="kap7-aufgabe-4" text="custom">4</xref> ist somit ebenfalls auf die Aufgaben <xref ref="kap7-aufgabe-1" text="custom">1</xref> und <xref ref="kap7-aufgabe-3" text="custom">3</xref> zurückgeführt und damit der Satz <xref ref="kap7-satz-40" text="custom">40</xref> vollständig bewiesen.
+                </p>
+
+                <!-- Original: Fig. 50. (set beside the preceding paragraph, PDF 86) -->
+                <figure xml:id="kap7-fig-50">
+                    <caption/>
+                    <image source="kap7-figure-50" width="42%">
+                        <description>
+                            <p>
+                                Vom Scheitel <m>A</m> gehen nach rechts eine waagerechte Gerade (die Gerade <m>l</m>) und drei Strahlen aus. Der oberste Schenkel trägt den Punkt <m>D</m>, der mittlere, mit <m>c</m> bezeichnete, den Punkt <m>B</m>; zwischen diesen beiden Schenkeln ist der Winkel <m>\beta</m> bezeichnet. Von <m>B</m> fallen Lote auf den oberen Schenkel (Fusspunkt <m>D</m>) und auf <m>l</m> (Fusspunkt <m>C</m>). Die Strecke <m>CD</m> ist gezogen, und von <m>A</m> fällt das Lot auf <m>CD</m> mit dem Fusspunkt <m>E</m>; der Winkel zwischen <m>l</m> und <m>AE</m> ist ebenfalls mit <m>\beta</m> bezeichnet.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: § 37. -->
+    <section xml:id="kap7-sec-37">
+        <title>Analytische Darstellung der Coordinaten konstruirbarer Punkte</title>
+
+        <p>
+            Ausser den in <xref ref="kap7-sec-36" text="custom">§ 36</xref> behandelten elementargeometrischen Aufgaben giebt es noch eine grosse Reihe weiterer Aufgaben, zu deren Lösung man lediglich das Ziehen von Geraden und das Abtragen von Strecken nötig hat. Um den Bereich aller auf diese Weise lösbaren Aufgaben überblicken zu können, legen wir bei der weiteren Betrachtung ein rechtwinkliges Coordinatensystem zu Grunde und denken uns die Coordinaten der Punkte in der üblichen Weise als reelle Zahlen oder Funktionen von gewissen
+            <!-- page 81 (PDF 87) -->
+            willkürlichen Parametern. Um die Frage nach der Gesamtheit aller konstruirbaren Punkte zu beantworten, stellen wir folgende Betrachtung an:
+        </p>
+        <p>
+            Es sei ein System von bestimmten Punkten gegeben; wir setzen aus den Coordinaten dieser Punkte einen Bereich <m>R</m> zusammen; derselbe enthält gewisse reelle Zahlen und gewisse willkürliche Parameter <m>p</m>. Nunmehr denken wir uns die Gesamtheit aller derjenigen Punkte, die durch Ziehen von Geraden und Abtragen von Strecken aus dem vorgelegten System von Punkten konstruirbar sind. Der Bereich, der von den Coordinaten dieser Punkte gebildet wird, heisse <m>\Omega(R)</m>; derselbe enthält gewisse reelle Zahlen und Funktionen der willkürlichen Parameter <m>p</m>.
+        </p>
+        <p>
+            Unsere Betrachtungen in <xref ref="kap3-sec-17" text="custom">§ 17</xref> zeigen, dass das Ziehen von Geraden und Parallelen analytisch auf die Anwendung der Addition, Multiplikation, Subtraktion, Division von Strecken hinausläuft; ferner lehrt die bekannte in <xref ref="kap2-sec-9" text="custom">§ 9</xref> aufgestellte Formel für die Drehung, dass das Abtragen von Strecken auf einer beliebigen Geraden keine andere analytische Operation erfordert, als die Quadratwurzel zu ziehen aus einer Summe von zwei Quadraten, deren Basen man bereits konstruirt hat. Umgekehrt kann man zufolge des Pythagoräischen Lehrsatzes vermöge eines rechtwinkligen Dreiecks die Quadratwurzel aus der Summe zweier Streckenquadrate durch Abtragen von Strecken stets konstruiren.
+        </p>
+        <p>
+            Aus diesen Betrachtungen geht hervor, dass der Bereich <m>\Omega(R)</m> alle diejenigen und nur solche reellen Zahlen und Funktionen der Parameter <m>p</m> enthält, die aus den Zahlen und Parametern in <m>R</m> vermöge einer endlichen Anzahl von Anwendungen von fünf Rechnungsoperationen, nämlich der vier elementaren Rechnungsoperationen hervorgehen, wenn man noch das Ziehen der Quadratwurzel aus einer Summe zweier Quadrate als fünfte Rechnungsoperation zulässt. Wir sprechen dieses Resultat wie folgt aus:
+        </p>
+
+        <!-- Original: Satz 41. (statement upright in the original) -->
+        <theorem xml:id="kap7-satz-41">
+            <statement>
+                <p>
+                    Eine geometrische Konstruktionsaufgabe ist dann und nur dann durch Ziehen von Geraden und Abtragen von Strecken, d. h. mittels Lineals und Streckenübertragers lösbar, wenn bei der analytischen Behandlung der Aufgabe die Coordinaten der gesuchten Punkte solche Funktionen der Coordinaten der gegebenen Punkte sind, deren Herstellung nur rationale Operationen und die Operation des Ziehens der Quadratwurzel aus der Summe zweier Quadrate erfordert.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wir können aus diesem Satze sofort erkennen, dass nicht jede mittelst Zirkels lösbare Aufgabe auch allein mittelst Lineals und Streckenübertragers gelöst werden kann. Zu dem Zwecke
+            <!-- page 82 (PDF 88) -->
+            legen wir diejenige Geometrie zu Grunde, die in <xref ref="kap2-sec-9" text="custom">§ 9</xref> mit Hilfe des algebraischen Zahlenbereichs <m>\Omega</m> aufgebaut worden ist; in dieser Geometrie giebt es lediglich solche Strecken, die mittelst Lineals und Streckenübertragers konstruirbar sind, nämlich die durch Zahlen des Bereichs <m>\Omega</m> bestimmten Strecken.
+        </p>
+        <p>
+            Ist nun <m>\omega</m> irgend eine Zahl in <m>\Omega</m>, so erkennen wir aus der Definition des Bereichs <m>\Omega</m> leicht, dass auch jede zu <m>\omega</m> conjugirte algebraische Zahl in <m>\Omega</m> liegen muss, und da die Zahlen des Bereichs <m>\Omega</m> offenbar sämtlich reell sind, so folgt hieraus, dass der Bereich <m>\Omega</m> nur solche reelle algebraische Zahlen enthalten kann, deren Conjugirte ebenfalls reell sind.
+        </p>
+        <p>
+            <!-- The vertical bars round the inner \sqrt{2} are printed (zoomed at 500 dpi, PDF 88). -->
+            Wir stellen jetzt die Aufgabe, ein rechtwinkliges Dreieck mit der Hypotenuse 1 und einer Kathete <m>\lvert\sqrt{2}\rvert - 1</m> zu konstruiren. Nun kommt die algebraische Zahl <m>\sqrt{2\lvert\sqrt{2}\rvert - 2}</m>, die den Zahlenwert der anderen Kathete ausdrückt, im Zahlenbereich <m>\Omega</m> nicht vor, da die zu ihr konjugirte Zahl <m>\sqrt{-2\lvert\sqrt{2}\rvert - 2}</m> imaginär ausfällt. Die gestellte Aufgabe ist mithin in der zu Grunde gelegten Geometrie nicht lösbar, und kann daher überhaupt nicht mittelst Lineals und Streckenübertragers lösbar sein, obwohl die Konstruktion mittelst des Zirkels sofort ausführbar ist.
+        </p>
+    </section>
+
+    <!-- Original: § 38. -->
+    <section xml:id="kap7-sec-38">
+        <title>Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten</title>
+
+        <p>
+            Die Frage nach der Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers erfordert zu ihrer weiteren Behandlung einige Sätze zahlentheoretischen und algebraischen Charakters, die, wie mir scheint, auch an sich von Interesse sind.
+        </p>
+        <p>
+            Nach <em>Fermat</em> ist bekanntlich jede ganze rationale positive Zahl als Summe von vier Quadratzahlen darstellbar. Dieser Fermatsche Satz gestattet eine merkwürdige Verallgemeinerung von folgender Art:
+        </p>
+
+        <!-- Original: Definition. (unnumbered) -->
+        <definition xml:id="kap7-def-total-positiv">
+            <statement>
+                <p>
+                    Es sei <m>k</m> ein beliebiger Zahlkörper; der Grad dieses Körpers <m>k</m> heisse <m>m</m>, und die <m>m-1</m> zu <m>k</m> konjugirten Zahlkörper mögen mit <m>k', k'', \dots, k^{(m-1)}</m> bezeichnet werden. Trifft es sich, dass unter den <m>m</m> Körpern <m>k, k', \dots, k^{(m-1)}</m> einer oder mehrere aus lauter reellen Zahlen gebildet sind, so nennen wir diese
+                    <!-- page 83 (PDF 89) -->
+                    <!-- "k, k', ... k^{(s-1)}": printed without a comma before the last term. -->
+                    Körper selbst reell; es seien diese Körper etwa <m>k, k', \dots\ k^{(s-1)}</m>. Eine Zahl <m>\alpha</m> des Körpers <m>k</m> heisst in diesem Falle <em>total positiv in <m>k</m></em>, falls die <m>s</m> zu <m>\alpha</m> konjugirten bez. in <m>k, k', \dots, k^{(s-1)}</m> gelegenen Zahlen sämtlich positiv sind. Kommen dagegen in jedem der <m>m</m> Körper <m>k, k', \dots, k^{(m-1)}</m> auch imaginäre Zahlen vor, so heisst eine jede Zahl <m>\alpha</m> in <m>k</m> stets <em>total positiv</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Satz 42. (statement italic in the original) -->
+        <theorem xml:id="kap7-satz-42">
+            <statement>
+                <p>
+                    Jede total positive Zahl in <m>k</m> lässt sich als Summe von vier Quadraten darstellen, deren Basen ganze oder gebrochene Zahlen des Körpers <m>k</m> sind.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Der Beweis dieses Satzes bietet erhebliche Schwierigkeiten dar; er beruht wesentlich auf der Theorie der relativquadratischen Zahlkörper, die ich unlängst in mehreren Arbeiten<!-- Original: footnote 1), PDF 89 --><fn xml:id="kap7-fn-relativquadratisch"><articletitle>Ueber die Theorie der relativquadratischen Zahlkörper</articletitle>, <pubtitle>Jahresber. d. Deutschen Math.-Vereinigung</pubtitle> Bd. 6, 1899 und <pubtitle>Math. Ann.</pubtitle> Bd. 51; ferner: <articletitle>Ueber die Theorie der relativ-Abelschen Zahlkörper</articletitle>, <pubtitle>Nachr. d. K. Ges. d. Wiss. zu Göttingen</pubtitle> 1898.</fn> entwickelt habe. Es sei hier nur auf denjenigen Satz aus dieser Theorie hingewiesen, der die Bedingungen für die Lösbarkeit einer ternären Diophantischen Gleichung von der Gestalt
+            <md>
+                <mrow>\alpha\xi^2 + \beta\eta^2 + \gamma\zeta^2 = 0</mrow>
+            </md>
+            angiebt, worin die Coefficienten <m>\alpha, \beta, \gamma</m> gegebene Zahlen in <m>k</m> und <m>\xi, \eta, \zeta</m> gesuchte Zahlen in <m>k</m> bedeuten. Der Beweis des Satzes <xref ref="kap7-satz-42" text="custom">42</xref> wird durch wiederholte Anwendung des eben genannten Satzes erbracht.
+        </p>
+        <p>
+            Aus dem Satze <xref ref="kap7-satz-42" text="custom">42</xref> folgen eine Reihe von Sätzen über die Darstellung solcher rationaler Funktionen einer Veränderlichen mit rationalen Coefficienten, die niemals negative Werte haben; ich hebe nur den folgenden Satz hervor, der uns im nächsten Paragraphen von Nutzen sein wird.
+        </p>
+
+        <!-- Original: Satz 43. (statement upright in the original) -->
+        <theorem xml:id="kap7-satz-43">
+            <statement>
+                <p>
+                    Es bedeute <m>f(x)</m> eine solche ganze rationale Funktion von <m>x</m> mit rationalen Zahlencoefficienten, die niemals negative Werte annimmt, wenn man für <m>x</m> beliebige reelle Werte einsetzt: dann lässt sich <m>f(x)</m> stets als Quotient zweier Summen von Quadraten darstellen, so dass die sämtlichen Basen dieser Quadrate ganze rationale Funktionen von <m>x</m> mit rationalen Coefficienten sind.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Den Grad der vorgelegten Funktion <m>f(x)</m> wollen wir mit <m>m</m> bezeichnen; offenbar muss derselbe jedenfalls gerade sein. Für den Fall <m>m = 0</m>, d. h. wenn <m>f(x)</m> eine rationale Zahl ist, folgt die Richtigkeit des Satzes <xref ref="kap7-satz-43" text="custom">43</xref> unmittelbar aus dem Fermatschen Satze von der Darstellung einer positiven Zahl als Summe von vier Quadratzahlen. Wir nehmen nun an, der Satz sei
+                    <!-- page 84 (PDF 90) -->
+                    bereits für die Funktionen vom Grade <m>2, 4, 6, \dots, m-2</m> bewiesen, und zeigen dann seine Richtigkeit für den vorliegenden Fall einer Funktion <m>m^{\text{ten}}</m> Grades auf folgende Weise.
+                </p>
+                <p>
+                    Zunächst behandeln wir kurz die Annahme, dass <m>f(x)</m> in das Produkt von zwei oder mehreren ganzen Funktionen von <m>x</m> mit rationalen Coefficienten zerfällt. Ist <m>p(x)</m> eine solche in <m>f(x)</m> aufgehende Funktion, die selbst nicht mehr in ein Produkt von ganzen Funktionen mit rationalen Coefficienten zerlegt werden kann, so folgt aus dem vorausgesetzten definiten Charakter der Funktion <m>f(x)</m> leicht, dass der Faktor <m>p(x)</m> entweder in <m>f(x)</m> zu einer geraden Potenz erhoben vorkommen muss oder dass <m>p(x)</m> selbst definit, d. h. eine solche Funktion ist, die für reelle Werthe von <m>x</m> niemals negativ ausfällt. Im ersteren Falle ist der Quotient <m>\frac{f(x)}{\{p(x)\}^2}</m>, im letzteren Falle sind sowohl <m>p(x)</m> als auch <m>\frac{f(x)}{p(x)}</m> wiederum definite Funktionen und diese Funktionen besitzen einen geraden Grad <m>\lt m</m>. Zufolge unserer Annahme sind daher im ersteren Falle <m>\frac{f(x)}{\{p(x)\}^2}</m>, im letzteren Falle sowohl <m>p(x)</m> wie auch <m>\frac{f(x)}{p(x)}</m> als Quotienten von Quadratsummen von der im Satze <xref ref="kap7-satz-43" text="custom">43</xref> angegebenen Art darstellbar, und daher gestattet notwendig in beiden Fällen auch die Funktion <m>f(x)</m> die verlangte Darstellung.
+                </p>
+                <p>
+                    Wir behandeln nunmehr die Annahme, dass <m>f(x)</m> nicht in das Produkt von zwei ganzen Funktionen mit rationalen Coefficienten zerlegt werden kann. Die Gleichung <m>f(\vartheta) = 0</m> definirt dann einen algebraischen Zahlkörper <m>k(\vartheta)</m> vom <m>m</m>-ten Grade, der nebst seinen sämtlichen conjugirten Körpern imaginär ausfällt. Da somit nach der Definition, die wir dem Satze <xref ref="kap7-satz-42" text="custom">42</xref> vorangestellt haben, jede in <m>k(\vartheta)</m> gelegene Zahl, also auch insbesondere die Zahl <m>-1</m> total positiv in <m>k(\vartheta)</m> ist, so giebt es nach diesem Satz <xref ref="kap7-satz-42" text="custom">42</xref> eine Darstellung der Zahl <m>-1</m> als Summe von 4 Quadraten gewisser Zahlen in <m>k(\vartheta)</m>; es sei
+                    <!-- Original: (1), PDF 90 (number at the left margin) -->
+                    <md>
+                        <mrow xml:id="kap7-eq-1">-1 = \alpha^2 + \beta^2 + \gamma^2 + \delta^2, \tag{1}</mrow>
+                    </md>
+                    wobei <m>\alpha, \beta, \gamma, \delta</m> ganze oder gebrochene Zahlen in <m>k(\vartheta)</m> sind. Wir setzen
+                    <md>
+                        <mrow>\alpha \amp = a_1\vartheta^{m-1} + a_2\vartheta^{m-2} + \cdots + a_m = \varphi(\vartheta),</mrow>
+                        <mrow>\beta \amp = b_1\vartheta^{m-1} + b_2\vartheta^{m-2} + \cdots + b_m = \psi(\vartheta),</mrow>
+                        <mrow>\gamma \amp = c_1\vartheta^{m-1} + c_2\vartheta^{m-2} + \cdots + c_m = \chi(\vartheta),</mrow>
+                        <mrow>\delta \amp = d_1\vartheta^{m-1} + d_2\vartheta^{m-2} + \cdots + d_m = \varrho(\vartheta);</mrow>
+                    </md>
+                    <!-- page 85 (PDF 91) -->
+                    hierin bedeuten <m>a_1, a_2, \dots, a_m, \dots, d_1, d_2, \dots, d_m</m> rationale Zahlencoefficienten und <m>\varphi(\vartheta)</m>, <m>\psi(\vartheta)</m>, <m>\chi(\vartheta)</m>, <m>\varrho(\vartheta)</m> die betreffenden ganzen rationalen Funktionen vom <m>(m-1)</m>-ten Grade in <m>\vartheta</m>.
+                </p>
+                <p>
+                    Wegen <xref ref="kap7-eq-1" text="custom">(1)</xref> ist
+                    <!-- A speck after the second square, PDF 91; not a mark. -->
+                    <md>
+                        <mrow>1 + \{\varphi(\vartheta)\}^2 + \{\psi(\vartheta)\}^2 + \{\chi(\vartheta)\}^2 + \{\varrho(\vartheta)\}^2 = 0,</mrow>
+                    </md>
+                    und mit Rücksicht auf die Irreducibilität der Gleichung <m>f(x) = 0</m> stellt daher der Ausdruck
+                    <md>
+                        <mrow>F(x) = 1 + \{\varphi(x)\}^2 + \{\psi(x)\}^2 + \{\chi(x)\}^2 + \{\varrho(x)\}^2</mrow>
+                    </md>
+                    notwendig eine solche ganze rationale Funktion von <m>x</m> dar, die durch <m>f(x)</m> teilbar ist. <m>F(x)</m> ist offenbar eine definite Funktion vom <m>(2m-2)</m>-ten oder von niederem Grade und daher wird der Quotient <m>\frac{F(x)}{f(x)}</m> eine definite Funktion vom <m>(m-2)</m>-ten oder von niederem Grade in <m>x</m> mit rationalen Coefficienten. Infolgedessen lässt sich im Hinblick auf unsere Annahme <m>\frac{F(x)}{f(x)}</m> als Quotient zweier Summen von Quadraten von der im Satze <xref ref="kap7-satz-43" text="custom">43</xref> angegebenen Art darstellen, und da <m>F(x)</m> selbst eine solche Summe von Quadraten ist, so folgt, dass auch <m>f(x)</m> ein Quotient zweier Summen von Quadraten von der im Satze <xref ref="kap7-satz-43" text="custom">43</xref> angegebenen Art sein muss. Damit ist der Beweis des Satzes <xref ref="kap7-satz-43" text="custom">43</xref> vollständig erbracht.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Es dürfte sehr schwierig sein, die entsprechenden Thatsachen für ganze rationale Funktionen von zwei oder mehr Veränderlichen aufzustellen und zu beweisen, doch sei hier darauf hingewiesen, dass die Darstellbarkeit einer beliebigen definiten ganzen rationalen Funktion zweier Veränderlicher als Quotient von Quadratsummen ganzer Funktionen auf einem völlig anderen Wege von mir bewiesen worden ist <mdash/> unter der Voraussetzung, dass für die darstellenden Funktionen nicht blos rationale, sondern beliebige reelle Coefficienten zulässig sind<!-- Original: footnote 1), PDF 91 --><fn xml:id="kap7-fn-ternaer"><articletitle>Ueber ternäre definite Formen</articletitle>, <pubtitle>Acta Mathematica</pubtitle> Bd. 17.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 39. -->
+    <section xml:id="kap7-sec-39">
+        <title>Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers</title>
+
+        <p>
+            Es sei eine geometrische Konstruktionsaufgabe vorgelegt, die mittelst des Zirkels ausführbar ist; wir wollen dann ein Kriterium aufzustellen versuchen, welches unmittelbar aus der analytischen
+            <!-- page 86 (PDF 92) -->
+            Natur der Aufgabe und ihrer Lösungen beurteilen lässt, ob die Konstruktion auch allein mittelst Lineals und Streckenübertragers ausführbar ist. Wir werden bei dieser Untersuchung auf den folgenden Satz geführt:
+        </p>
+
+        <!-- Original: Satz 44. (statement italic in the original; "alle" twice letterspaced) -->
+        <theorem xml:id="kap7-satz-44">
+            <statement>
+                <p>
+                    Es sei eine geometrische Konstruktionsaufgabe vorgelegt von der Art, dass man bei analytischer Behandlung derselben die Coordinaten der gesuchten Punkte aus den Coordinaten der gegebenen Punkte lediglich durch rationale Operationen und durch Ziehen von Quadratwurzeln finden kann; es sei <m>n</m> die kleinste Anzahl der Quadratwurzeln, die hierbei zur Berechnung der Coordinaten der Punkte ausreichen: soll dann die vorgelegte Konstruktionsaufgabe sich auch allein durch Ziehen von Geraden und Abtragen von Strecken ausführen lassen, so ist dafür notwendig und hinreichend, dass die geometrische Aufgabe genau <m>2^n</m> reelle Lösungen besitzt und zwar für <em>alle</em> Lagen der gegebenen Punkte, d. h. für <em>alle</em> Werte der in den Coordinaten der gegebenen Punkte auftretenden willkürlichen Parameter.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wir beweisen diesen Satz <xref ref="kap7-satz-44" text="custom">44</xref> ausschliesslich für den Fall, dass die Coordinaten der gegebenen Punkte rationale Funktionen <em>eines</em> Parameters <m>p</m> mit rationalen Coefficienten sind.
+                </p>
+                <p>
+                    Die Notwendigkeit des aufgestellten Kriteriums leuchtet ein. Um zu zeigen, dass dasselbe auch hinreicht, setzen wir dieses Kriterium als erfüllt voraus und betrachten zunächst eine solche von jenen <m>n</m> Quadratwurzeln, die bei der Berechnung der Coordinaten der gesuchten Punkte <em>zuerst</em> zu ziehen ist. Der Ausdruck unter dieser Quadratwurzel ist eine rationale Funktion <m>f_1(p)</m> des Parameters <m>p</m> mit rationalen Coefficienten; diese rationale Funktion darf für beliebige reelle Parameterwerte <m>p</m> niemals negative Werte annehmen, da sonst entgegen der Voraussetzung die vorgelegte Aufgabe für gewisse Werte <m>p</m> imaginäre Lösungen haben müsste. Aus Satz <xref ref="kap7-satz-43" text="custom">43</xref> schliessen wir daher, dass <m>f_1(p)</m> als Quotient von Summen von Quadraten ganzer rationaler Funktionen darstellbar ist.
+                </p>
+                <p>
+                    Nunmehr zeigen die Formeln
+                    <md>
+                        <mrow>\sqrt{a^2 + b^2 + c^2} \amp = \sqrt{\left(\sqrt{a^2 + b^2}\right)^2 + c^2};</mrow>
+                        <mrow>\sqrt{a^2 + b^2 + c^2 + d^2} \amp = \sqrt{\left(\sqrt{a^2 + b^2 + c^2}\right)^2 + d^2},</mrow>
+                        <mrow>\ldots \amp \ldots \ldots \ldots \ldots \ldots \ldots \ldots</mrow>
+                    </md>
+                    dass allgemein das Ziehen der Quadratwurzel aus einer Summe von beliebig vielen Quadraten sich stets zurückführen lässt auf
+                    <!-- page 87 (PDF 93) -->
+                    wiederholtes Ziehen der Quadratwurzel aus der Summe zweier Quadrate.
+                </p>
+                <p>
+                    Nehmen wir diese Bemerkung mit dem vorigen Ergebnisse zusammen, so erkennen wir, dass der Ausdruck <m>\sqrt{f_1(p)}</m> gewiss mittelst Lineals und Streckenübertragers construirt werden kann.
+                </p>
+                <p>
+                    Wir betrachten ferner eine solche von den <m>n</m> Quadratwurzeln, die bei der Berechnung der Coordinaten der gesuchten Punkte <em>an zweiter Stelle</em> zu ziehen ist. Der Ausdruck unter dieser Quadratwurzel ist eine rationale Funktion <m>f_2(p, \sqrt{f_1})</m> des Parameters <m>p</m> und der zuerst betrachteten Quadratwurzel; auch diese Funktion <m>f_2</m> ist bei beliebigen reellen Parameterwerten <m>p</m> und für jedes Vorzeichen von <m>\sqrt{f_1}</m> niemals negativer Werte fähig, da sonst entgegen der Voraussetzung die vorgelegte Aufgabe unter ihren <m>2^n</m> Lösungen für gewisse Werte <m>p</m> auch imaginäre Lösungen haben müsste. Aus diesem Umstande folgt, dass <m>f_2</m> einer quadratischen Gleichung von der Gestalt
+                    <md>
+                        <mrow>f_2^2 - \varphi_1(p) f_2 + \psi_1(p) = 0</mrow>
+                    </md>
+                    genügen muss, worin <m>\varphi_1(p)</m> und <m>\psi_1(p)</m> notwendig solche rationale Funktionen von <m>p</m> mit rationalen Coefficienten sind, die für reelle Werte von <m>p</m> niemals negative Werte besitzen. Aus der letzteren quadratischen Gleichung entnehmen wir
+                    <md>
+                        <mrow>f_2 = \frac{f_2^2 + \psi_1(p)}{\varphi_1(p)}.</mrow>
+                    </md>
+                    Nun müssen wiederum nach Satz <xref ref="kap7-satz-43" text="custom">43</xref> die Funktionen <m>\varphi_1(p)</m> und <m>\psi_1(p)</m> Quotienten von Summen von Quadraten rationaler Funktionen sein und andererseits ist nach dem Vorigen der Ausdruck <m>f_2</m> mittelst Lineals und Streckenübertragers construirbar; der gefundene Ausdruck für <m>f_2</m> zeigt somit, dass <m>f_2</m> ein Quotient von Summen von Quadraten construirbarer Funktionen ist. Also lässt sich auch der Ausdruck <m>\sqrt{f_2}</m> mittelst Lineals und Streckenübertragers construiren.
+                </p>
+                <p>
+                    Ebenso wie der Ausdruck <m>f_2</m> erweist sich auch jede andere rationale Funktion <m>\varphi_2(p, \sqrt{f_1})</m> von <m>p</m> und <m>\sqrt{f_1}</m> als Quotient zweier Summen von Quadraten construirbarer Funktionen, sobald diese rationale Funktion <m>\varphi_2</m> die Eigenschaft besitzt, niemals negative Werte anzunehmen bei reellem Parameter <m>p</m> und für beiderlei Vorzeichen von <m>\sqrt{f_1}</m>.
+                </p>
+                <p>
+                    Diese Bemerkung gestattet uns, das eben begonnene Schlussverfahren in folgender Weise fortzusetzen.
+                </p>
+                <p>
+                    Es sei <m>f_3(p, \sqrt{f_1}, \sqrt{f_2})</m> ein solcher Ausdruck, der von den drei
+                    <!-- page 88 (PDF 94) -->
+                    Argumenten <m>p, \sqrt{f_1}, \sqrt{f_2}</m> in rationaler Weise abhängt und aus dem bei der analytischen Berechnung der Coordinaten der gesuchten Punkte <em>an dritter Stelle</em> die Quadratwurzel zu ziehen ist. Wie vorhin schliessen wir, dass <m>f_3</m> bei beliebigen reellen Werten <m>p</m> und für beiderlei Vorzeichen von <m>\sqrt{f_1}</m> und <m>\sqrt{f_2}</m> niemals negative Werte annehmen darf; dieser Umstand wiederum zeigt, dass <m>f_3</m> einer quadratischen Gleichung von der Gestalt
+                    <md>
+                        <mrow>f_3^2 - \varphi_2(p, \sqrt{f_1}) f_3 + \psi_2(p, \sqrt{f_1}) = 0</mrow>
+                    </md>
+                    genügen muss, worin <m>\varphi_2</m> und <m>\psi_2</m> solche rationale Funktionen von <m>p</m> und <m>\sqrt{f_1}</m> bedeuten, die für reelle Werte <m>p</m> und beiderlei Vorzeichen von <m>\sqrt{f_1}</m> negativer Werte nicht fähig sind. Da mithin <m>\varphi_2</m> und <m>\psi_2</m> nach der vorigen Bemerkung Quotienten zweier Summen von Quadraten construirbarer Ausdrücke sind, so folgt das gleiche auch für den Ausdruck
+                    <md>
+                        <mrow>f_3 = \frac{f_3^2 + \psi_2(p, \sqrt{f_1})}{\varphi_2(p, \sqrt{f_1})}</mrow>
+                    </md>
+                    und mithin ist auch <m>\sqrt{f_3}</m> mittelst Lineals und Streckenübertragers construirbar.
+                </p>
+                <p>
+                    Die Fortsetzung dieser Schlussweise führt zum Beweise des Satzes <xref ref="kap7-satz-44" text="custom">44</xref> in dem betrachteten Falle <em>eines</em> Parameters <m>p</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Die allgemeine Richtigkeit des Satzes <xref ref="kap7-satz-44" text="custom">44</xref> hängt davon ab, ob der Satz <xref ref="kap7-satz-43" text="custom">43</xref> in entsprechender Weise sich auf den Fall mehrerer Veränderlicher verallgemeinern lässt.
+        </p>
+        <p>
+            Als Beispiel für die Anwendung des Satzes <xref ref="kap7-satz-44" text="custom">44</xref> mögen die regulären mittelst Zirkels construirbaren Polygone dienen; in diesem Falle kommt ein willkürlicher Parameter <m>p</m> nicht vor, sondern die zu construirenden Ausdrücke stellen sämtlich algebraische Zahlen dar. Man sieht leicht, dass das Kriterium des Satzes <xref ref="kap7-satz-44" text="custom">44</xref> erfüllt ist, und somit ergiebt sich, dass man jene regulären Polygone auch allein mittelst Ziehens von Geraden und Abtragens von Strecken construiren kann <mdash/> ein Resultat, welches sich auch aus der Theorie der Kreisteilung direkt entnehmen lässt.
+        </p>
+        <p>
+            Was weitere aus der Elementargeometrie bekannte Konstruktionsaufgaben anbetrifft, so sei hier nur erwähnt, dass das Malfattische Problem, nicht aber die Apollonische Berührungsaufgabe allein mittelst Lineals und Streckenübertragers gelöst werden kann.
+        </p>
+    </section>
 </chapter>
