@@ -2,7 +2,799 @@
 <!-- Original: V. Der Desarguessche Satz -->
 <chapter xml:id="kap5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Der Desarguessche Satz</title>
-    <p>
-        Not yet transcribed (printed pages 49-71).
-    </p>
+    <!-- page 49 (PDF 55): the chapter begins in the lower half of the page, after the end of Kapitel IV. -->
+    <!-- Original: Kapitel V. Der Desarguessche Satz. -->
+    <!-- Letterspaced (gesperrt) words are marked em, like the italic ones. -->
+
+    <!-- Original: § 22. -->
+    <section xml:id="kap5-sec-22">
+        <title>Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome</title>
+
+        <p>
+            Von den im <xref ref="kap1" text="custom">Kapitel I</xref> aufgestellten Axiomen sind diejenigen der Gruppen II<mdash/>V sämtlich teils lineare, teils ebene Axiome; die Axiome <xref ref="kap1-axiom-I3" text="custom">3<mdash/>7</xref> der Gruppe I sind die einzigen räumlichen Axiome. Um die Bedeutung dieser räumlichen Axiome klar zu erkennen, denken wir uns irgend eine <em>ebene</em> Geometrie vorgelegt und untersuchen allgemein die Bedingungen dafür, dass diese ebene Geometrie sich als Teil einer räumlichen Geometrie auffassen lässt, in welcher wenigstens die Axiome der Gruppen I<mdash/>III sämtlich erfüllt sind.
+        </p>
+        <p>
+            Auf Grund der Axiome der Gruppen I<mdash/>III ist es bekanntlich leicht möglich, den sogenannten Desarguesschen Satz zu beweisen; derselbe ist ein ebener Schnittpunktsatz. Wir nehmen insbesondere die Gerade, auf der die Schnittpunkte entsprechender Seiten der beiden Dreiecke liegen sollen, zur <q>Unendlichfernen</q>, wie man sagt, und bezeichnen den so entstehenden Satz nebst seiner Umkehrung schlechthin als Desarguesschen Satz; dieser Satz lautet, wie folgt:
+        </p>
+
+        <!-- Original: Satz 32. (Desarguesscher Satz.) The statement is set upright. -->
+        <theorem xml:id="kap5-satz-32">
+            <title>Desarguesscher Satz</title>
+            <statement>
+                <p>
+                    Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass je zwei entsprechende Seiten einander parallel sind, so laufen die Verbindungslinien der entsprechenden Ecken durch ein und denselben Punkt oder sind einander parallel, und umgekehrt:
+                </p>
+                <p>
+                    Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass die Verbindungslinien der entsprechenden Ecken durch einen Punkt
+                    <!-- page 50 (PDF 56) -->
+                    laufen oder einander parallel sind, und wenn ferner zwei Paare entsprechender Seiten in den Dreiecken einander parallel sind, so sind auch die dritten Seiten der beiden Dreiecke einander parallel.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered figure, set inside the statement of Satz 32, between "zwei Paare" and "entsprechender Seiten" (PDF 56). -->
+        <!-- It has no number and no caption in the original, so it is a bare image, not a figure. -->
+        <image source="kap5-figure-1" width="60%">
+            <description>
+                <p>
+                    Zwei Dreiecke mit paarweise parallelen Seiten, ein grosses und ein kleines, beide mit einer Ecke auf einer gemeinsamen waagrechten Grundlinie. Von der linken Ecke der Grundlinie gehen zwei Geraden aus: eine steile, die durch die obere Ecke des grossen und die linke Ecke des kleinen Dreiecks läuft und über das grosse Dreieck hinaus verlängert ist, und eine flachere, die durch die rechten Ecken der beiden Dreiecke läuft. Die Verbindungslinien entsprechender Ecken treffen sich so in einem Punkt.
+                </p>
+            </description>
+        </image>
+
+        <p>
+            Wie bereits erwähnt, ist der Satz <xref ref="kap5-satz-32" text="custom">32</xref> eine Folge der Axiome I<mdash/>III; dieser Thatsache gemäss ist die Gültigkeit des Desarguesschen Satzes in der Ebene jedenfalls eine <em>notwendige</em> Bedingung dafür, dass die Geometrie dieser Ebene sich als Teil einer räumlichen Geometrie auffassen lässt, in welcher die Axiome der Gruppen I<mdash/>III sämtlich erfüllt sind.
+        </p>
+        <p>
+            Wir nehmen nun wie in den Kapiteln <xref ref="kap3" text="custom">III</xref> und <xref ref="kap4" text="custom">IV</xref> eine <em>ebene</em> Geometrie an, in welcher die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref> und II<mdash/>IV gelten, und denken uns in derselben nach § 15<!-- XREF: kap3, § 15 --> eine Streckenrechnung eingeführt: dann lässt sich, wie in § 17<!-- XREF: kap3, § 17 --> dargelegt worden ist, jedem Punkte der Ebene ein Paar von Strecken <m>(x, y)</m> und jeder Geraden ein Verhältnis von drei Strecken <m>(u:v:w)</m> zuordnen derart, dass die lineare Gleichung
+            <md>
+                <mrow>ux+vy+w = 0</mrow>
+            </md>
+            die Bedingung für die vereinigte Lage von Punkt und Gerade darstellt. Das System aller Strecken in unserer Geometrie bildet nach § 17<!-- XREF: kap3, § 17 --> einen Zahlenbereich, für welchen die in § 13<!-- XREF: kap3, § 13 --> aufgezählten Eigenschaften 1<mdash/>16<!-- XREF: kap3, § 13, the rules 1-16 --> bestehen, und wir können daher mittelst dieses Zahlenbereiches, ähnlich wie es in <xref ref="kap2-sec-9" text="custom">§ 9</xref> oder <xref ref="kap2-sec-12" text="custom">§ 12</xref> mittelst des Zahlensystems <m>\Omega</m> bez. <m>\Omega(t)</m> geschehen ist, eine räumliche Geometrie construiren: wir setzen zu dem Zwecke fest, dass ein System von drei Strecken <m>(x, y, z)</m> einen Punkt, die Verhältnisse von vier Strecken <m>(u:v:w:r)</m> eine Ebene darstellen möge, während die Geraden als Schnitte zweier Ebenen definirt sind; dabei drückt die lineare Gleichung
+            <md>
+                <mrow>ux+vy+wz+r = 0</mrow>
+            </md>
+            aus, dass der Punkt <m>(x, y, z)</m> auf der Ebene <m>(u:v:w:r)</m> liegt. Was endlich die Anordnung der Punkte auf einer Geraden oder
+            <!-- page 51 (PDF 57) -->
+            der Punkte einer Ebene in Bezug auf eine Gerade in ihr oder endlich die Anordnung der Punkte in Bezug auf eine Ebene im Raume anbetrifft, so wird diese in analoger Weise durch Ungleichungen zwischen Strecken bestimmt, wie dies in <xref ref="kap2-sec-9" text="custom">§ 9</xref> für die Ebene geschehen ist.
+        </p>
+        <p>
+            Da wir durch das Einsetzen des Wertes <m>z = 0</m> die ursprüngliche ebene Geometrie wieder gewinnen, so erkennen wir, dass unsere ebene Geometrie als Teil einer räumlichen Geometrie betrachtet werden kann. Nun ist hierfür die Gültigkeit des Desarguesschen Satzes nach den obigen Ausführungen eine notwendige Bedingung, und daher folgt, dass in der angenommenen ebenen Geometrie auch der Desarguessche Satz gelten muss.
+        </p>
+        <p>
+            Wir bemerken, dass die eben gefundene Thatsache sich auch direkt aus dem Satze 23<!-- XREF: kap3, Satz 23 --> in der Lehre von den Proportionen ohne Mühe ableiten lässt.
+        </p>
+    </section>
+
+    <!-- Original: § 23. -->
+    <section xml:id="kap5-sec-23">
+        <title>Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome</title>
+
+        <p>
+            Wir untersuchen nun die Frage, ob in der ebenen Geometrie auch ohne Hülfe der Congruenzaxiome der Desarguessche Satz bewiesen werden kann, und gelangen dabei zu folgendem Resultate:
+        </p>
+
+        <!-- Original: Satz 33. The statement is italic; the axiom labels in it are upright, "Satz 32" and "nicht" letterspaced. -->
+        <theorem xml:id="kap5-satz-33">
+            <statement>
+                <p>
+                    Es giebt eine ebene Geometrie, in welcher die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/><xref ref="kap1-axiom-III" text="custom">III</xref>, <xref ref="kap1-axiom-IV1" text="custom">IV 1<mdash/>5</xref>, <xref ref="kap1-axiom-V" text="custom">V</xref>, d. h. sämtliche linearen und ebenen Axiome mit Ausnahme des Congruenzaxioms <xref ref="kap1-axiom-IV6" text="custom">IV 6</xref> erfüllt sind, während der Desarguessche Satz (<em>Satz <xref ref="kap5-satz-32" text="custom">32</xref></em>) <em>nicht</em> gilt. Der Desarguessche Satz kann mithin aus den genannten Axiomen allein nicht gefolgert werden: es bedarf zum Beweise desselben notwendig entweder der räumlichen Axiome oder der sämtlichen Congruenzaxiome.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wir wählen in der gewöhnlichen ebenen Geometrie, deren Möglichkeit bereits im <xref ref="kap2" text="custom">Kapitel II</xref> <xref ref="kap2-sec-9" text="custom">§ 9</xref> erkannt worden ist, irgend zwei zu einander senkrechte Gerade als Coordinatenaxen <m>X</m>, <m>Y</m> und denken uns um den Nullpunkt <m>O</m> dieses Coordinatensystems als Mittelpunkt eine Ellipse mit den Halbaxen <m>1</m> und <m>\frac{1}{2}</m> construirt; endlich bezeichnen wir mit <m>F</m> den Punkt, welcher in der Entfernung <m>\frac{3}{2}</m> von <m>O</m> auf der positiven <m>X</m>-Axe liegt.
+                </p>
+                <p>
+                    Wir fassen nun die Gesamtheit aller Kreise ins Auge, welche die Ellipse in vier reellen <mdash/> getrennten oder beliebig zusammenfallenden <mdash/> Punkten schneiden, und suchen unter allen auf diesen Kreisen gelegenen Punkten denjenigen Punkt zu bestimmen, der auf der positiven <m>X</m>-Axe am weitesten vom Nullpunkt entfernt
+                    <!-- page 52 (PDF 58) -->
+                    ist. Zu dem Zwecke gehen wir von einem beliebigen Kreise aus, der die Ellipse in vier Punkten schneidet und die positive <m>X</m>-Axe im Punkte <m>C</m> treffen möge. Diesen Kreis denken wir uns dann um den Punkt <m>C</m> derart gedreht, dass zwei von den vier Schnittpunkten oder mehr in einen einzigen Punkt <m>A</m> zusammenfallen, während die übrigen reell bleiben. Der so entstehende Berührungskreis werde alsdann vergrössert derart, dass stets der Punkt <m>A</m> Berührungspunkt mit der Ellipse bleibt; hierdurch gelangen wir notwendig zu einem Kreise, der die Ellipse entweder noch in einem anderen Punkte <m>B</m> berührt oder in <m>A</m> mit der Ellipse eine vierpunktige Berührung aufweist und der überdies die positive <m>X</m>-Axe in einem entfernteren Punkte als <m>C</m> trifft. Der gesuchte entfernteste Punkt wird sich demnach unter denjenigen Punkten befinden, die von den doppeltberührenden ausserhalb der Ellipse verlaufenden Kreisen auf der positiven <m>X</m>-Axe ausgeschnitten werden. Die doppeltberührenden ausserhalb der Ellipse verlaufenden Kreise liegen nun, wie man leicht sieht, sämtlich zur <m>Y</m>-Axe symmetrisch. Es seien <m>a</m>, <m>b</m> die Coordinaten irgend eines Punktes der Ellipse: dann lehrt eine leichte Rechnung, dass der in diesem Punkte berührende zur <m>Y</m>-Axe symmetrische Kreis auf der positiven <m>X</m>-Axe die Strecke
+                    <md>
+                        <mrow>x = \left|\sqrt{1+3b^2}\,\right|</mrow>
+                    </md>
+                    abschneidet. Der grösstmögliche Wert dieses Ausdrucks tritt für <m>b = \frac{1}{2}</m> ein und wird somit gleich <m>\frac{1}{2}\left|\sqrt{7}\,\right|</m>. Da der vorhin mit <m>F</m> bezeichnete Punkt auf der <m>X</m>-Axe die Abscisse <m>\frac{3}{2} \gt \frac{1}{2}\left|\sqrt{7}\,\right|</m> aufweist, so folgt, dass <em>unter den die Ellipse viermal treffenden Kreisen sich gewiss keiner befindet, der durch den Punkt <m>F</m> läuft</em>.
+                </p>
+                <p>
+                    Nunmehr stellen wir uns eine neue ebene Geometrie in folgender Weise her. Als Punkte der neuen Geometrie nehmen wir die Punkte der <m>XY</m>-Ebene; als Gerade der neuen Geometrie nehmen wir diejenigen Geraden der <m>XY</m>-Ebene unverändert, welche die feste Ellipse berühren oder gar nicht treffen; ist dagegen <m>g</m> eine Gerade der <m>XY</m>-Ebene, die die Ellipse in zwei Punkten <m>P</m> und <m>Q</m> trifft, so construiren wir durch <m>P</m>, <m>Q</m> und den festen Punkt <m>F</m> einen Kreis; dieser Kreis hat, wie aus dem oben Bewiesenen hervorgeht, keinen weiteren Punkt mit der Ellipse gemein. Wir denken uns nun an Stelle des zwischen <m>P</m> und <m>Q</m> innerhalb der Ellipse gelegenen Stückes der Geraden <m>g</m> denjenigen Bogen des eben construirten Kreises gesetzt, der zwischen <m>P</m> und <m>Q</m> innerhalb der Ellipse verläuft. Den Linienzug, welcher aus den beiden
+                    <!-- page 53 (PDF 59) -->
+                    von <m>P</m> und <m>Q</m> ausgehenden unendlichen Stücken der Geraden <m>g</m> und dem eben construirten Kreisbogen <m>PQ</m> besteht, nehmen wir als Gerade der neu herzustellenden Geometrie. Denken wir uns für alle Geraden der <m>XY</m>-Ebene die entsprechenden Linienzüge construirt, so entsteht ein System von Linienzügen, welche, als Gerade einer Geometrie aufgefasst, offenbar den Axiomen <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref> und <xref ref="kap1-axiom-III" text="custom">III</xref> genügen. Bei Festsetzung der natürlichen Anordnung für die Punkte und Geraden in unserer neuen Geometrie erkennen wir unmittelbar, dass auch die Axiome II gültig sind.
+                </p>
+                <p>
+                    Ferner nennen wir zwei Strecken <m>AB</m> und <m>A'B'</m> in unserer neuen Geometrie congruent, wenn der zwischen <m>A</m> und <m>B</m> verlaufende Linienzug die gleiche natürliche Länge hat, wie der zwischen <m>A'</m> und <m>B'</m> verlaufende Linienzug.
+                </p>
+                <p>
+                    Endlich bedürfen wir einer Festsetzung betreffs der Congruenz der Winkel. Sobald keiner von den Scheiteln der zu vergleichenden Winkel auf der Ellipse liegt, nennen wir zwei Winkel einander congruent, wenn sie im gewöhnlichen Sinne einander gleich sind. Im anderen Falle treffen wir folgende Festsetzung. Es
+                    <!-- page 54 (PDF 60) -->
+                    mögen die Punkte <m>A</m>, <m>B</m>, <m>C</m> in dieser Reihenfolge und die Punkte <m>A'</m>, <m>B'</m> <m>C'</m> in dieser Reihenfolge je auf einer Geraden unserer neuen Geometrie liegen; <m>D</m> sei ein Punkt ausserhalb der Geraden <m>ABC</m> und <m>D'</m> ein Punkt ausserhalb der Geraden <m>A'B'C'</m>: dann mögen für die Winkel zwischen diesen Geraden in unserer neuen Geometrie die Congruenzen
+                    <md>
+                        <mrow>\sphericalangle ABD \equiv \sphericalangle A'B'D' \quad\text{und}\quad \sphericalangle CBD \equiv \sphericalangle C'B'D'</mrow>
+                    </md>
+                    gelten, sobald für die natürlichen Winkel zwischen den entsprechenden Linienzügen in der gewöhnlichen Geometrie die Proportion
+                    <md>
+                        <mrow>\sphericalangle ABD : \sphericalangle CBD = \sphericalangle A'B'D' : \sphericalangle C'B'D'</mrow>
+                    </md>
+                    erfüllt ist. Bei diesen Festsetzungen sind auch die Axiome <xref ref="kap1-axiom-IV1" text="custom">IV 1<mdash/>5</xref> und <xref ref="kap1-axiom-V" text="custom">V</xref> gültig.
+                </p>
+
+                <!-- Original: Fig. 36. (PDF 59, set between "welche, als" and "Gerade einer Geometrie") -->
+                <figure xml:id="kap5-fig-36">
+                    <caption/>
+                    <image source="kap5-figure-2" width="100%">
+                        <description>
+                            <p>
+                                Ein rechtwinkliges Achsenkreuz mit den Achsen <m>X</m> (nach rechts) und <m>Y</m> (nach oben) und dem Nullpunkt <m>O</m>. Um <m>O</m> liegt eine waagrechte Ellipse; ihre Scheitel sind mit 1,0 auf der <m>X</m>-Achse und 0,½ auf der <m>Y</m>-Achse beschriftet. Rechts ausserhalb der Ellipse liegt auf der <m>X</m>-Achse der Punkt <m>F</m> mit der Beschriftung 3/2,0. Mehrere gerade Linien schneiden die Ellipse oder berühren sie; eine Gerade schneidet sie in den Punkten <m>P</m> (links unten) und <m>Q</m> (oben rechts), und zwischen <m>P</m> und <m>Q</m> verläuft innerhalb der Ellipse ein Kreisbogen. Gestrichelt sind die Fortsetzungen solcher Kreise ausserhalb der Ellipse gezeichnet, die durch <m>F</m> laufen.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <!-- Original: Fig. 37. (PDF 60) -->
+                <figure xml:id="kap5-fig-37">
+                    <caption/>
+                    <image source="kap5-figure-3" width="57%">
+                        <description>
+                            <p>
+                                Eine waagrechte Ellipse, die von zwei Linienzügen der neuen Geometrie durchquert wird. Links läuft ein Linienzug von <m>A</m> unten durch den Punkt <m>B</m> innerhalb der Ellipse nach <m>C</m> oben; von <m>B</m> geht ein weiterer Linienzug nach <m>D</m> links oben, und ein Bogen bezeichnet den Winkel bei <m>B</m>. Rechts läuft ein Linienzug von <m>A'</m> oben nach <m>C'</m> unten; er trifft den unteren Rand der Ellipse im Punkt <m>B'</m>, von dem ein Strahl nach <m>D'</m> rechts unten ausgeht, und Bögen bezeichnen die Winkel bei <m>B'</m>.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Um einzusehen, dass in unserer neu hergestellten Geometrie der Desarguessche Satz nicht gilt, betrachten wir folgende drei gewöhnliche gerade Linien in der <m>XY</m>-Ebene: die <m>X</m>-Axe, die <m>Y</m>-Axe und die Gerade, welche die beiden Ellipsenpunkte <m>x = \frac{3}{5}</m>, <m>y = \frac{2}{5}</m> und <m>x = -\frac{3}{5}</m>, <m>y = -\frac{2}{5}</m> mit einander verbindet. Da diese drei gewöhnlichen geraden Linien durch den Nullpunkt <m>O</m> laufen, so können wir leicht zwei solche Dreiecke angeben, deren Ecken bez. auf jenen drei Geraden liegen, deren entsprechende Seiten paarweise einander parallel laufen und die sämtlich ausserhalb der Ellipse gelegen sind. Da die Linienzüge, welche aus den genannten drei geraden Linien entspringen, sich, wie Figur <xref ref="kap5-fig-38" text="custom">38</xref>
+                    <!-- page 55 (PDF 61) -->
+                    zeigt und wie man leicht durch Rechnung bestätigt, nicht in einem Punkte treffen, so folgt, dass der Desarguessche Satz in der neuen ebenen Geometrie für die beiden vorhin construirten Dreiecke gewiss nicht gilt.
+                </p>
+
+                <!-- Original: Fig. 38. (PDF 61, set between "nicht in" and "einem Punkte treffen") -->
+                <figure xml:id="kap5-fig-38">
+                    <caption/>
+                    <image source="kap5-figure-4" width="100%">
+                        <description>
+                            <p>
+                                Ein Achsenkreuz mit den Achsen <m>X</m> und <m>Y</m> und dem Nullpunkt <m>O</m>, darum eine waagrechte Ellipse mit den Scheiteln −1,0 und 1,0 auf der <m>X</m>-Achse und 0,½ und 0,−½ auf der <m>Y</m>-Achse. Eine Gerade durch <m>O</m> trifft die Ellipse in den Punkten 3/5, 2/5 (oben rechts) und −3/5, −2/5 (unten links). Rechts ausserhalb der Ellipse liegt auf der <m>X</m>-Achse der Punkt <m>F</m> mit der Beschriftung 3/2,0. Die Stücke der drei Geraden (der beiden Achsen und der schrägen Geraden) innerhalb der Ellipse sind gestrichelt, und an ihrer Stelle verlaufen Kreisbögen, deren gestrichelte Fortsetzungen ausserhalb der Ellipse durch <m>F</m> laufen; die drei entstehenden Linienzüge gehen nicht durch einen gemeinsamen Punkt.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Die von uns hergestellte ebene Geometrie dient zugleich als Beispiel einer ebenen Geometrie, in welcher die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/><xref ref="kap1-axiom-III" text="custom">III</xref>, <xref ref="kap1-axiom-IV1" text="custom">IV 1<mdash/>5</xref>, <xref ref="kap1-axiom-V" text="custom">V</xref> gültig sind, und die sich dennoch <em>nicht</em> als Teil einer räumlichen Geometrie auffassen lässt.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: § 24. -->
+    <section xml:id="kap5-sec-24">
+        <title>Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes</title>
+
+        <p>
+            Um die Bedeutung des Desarguesschen Satzes (Satz <xref ref="kap5-satz-32" text="custom">32</xref>) vollständig zu erkennen, legen wir eine ebene Geometrie zu Grunde, in welcher die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/><xref ref="kap1-axiom-III" text="custom">III</xref>, d. h. die sämtlichen ebenen Axiome der ersten drei Axiomgruppen gültig sind, und führen in diese Geometrie <em>unabhängig von den Congruenzaxiomen</em> auf folgende Weise eine neue Streckenrechnung ein.
+        </p>
+        <p>
+            Wir nehmen in der Ebene zwei feste Geraden an, die sich in dem Punkte <m>O</m> schneiden mögen, und rechnen im Folgenden nur mit solchen Strecken, deren Anfangspunkt <m>O</m> ist und deren Endpunkte auf einer dieser beiden festen Geraden liegen. Auch
+            <!-- page 56 (PDF 62) -->
+            den Punkt <m>O</m> allein bezeichnen wir als Strecke und nennen ihn dann die Strecke <m>0</m>, in Zeichen
+            <md>
+                <mrow>OO = 0 \quad\text{oder}\quad 0 = OO.</mrow>
+            </md>
+        </p>
+        <p>
+            Es seien <m>E</m> und <m>E'</m> je ein bestimmter Punkt auf den festen Geraden durch <m>O</m>; dann bezeichnen wir die beiden Strecken <m>OE</m> und <m>OE'</m> als die Strecken <m>1</m>, in Zeichen:
+            <md>
+                <mrow>OE = OE' = 1 \quad\text{oder}\quad 1 = OE = OE'.</mrow>
+            </md>
+            Die Gerade <m>EE'</m> nennen wir kurz die Einheitsgerade. Sind ferner <m>A</m> und <m>A'</m> Punkte auf den Geraden <m>OE</m> bez. <m>OE'</m> und läuft die Verbindungsgerade <m>AA'</m> parallel zu <m>EE'</m>, so nennen wir die Strecken <m>OA</m> und <m>OA'</m> einander gleich, in Zeichen:
+            <md>
+                <mrow>OA = OA' \quad\text{oder}\quad OA' = OA.</mrow>
+            </md>
+        </p>
+        <p>
+            Um zunächst die Summe der Strecken <m>a = OA</m> und <m>b = OB</m> zu definiren, construire man <m>AA'</m> parallel zur Einheitsgeraden <m>EE'</m> und ziehe sodann durch <m>A'</m> eine Parallele zu <m>OE</m> und durch <m>B</m> eine Parallele zu <m>OE'</m>. Diese beiden Parallelen mögen sich in <m>A''</m> schneiden. Endlich ziehe man durch <m>A''</m> zur Einheitsgeraden <m>EE'</m> eine Parallele; dieselbe treffe die festen Geraden <m>OE</m> und <m>OE'</m> in <m>C</m> und <m>C'</m>: dann heisse <m>c = OC = OC'</m> die <em>Summe</em> der Strecke <m>a = OA</m> mit der Strecke <m>b = OB</m>, in Zeichen:
+            <md>
+                <mrow>c = a+b \quad\text{oder}\quad a+b = c.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 39. (PDF 62, set between "OE und" and "OE' in C und C'") -->
+        <figure xml:id="kap5-fig-39">
+            <caption/>
+            <image source="kap5-figure-5" width="54%">
+                <description>
+                    <p>
+                        Zwei feste Geraden durch <m>O</m>: eine waagrechte und eine schräg nach rechts oben steigende. Auf der waagrechten liegen von links nach rechts <m>O</m>, <m>A</m> (Strecke <m>a</m>), <m>E</m> (Strecke 1), <m>B</m> (Strecke <m>b</m>) und <m>C</m> (Strecke <m>a+b</m>); auf der schrägen liegen <m>A'</m> (beschriftet <m>a</m>), <m>E'</m> (beschriftet 1) und <m>C'</m> (beschriftet <m>a+b</m>). Die Strecken <m>AA'</m>, <m>EE'</m> und <m>CC'</m> sind einander parallel. Durch <m>A'</m> läuft eine Parallele zur waagrechten Geraden und durch <m>B</m> eine Parallele zur schrägen; beide treffen sich im Punkt <m>A''</m>, der auf <m>CC'</m> liegt.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Um das Produkt einer Strecke <m>a = OA</m> in eine Strecke <m>b = OB</m> zu definiren, bedienen wir uns genau der in § 15<!-- XREF: kap3, § 15 --> angegebenen Konstruktion, nur dass an Stelle der Schenkel des rechten Winkels hier die beiden festen Geraden <m>OE</m> und <m>OE'</m> treten. Die Konstruktion ist demnach folgende. Man bestimme auf <m>OE'</m> den Punkt <m>A'</m>, sodass <m>AA'</m> parallel der Einheitsgeraden <m>EE'</m> wird, verbinde
+            <!-- page 57 (PDF 63) -->
+            <m>E</m> mit <m>A'</m> und ziehe durch <m>B</m> eine Parallele zu <m>EA'</m>; trifft diese Parallele die feste Gerade <m>OE'</m> im Punkte <m>C'</m>, so heisst <m>c = OC'</m> das Produkt der Strecke <m>a = OA</m> in die Strecke <m>b = OB</m>, in Zeichen:
+            <md>
+                <mrow>c = ab \quad\text{oder}\quad ab = c.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 40. (PDF 63, set between "zu EA'; trifft" and "diese Parallele") -->
+        <figure xml:id="kap5-fig-40">
+            <caption/>
+            <image source="kap5-figure-6" width="74%">
+                <description>
+                    <p>
+                        Zwei feste Geraden durch <m>O</m>, eine waagrechte und eine schräg steigende. Auf der waagrechten liegen <m>A</m> (Strecke <m>a</m>), <m>E</m> (Strecke 1) und weit rechts <m>B</m> (Strecke <m>b</m>); auf der schrägen liegen von unten nach oben <m>A'</m> (beschriftet <m>a</m>), <m>E'</m> (beschriftet 1) und <m>C'</m> (beschriftet <m>ab</m>). Die Strecken <m>AA'</m> und <m>EE'</m> sind parallel, ebenso <m>EA'</m> und <m>BC'</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 25. -->
+    <section xml:id="kap5-sec-25">
+        <title>Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung</title>
+
+        <p>
+            Wir untersuchen jetzt, welche von den in § 13<!-- XREF: kap3, § 13 --> aufgestellten Rechnungsgesetzen für unsere neue Streckenrechnung gültig sind, wenn wir eine ebene Geometrie zu Grunde legen, in der die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/><xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind und überdies der Desarguessche Satz gilt.
+        </p>
+        <p>
+            Vor Allem wollen wir beweisen, dass für die in <xref ref="kap5-sec-24" text="custom">§ 24</xref> definirte Addition der Strecken das <em>commutative</em> Gesetz
+            <md>
+                <mrow>a+b = b+a</mrow>
+            </md>
+            gilt. Es sei
+            <md>
+                <mrow>a \amp = OA = OA',</mrow>
+                <mrow>b \amp = OB = OB',</mrow>
+            </md>
+            wobei unserer Festsetzung entsprechend <m>AA'</m> und <m>BB'</m> der Einheitsgeraden parallel sind. Nun construiren wir die Punkte <m>A''</m> und <m>B''</m>, indem wir <m>A'A''</m> sowie <m>B'B''</m> parallel <m>OA</m> und ferner <m>AB''</m> und <m>BA''</m> parallel <m>OA'</m> ziehen; wie man sofort sieht, sagt dann unsere Behauptung aus, dass die Verbindungslinie <m>A''B''</m> parallel mit <m>AA'</m> läuft. Die Richtigkeit dieser Behauptung erkennen wir auf Grund des Desarguesschen Satzes (Satz <xref ref="kap5-satz-32" text="custom">32</xref>) wie folgt.
+        </p>
+
+        <!-- page 58 (PDF 64) -->
+        <!-- Original: Fig. 41. (PDF 64, set at the left of the first paragraph; the formula under the drawing is its caption) -->
+        <figure xml:id="kap5-fig-41">
+            <caption><m>a+b = b+a</m></caption>
+            <image source="kap5-figure-7" width="46%">
+                <description>
+                    <p>
+                        Zwei feste Geraden durch <m>O</m>, eine waagrechte und eine schräg steigende. Auf der waagrechten liegen <m>A</m> (Strecke <m>a</m>), <m>B</m> (Strecke <m>b</m>) und <m>C</m>; auf der schrägen liegen von unten nach oben <m>A'</m> (beschriftet <m>a</m>), <m>B'</m> (beschriftet <m>b</m>) und <m>C'</m>. Waagrechte Parallelen durch <m>A'</m> und <m>B'</m> und schräge Parallelen durch <m>A</m> und <m>B</m> bilden die Punkte <m>A''</m> und <m>B''</m>, die auf der Strecke <m>CC'</m> liegen. Gestrichelt sind die Gerade von <m>O</m> durch den Punkt <m>F</m> zum Punkt <m>D</m> rechts neben <m>B''</m> sowie die Verbindungen von <m>D</m> mit <m>B''</m> und <m>A''</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Wir bezeichnen den Schnittpunkt von <m>AB''</m> und <m>A'A''</m> mit <m>F</m> und den Schnittpunkt von <m>BA''</m> und <m>B'B''</m> mit <m>D</m>; dann sind in den Dreiecken <m>AA'F</m> und <m>BB'D</m> die entsprechenden Seiten einander parallel. Mittelst des Desarguesschen Satzes schliessen wir hieraus, dass die drei Punkte <m>O</m>, <m>F</m>, <m>D</m> in einer Geraden liegen. In Folge dieses Umstandes liegen die beiden Dreiecke <m>OAA'</m> und <m>DB''A''</m> derart, dass die Verbindungslinien entsprechender Ecken durch den nämlichen Punkt <m>F</m> laufen und da überdies zwei Paare entsprechender Seiten, nämlich <m>OA</m> und <m>DB''</m> sowie <m>OA'</m> und <m>DA''</m> einander parallel sind, so laufen nach der zweiten Aussage des Desarguesschen Satzes (Satz <xref ref="kap5-satz-32" text="custom">32</xref>) auch die dritten Seiten <m>AA'</m> und <m>B''A''</m> einander parallel.
+        </p>
+        <p>
+            Zum Beweise des <em>associativen</em> Gesetzes der Addition
+            <md>
+                <mrow>a+(b+c) = (a+b)+c</mrow>
+            </md>
+            dient die Figur <xref ref="kap5-fig-42" text="custom">42</xref>. Mit Berücksichtigung des eben bewiesenen commutativen Gesetzes der Addition spricht sich die obige Behauptung, wie man sieht, darin aus, dass die Gerade <m>A''B''</m> parallel der Einheitsgeraden verlaufen muss. Die Richtigkeit dieser Behauptung ist offenbar, da der schraffirte Teil der Figur <xref ref="kap5-fig-42" text="custom">42</xref> mit der Figur <xref ref="kap5-fig-41" text="custom">41</xref> genau übereinstimmt.
+        </p>
+
+        <!-- Original: Fig. 42. (PDF 64, set between "A''B'' parallel" and "der Einheitsgeraden"; the formula under the drawing is its caption) -->
+        <figure xml:id="kap5-fig-42">
+            <caption><m>a+(b+c) = (a+b)+c</m></caption>
+            <image source="kap5-figure-8" width="57%">
+                <description>
+                    <p>
+                        Zwei feste Geraden durch <m>O</m>, eine waagrechte und eine schräg steigende. Auf der waagrechten sind die Strecken <m>a</m>, <m>c</m>, <m>a+b</m> und <m>b+c</m> markiert, auf der schrägen von unten nach oben <m>b</m>, <m>a+b</m>, <m>b+c</m> und <m>a+b+c</m>. Parallele Linien bilden ein Gitter wie in Figur 41; der obere Teil der Figur mit den Punkten <m>A''</m> und <m>B''</m> ist schraffiert und stimmt mit Figur 41 überein.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- page 59 (PDF 65) -->
+    <!-- Original: § 26. -->
+    <section xml:id="kap5-sec-26">
+        <title>Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung</title>
+
+        <p>
+            Bei unseren Annahmen gilt auch für die Multiplikation der Strecken das <em>associative</em> Gesetz:
+            <md>
+                <mrow>a(bc) = (ab)c.</mrow>
+            </md>
+        </p>
+        <p>
+            Es seien auf der ersteren der beiden festen Geraden durch <m>O</m> die Strecken
+            <md>
+                <mrow>1 = OA, \quad b = OC, \quad c = OA'</mrow>
+            </md>
+            und auf der anderen Geraden die Strecken
+            <md>
+                <mrow>a = OG \quad\text{und}\quad b = OB</mrow>
+            </md>
+            gegeben. Um gemäss der Vorschrift in <xref ref="kap5-sec-24" text="custom">§ 24</xref> der Reihe nach die Strecken
+            <!-- "bc" twice in the first line, as printed (PDF 65). -->
+            <md>
+                <mrow>bc \amp = OB' \text{ und } bc = OC',</mrow>
+                <mrow>ab \amp = OD,</mrow>
+                <mrow>(ab)c \amp = OD'</mrow>
+            </md>
+            zu construiren, ziehen wir <m>A'B'</m> parallel <m>AB</m>, <m>B'C'</m> parallel <m>BC</m>, <m>CD</m> parallel <m>AG</m> sowie <m>A'D'</m> parallel <m>AD</m>; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch <m>CD</m> parallel <m>C'D'</m> sein muss. Bezeichnen wir nun den Schnittpunkt der Geraden <m>AD</m> und <m>BC</m> mit <m>F</m> und den Schnittpunkt der
+            <!-- page 60 (PDF 66) -->
+            Geraden <m>A'D'</m> und <m>B'C'</m> mit <m>F'</m>, so sind in den Dreiecken <m>ABF</m> und <m>A'B'F'</m> die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte <m>O</m>, <m>F</m>, <m>F'</m> auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke <m>CDF</m> und <m>C'D'F'</m> anwenden und erkennen hieraus, dass in der That <m>CD</m> parallel <m>C'D'</m> ist.
+        </p>
+
+        <!-- Original: Fig. 43. (PDF 65, set between "dass auch" and "CD parallel C'D'"; the formula under the drawing is its caption) -->
+        <figure xml:id="kap5-fig-43">
+            <caption><m>a(bc) = (ab)c</m></caption>
+            <image source="kap5-figure-9" width="86%">
+                <description>
+                    <p>
+                        Zwei feste Geraden durch <m>O</m>, eine waagrechte und eine schräg steigende. Auf der waagrechten liegen <m>A</m> (Strecke 1), <m>C</m> (Strecke <m>b</m>), <m>A'</m> (Strecke <m>c</m>) und weit rechts <m>C'</m> (Strecke <m>bc</m>). Auf der schrägen liegen von unten nach oben <m>G</m> (beschriftet <m>a</m>), <m>B</m> (<m>b</m>), <m>D</m> (<m>ab</m>), <m>B'</m> (<m>bc</m>) und <m>D'</m> (<m>abc</m>). Die Verbindungsstrecken <m>AB</m>, <m>A'B'</m>, <m>BC</m>, <m>B'C'</m>, <m>AD</m>, <m>A'D'</m>, <m>CD</m> und <m>C'D'</m> sind gezeichnet. Eine gestrichelte Gerade von <m>O</m> geht durch die Schnittpunkte <m>F</m> und <m>F'</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Wir beweisen endlich in unserer Streckenrechnung auf Grund des Desarguesschen Satzes die beiden distributiven Gesetze:
+            <md>
+                <mrow>a(b+c) = ab+ac</mrow>
+            </md>
+            und
+            <md>
+                <mrow>(a+b)c = ac+bc.</mrow>
+            </md>
+        </p>
+        <p>
+            Zum Beweise des <em>ersteren</em> Gesetzes dient die Figur <xref ref="kap5-fig-44" text="custom">44</xref><!-- Original: footnote 1), PDF 66 --><fn xml:id="kap5-fn-schaper">Die Figuren <xref ref="kap5-fig-44" text="custom">44</xref>, <xref ref="kap5-fig-45" text="custom">45</xref> und <xref ref="kap5-fig-47" text="custom">47</xref> hat Herr Dr. <em>von Schaper</em> entworfen und auch die zugehörigen Beweise ausgeführt.</fn>. In derselben ist
+            <md>
+                <mrow>\amp b = OA', \quad c = OC'</mrow>
+                <mrow>ab = OB', \quad \amp ab = OA'', \quad ac = OC'' \text{ u. s. f.}</mrow>
+            </md>
+            und es läuft
+            <!-- The second row repeats "parallel" and "parallel zur festen Geraden" by ditto marks, written as closing quotes. -->
+            <md>
+                <mrow>\amp B''D_2 \amp\amp \text{ parallel } \amp\amp C''D_1 \amp\amp \text{ parallel zur festen Geraden } OA',</mrow>
+                <mrow>\amp B'D_1 \amp\amp \quad\text{”} \amp\amp C'D_2 \amp\amp \quad\text{”} \qquad \text{”} \qquad \text{”} \qquad \text{”} \qquad OA'';</mrow>
+            </md>
+            ferner ist
+            <md>
+                <mrow>A'A'' \text{ parallel } C'C''</mrow>
+            </md>
+            und
+            <md>
+                <mrow>A'B'' \text{ parallel } B'A'' \text{ parallel } F'D_2 \text{ parallel } F''D_1.</mrow>
+            </md>
+            Die Behauptung läuft darauf hinaus, dass dann auch
+            <md>
+                <mrow>F'F'' \text{ parallel } A'A'' \text{ und } C'C''</mrow>
+            </md>
+            sein muss.
+        </p>
+        <p>
+            Wir construiren folgende Hülfslinien:
+            <md>
+                <mrow>\amp F''J \amp\amp \text{ parallel der festen Geraden } OA',</mrow>
+                <mrow>\amp F'J \amp\amp \quad\text{”} \qquad \text{”} \qquad \text{”} \qquad \text{”} \qquad OA'';</mrow>
+            </md>
+            die Schnittpunkte der Geraden <m>C''D_1</m> und <m>C'D_2</m>, <m>C''D_1</m> und <m>F'J</m>, <m>C'D_2</m> und <m>F''J</m> heissen <m>G</m>, <m>H_1</m>, <m>H_2</m>; endlich erhalten wir noch die weiteren in der Figur <xref ref="kap5-fig-44" text="custom">44</xref> punktirten Hülfslinien durch Verbindung bereits construirter Punkte.
+        </p>
+        <p>
+            In den beiden Dreiecken <m>A'B''C''</m> und <m>F'D_2G</m> laufen die Verbindungsgeraden entsprechender Ecken einander parallel; nach
+            <!-- page 61 (PDF 67) -->
+            der zweiten Aussage des Desarguesschen Satzes folgt daher, dass
+            <md>
+                <mrow>A'C'' \text{ parallel } F'G</mrow>
+            </md>
+            sein muss. In den beiden Dreiecken <m>A'C''F''</m> und <m>F'GH_2</m> laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
+            <md>
+                <mrow>A'F'' \text{ parallel } F'H_2</mrow>
+            </md>
+            sein muss. Da somit in den beiden wagerecht schraffirten Dreiecken <m>OA'F''</m> und <m>JH_2F'</m> die entsprechenden Seiten parallel sind, so lehrt der Desarguessche Satz, dass die drei Verbindungsgeraden
+            <md>
+                <mrow>OJ, \quad A'H_2, \quad F''F'</mrow>
+            </md>
+            sich in einem und demselben Punkte, etwa in <m>P</m>, treffen.
+            <!-- "cinem": e printed without its bar (PDF 67); read as "einem". -->
+        </p>
+
+        <!-- Original: Fig. 44. (PDF 67, set between "F'GH_2 laufen" and "ebenfalls"; the formula under the drawing is its caption) -->
+        <figure xml:id="kap5-fig-44">
+            <!-- The caption formula shows a stray mark between "+" and "ac" (PDF 67); not transcribed. -->
+            <caption><m>a(b+c) = ab+ac</m></caption>
+            <image source="kap5-figure-10" width="94%">
+                <description>
+                    <p>
+                        Zwei feste Geraden durch <m>O</m>, eine waagrechte und eine steil steigende. Auf der waagrechten liegen <m>A'</m> (Strecke <m>b</m>), <m>B'</m> (<m>ab</m>), <m>C'</m> (<m>c</m>) und <m>F'</m> (<m>b+c</m>); auf der steigenden liegen von unten nach oben <m>B''</m> (<m>b</m>), <m>A''</m> (<m>ab</m>), <m>C''</m> (<m>ac</m>) und <m>F''</m> (<m>ab+ac</m>). Rechts oben liegen die Punkte <m>H_2</m>, <m>J</m> und <m>H_1</m>, in der Mitte <m>D_1</m>, <m>G</m> und <m>D_2</m>. Die Hülfslinien sind teils durchgezogen, teils punktiert. Die Dreiecke <m>OA'F''</m> und <m>JH_2F'</m> sind waagrecht schraffiert, die Dreiecke <m>OA''F'</m> und <m>JH_1F''</m> schräg schraffiert.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Auf dieselbe Weise finden wir, dass auch
+            <md>
+                <mrow>A''F' \text{ parallel } F''H_1</mrow>
+            </md>
+            sein muss und da somit in den beiden schräg schraffierten Dreiecken <m>OA''F'</m> und <m>JH_1F''</m> die entsprechenden Seiten parallel laufen, so treffen sich dem Desarguesschen Satze zufolge die drei Verbindungsgeraden
+            <md>
+                <mrow>OJ, \quad A''H_1, \quad F'F''</mrow>
+            </md>
+            ebenfalls in einem Punkte <mdash/> dem Punkte <m>P</m>.
+        </p>
+        <p>
+            Nunmehr laufen für die Dreiecke <m>OA'A''</m> und <m>JH_2H_1</m> die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt
+            <!-- page 62 (PDF 68) -->
+            <m>P</m>, und mithin folgt, dass
+            <md>
+                <mrow>H_1H_2 \text{ parallel } A'A''</mrow>
+            </md>
+            sein muss; mithin ist auch
+            <md>
+                <mrow>H_1H_2 \text{ parallel } C'C''.</mrow>
+            </md>
+        </p>
+        <p>
+            Endlich betrachten wir die Figur <m>F''H_2C'C''H_1F'F''</m>. Da in derselben
+            <!-- The second and third rows repeat "parallel" by ditto marks, written as closing quotes. -->
+            <md>
+                <mrow>\amp F''H_2 \amp\amp \text{ parallel } \amp\amp C'F' \amp\amp \text{ parallel } \amp\amp C''H_1</mrow>
+                <mrow>\amp H_2C' \amp\amp \quad\text{”} \amp\amp F''C'' \amp\amp \quad\text{”} \amp\amp H_1F'</mrow>
+                <mrow>\amp C'C'' \amp\amp \quad\text{”} \amp\amp H_1H_2 \amp\amp \amp\amp</mrow>
+            </md>
+            ausfällt, so erkennen wir hierin die Figur <xref ref="kap5-fig-41" text="custom">41</xref> wieder, die wir in <xref ref="kap5-sec-25" text="custom">§ 25</xref> zum Beweise für das commutative Gesetz der Addition benutzt haben. Die entsprechenden Schlüsse wie dort zeigen dann, dass
+            <md>
+                <mrow>F'F'' \text{ parallel } H_1H_2</mrow>
+            </md>
+            sein muss und da mithin auch
+            <md>
+                <mrow>F'F'' \text{ parallel } A'A''</mrow>
+            </md>
+            ausfällt, so ist der Beweis unserer Behauptung vollständig erbracht.
+        </p>
+        <p>
+            Zum Beweise der <em>zweiten</em> Formel des distributiven Gesetzes dient die völlig verschiedene Figur <xref ref="kap5-fig-45" text="custom">45</xref>. In derselben ist
+            <md>
+                <mrow>1 = OD, \quad \amp a = OA, \quad a = OB, \quad b = OG, \quad c = OD'</mrow>
+                <mrow>\amp ac = OA', \quad ac = OB', \quad bc = OG' \text{ u. s. f.}</mrow>
+            </md>
+            und es läuft
+            <!-- The second row repeats "parallel" and "parallel zur festen Geraden" by ditto marks, written as closing quotes. -->
+            <md>
+                <mrow>\amp GH \amp\amp \text{ parallel } \amp\amp G'H' \amp\amp \text{ parallel zur festen Geraden } OA,</mrow>
+                <mrow>\amp AH \amp\amp \quad\text{”} \amp\amp A'H' \amp\amp \quad\text{”} \qquad \text{”} \qquad \text{”} \qquad \text{”} \qquad OB</mrow>
+            </md>
+            und ferner
+            <!-- Rows two to four repeat "parallel" by ditto marks, written as closing quotes. -->
+            <md>
+                <mrow>\amp AB \amp\amp \text{ parallel } \amp\amp A'B',</mrow>
+                <mrow>\amp BD \amp\amp \quad\text{”} \amp\amp B'D',</mrow>
+                <mrow>\amp DG \amp\amp \quad\text{”} \amp\amp D'G',</mrow>
+                <mrow>\amp HJ \amp\amp \quad\text{”} \amp\amp H'J'.</mrow>
+            </md>
+            Die Behauptung läuft darauf hinaus, dass dann auch
+            <md>
+                <mrow>DJ \text{ parallel } D'J'</mrow>
+            </md>
+            sein muss.
+        </p>
+        <p>
+            Wir bezeichnen die Punkte, in denen <m>BD</m> und <m>GD</m> die Gerade <m>AH</m> treffen, bez. mit <m>C</m> und <m>F</m> und ferner die Punkte, in denen <m>B'D'</m> und <m>G'D'</m> die Gerade <m>A'H'</m> treffen, bez. mit <m>C'</m> und <m>F'</m>;
+            <!-- page 63 (PDF 69) -->
+            endlich ziehen wir noch die in der Figur <xref ref="kap5-fig-45" text="custom">45</xref> punktirten Hülfslinien <m>FJ</m> und <m>F'J'</m>.
+        </p>
+
+        <!-- Original: Fig. 45. (PDF 69; the formula under the drawing is its caption) -->
+        <figure xml:id="kap5-fig-45">
+            <caption><m>(a+b)c = ac+bc</m></caption>
+            <image source="kap5-figure-11" width="97%">
+                <description>
+                    <p>
+                        Zwei feste Geraden durch <m>O</m>, eine waagrechte und eine schräg steigende. Auf der waagrechten liegen <m>A</m> (Strecke <m>a</m>), <m>D</m> (Strecke 1), <m>A'</m> (<m>ac</m>) und <m>D'</m> (<m>c</m>); auf der schrägen liegen von unten nach oben <m>B</m> (<m>a</m>), <m>G</m> (<m>b</m>), <m>J</m> (<m>a+b</m>), <m>B'</m> (<m>ac</m>), <m>G'</m> (<m>bc</m>) und <m>J'</m>. Nahe dem Ursprung liegen die kleinen Dreiecke mit den Punkten <m>C</m>, <m>F</m> und <m>H</m>, weiter rechts die entsprechenden Punkte <m>C'</m>, <m>F'</m> und <m>H'</m>. Die Hülfslinien <m>FJ</m> und <m>F'J'</m> sind punktiert.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In den Dreiecken <m>ABC</m> und <m>A'B'C'</m> laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte <m>O</m>, <m>C</m>, <m>C'</m> auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke <m>CDF</m> und <m>C'D'F'</m>, dass <m>O</m>, <m>F</m>, <m>F'</m> auf einer Geraden liegen, und die Betrachtung der Dreiecke <m>FGH</m> und <m>F'G'H'</m> lehrt, dass <m>O</m>, <m>H</m>, <m>H'</m> Punkte einer Geraden sind. Nun laufen in den Dreiecken <m>FHJ</m> und <m>F'H'J'</m> die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt <m>O</m>, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden <m>FJ</m> und <m>F'J'</m> einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke <m>DFJ</m> und <m>D'F'J'</m>, dass die Geraden <m>DJ</m> und <m>D'J'</m> einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
+        </p>
+    </section>
+
+    <!-- Original: § 27. -->
+    <section xml:id="kap5-sec-27">
+        <title>Die Gleichung der Geraden auf Grund der neuen Streckenrechnung</title>
+
+        <p>
+            Wir haben in <xref ref="kap5-sec-24" text="custom">§ 24</xref> bis <xref ref="kap5-sec-26" text="custom">§ 26</xref> mittelst der in <xref ref="kap5-sec-24" text="custom">§ 24</xref> angeführten Axiome und unter Voraussetzung der Gültigkeit des Desarguesschen Satzes in der Ebene eine Streckenrechnung eingeführt, in welcher das commutative Gesetz der Addition, die associativen Gesetze der Addition und Multiplikation, sowie die beiden distributiven Gesetze gültig sind. Wir wollen in diesem Paragraphen
+            <!-- page 64 (PDF 70) -->
+            zeigen, in welcher Weise auf Grund dieser Streckenrechnung eine analytische Darstellung der Punkte und Geraden in der Ebene möglich ist.
+        </p>
+
+        <!-- Original: Definition. (letterspaced run-in head, PDF 70) -->
+        <definition xml:id="kap5-def-coordinaten">
+            <statement>
+                <p>
+                    Wir bezeichnen in der Ebene die beiden angenommenen festen Geraden durch den Punkt <m>O</m> als die <m>X</m>- und <m>Y</m>-Axe und denken uns irgend einen Punkt <m>P</m> der Ebene durch die Strecken <m>x</m>, <m>y</m> bestimmt, die man auf der <m>X</m>- bez. <m>Y</m>-Axe erhält, wenn man durch <m>P</m> zu diesen Axen Parallelen zieht. Diese Strecken <m>x</m>, <m>y</m> heissen <em>Coordinaten</em> des Punktes <m>P</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Auf Grund der neuen Streckenrechnung und mit Hülfe des Desarguesschen Satzes gelangen wir zu der folgenden Thatsache:
+        </p>
+
+        <!-- Original: Satz 34. The statement (both paragraphs) is italic; "linksseitig" letterspaced. -->
+        <theorem xml:id="kap5-satz-34">
+            <statement>
+                <p>
+                    Die Coordinaten <m>x</m>, <m>y</m> der Punkte auf einer beliebigen Geraden erfüllen stets eine Streckengleichung von der Gestalt:
+                    <md>
+                        <mrow>ax+by+c = 0;</mrow>
+                    </md>
+                    in dieser Gleichung stehen die Strecken <m>a</m>, <m>b</m> notwendig <em>linksseitig</em> von den Coordinaten <m>x</m>, <m>y</m>; die Strecken <m>a</m>, <m>b</m> sind niemals beide Null und <m>c</m> ist eine beliebige Strecke.
+                </p>
+                <p>
+                    Umgekehrt: jede Streckengleichung der beschriebenen Art stellt stets eine Gerade in der zu Grunde gelegten ebenen Geometrie dar.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wir nehmen zunächst an, die Gerade <m>l</m> gehe durch <m>O</m>. Ferner sei <m>C</m> ein bestimmter von <m>O</m> verschiedener Punkt auf <m>l</m> und <m>P</m> ein beliebiger Punkt auf <m>l</m>; <m>C</m> habe die Coordinaten <m>OA</m>, <m>OB</m> und <m>P</m> habe die Coordinaten <m>x</m>, <m>y</m>; wir bezeichnen die Verbindungsgerade der Endpunkte von <m>x</m>, <m>y</m> mit <m>g</m>. Endlich ziehen wir durch den Endpunkt der Strecke <m>1</m> auf der <m>X</m>-Axe eine Parallele <m>h</m> zu <m>AB</m>; diese Parallele schneide auf der <m>Y</m>-Axe die Strecke <m>e</m>
+                    <!-- page 65 (PDF 71) -->
+                    ab. Aus der zweiten Aussage des Desarguesschen Satzes folgt leicht, dass die Gerade <m>g</m> stets parallel zu <m>AB</m> läuft. Da somit auch <m>g</m> stets zu <m>h</m> parallel ist, so folgt für die Coordinaten <m>x</m>, <m>y</m> des beliebigen Punktes <m>P</m> auf <m>l</m> die Streckengleichung
+                    <md>
+                        <mrow>ex = y.</mrow>
+                    </md>
+                </p>
+
+                <!-- Original: Fig. 46. (PDF 70, set between "ziehen wir durch" and "den Endpunkt") -->
+                <figure xml:id="kap5-fig-46">
+                    <caption/>
+                    <image source="kap5-figure-12" width="83%">
+                        <description>
+                            <p>
+                                Schiefwinklige Achsen durch <m>O</m>: die <m>X</m>-Achse waagrecht nach rechts, die <m>Y</m>-Achse schräg nach rechts oben. Eine Gerade <m>l</m> durch <m>O</m> trägt die Punkte <m>C</m> und <m>P</m>. Auf der <m>X</m>-Achse liegen der Endpunkt der Strecke 1, der Punkt <m>A</m> und der Punkt <m>x</m>; auf der <m>Y</m>-Achse von unten nach oben <m>e</m>, <m>B</m> und <m>y</m>. Parallelen zu den Achsen durch <m>C</m> und <m>P</m> bilden zwei Parallelogramme. Die Gerade <m>g</m> verbindet die Endpunkte von <m>x</m> und <m>y</m>, die Gerade <m>h</m> den Endpunkt der Strecke 1 mit <m>e</m>; beide sind zu <m>AB</m> parallel.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Nunmehr sei <m>l'</m> eine beliebige Gerade in unserer Ebene; dieselbe schneide auf der <m>X</m>-Axe die Strecke <m>c = OO'</m> ab. Wir ziehen ferner die Gerade <m>l</m> durch <m>O</m> parallel zu <m>l'</m>. Es sei <m>P'</m> ein beliebiger Punkt auf <m>l'</m>; die Parallele durch <m>P'</m> zur <m>X</m>-Axe treffe die Gerade <m>l</m> in <m>P</m> und schneide auf der <m>Y</m>-Axe die Strecke <m>y = OB</m> ab; ferner mögen die Parallelen durch <m>P</m> und <m>P'</m> zur <m>Y</m>-Axe auf der <m>X</m>-Axe die Strecken <m>x = OA</m> und <m>x' = OA'</m> abschneiden.
+                    <!-- "P'": the bowl of the P is broken, so that it looks like I' (PDF 71); read as P'. -->
+                </p>
+                <p>
+                    Wir wollen nun beweisen, dass die Streckengleichung
+                    <md>
+                        <mrow>x' = x+c</mrow>
+                    </md>
+                    besteht. Zu diesem Zwecke ziehen wir <m>O'C</m> parallel zur Einheitsgeraden, ferner <m>CD</m> parallel zur <m>X</m>-Axe und <m>AD</m> parallel zur <m>Y</m>-Axe; dann läuft unsere Behauptung darauf hinaus, dass
+                    <md>
+                        <mrow>A'D \text{ parallel } O'C</mrow>
+                    </md>
+                    sein muss. Wir construiren noch <m>D'</m> als Schnittpunkt der Geraden <m>CD</m> und <m>A'P'</m> und ziehen <m>O'C'</m> parallel zur <m>Y</m>-Axe.
+                </p>
+
+                <!-- Original: Fig. 47. (PDF 71, set between "Einheits-" and "geraden") -->
+                <figure xml:id="kap5-fig-47">
+                    <caption/>
+                    <image source="kap5-figure-13" width="84%">
+                        <description>
+                            <p>
+                                Schiefwinklige Achsen durch <m>O</m>: <m>X</m> waagrecht, <m>Y</m> schräg nach rechts oben. Die Gerade <m>l</m> geht durch <m>O</m> und <m>P</m>, die zu ihr parallele Gerade <m>l'</m> durch <m>O'</m> und <m>P'</m>. Auf der <m>X</m>-Achse liegen <m>A</m> (Strecke <m>x</m>), <m>O'</m> (Strecke <m>c</m>) und <m>A'</m> (Strecke <m>x'</m>); auf der <m>Y</m>-Achse liegen <m>B</m> (beschriftet <m>y</m>), <m>C</m> (beschriftet <m>c</m>) und darüber <m>x'</m>. Eine gestrichelte Waagrechte verbindet <m>C</m> mit <m>D</m>, <m>C'</m> und <m>D'</m>; eine durchgezogene Waagrechte geht durch <m>B</m>, <m>P</m> und <m>P'</m>. Die Dreiecke <m>ACP</m> und <m>O'C'P'</m> sind schraffiert.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Da in den Dreiecken <m>OCP</m> und <m>O'C'P'</m> die Verbindungsgeraden entsprechender Ecken parallel laufen, so folgt mittelst der zweiten Aussage des Desarguesschen Satzes, dass
+                    <md>
+                        <mrow>CP \text{ parallel } C'P'</mrow>
+                    </md>
+                    sein muss; auf gleiche Weise lehrt die Betrachtung der Dreiecke
+                    <!-- page 66 (PDF 72) -->
+                    <m>ACP</m> und <m>A'C'P'</m>, dass
+                    <md>
+                        <mrow>AC \text{ parallel } A'C'</mrow>
+                    </md>
+                    ist. Da somit in den Dreiecken <m>ACD</m> und <m>C'A'O'</m> die entsprechenden Seiten einander parallel laufen, so treffen sich die Geraden <m>AC'</m>, <m>CA'</m>, <m>DO'</m> in einem Punkte und die Betrachtung der beiden Dreiecke <m>C'A'D</m> und <m>ACO'</m> zeigt dann, dass <m>A'D</m> und <m>CO'</m> einander parallel sind.
+                </p>
+                <p>
+                    Aus den beiden bisher gefundenen Streckengleichungen
+                    <md>
+                        <mrow>ex = y \quad\text{und}\quad x' = x+c</mrow>
+                    </md>
+                    folgt sofort die weitere Gleichung
+                    <md>
+                        <mrow>ex' = y+ec.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Bezeichnen wir schliesslich mit <m>n</m> die Strecke, die zur Strecke <m>1</m> addirt die Strecke <m>0</m> liefert, so folgt, wie man leicht beweist, aus der letzten Gleichung
+                    <md>
+                        <mrow>ex'+ny+nec = 0</mrow>
+                    </md>
+                    und diese Gleichung ist von der Gestalt, wie der Satz <xref ref="kap5-satz-34" text="custom">34</xref> behauptet.
+                </p>
+                <p>
+                    Die zweite Aussage des Satzes <xref ref="kap5-satz-34" text="custom">34</xref> erkennen wir nun ohne Mühe als richtig; denn eine jede vorgelegte Streckengleichung
+                    <md>
+                        <mrow>ax+by+c = 0</mrow>
+                    </md>
+                    lässt sich offenbar durch linksseitige Multiplikation mit einer geeigneten Strecke in die vorhin gefundene Gestalt
+                    <!-- "ex" without a prime here, as printed (PDF 72). -->
+                    <md>
+                        <mrow>ex+ny+nec = 0</mrow>
+                    </md>
+                    bringen.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Es sei noch ausdrücklich bemerkt, dass bei unseren Annahmen eine Streckengleichung von der Gestalt
+            <md>
+                <mrow>xa+yb+c = 0,</mrow>
+            </md>
+            in der die Strecken <m>a</m>, <m>b</m> <em>rechtsseitig</em> von den Coordinaten <m>x</m>, <m>y</m> stehen, im Allgemeinen <em>nicht</em> eine Gerade darstellt.
+        </p>
+        <p>
+            Wir werden in <xref ref="kap5-sec-30" text="custom">§ 30</xref> eine wichtige Anwendung von dem Satze <xref ref="kap5-satz-34" text="custom">34</xref> machen.
+        </p>
+    </section>
+
+    <!-- Original: § 28. -->
+    <section xml:id="kap5-sec-28">
+        <title>Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem</title>
+
+        <p>
+            Wir sehen unmittelbar ein, dass für unsere neue in <xref ref="kap5-sec-24" text="custom">§ 24</xref> begründete Streckenrechnung die Sätze 1<mdash/>6 in § 13<!-- XREF: kap3, § 13, the rules 1-6 --> erfüllt sind.
+        </p>
+        <!-- page 67 (PDF 73) -->
+        <p>
+            Ferner haben wir in <xref ref="kap5-sec-25" text="custom">§ 25</xref> und <xref ref="kap5-sec-26" text="custom">§ 26</xref> mit Hülfe des Desarguesschen Satzes erkannt, dass für diese Streckenrechnung die Rechnungsgesetze 7<mdash/>11 in § 13<!-- XREF: kap3, § 13, the rules 7-11 --> gültig sind; es bestehen somit sämtliche Sätze der Verknüpfung, abgesehen vom commutativen Gesetze der Multiplikation.
+        </p>
+        <p>
+            Um endlich eine Anordnung der Strecken zu ermöglichen, treffen wir folgende Festsetzung. Es seien <m>A</m>, <m>B</m> irgend zwei verschiedene Punkte der Geraden <m>OE</m>; dann bringen wir gemäss Axiom <xref ref="kap1-axiom-II4" text="custom">II 4</xref> die vier Punkte <m>O</m>, <m>E</m>, <m>A</m>, <m>B</m> in eine Reihenfolge. Ist dies auf eine der folgenden sechs Arten
+            <md>
+                <mrow>ABOE, \quad AOBE, \quad AOEB, \quad OABE, \quad OAEB, \quad OEAB</mrow>
+            </md>
+            möglich, so nennen wir die Strecke <m>a = OA</m> <em>kleiner</em> als die Strecke <m>b = OB</m>, in Zeichen:
+            <md>
+                <mrow>a \lt b.</mrow>
+            </md>
+            Findet dagegen eine der sechs Reihenfolgen
+            <md>
+                <mrow>BAOE, \quad BOAE, \quad BOEA, \quad OBAE, \quad OBEA, \quad OEBA</mrow>
+            </md>
+            statt, so nennen wir die Strecke <m>a = OA</m> <em>grösser</em> als die Strecke <m>b = OA</m>, in Zeichen
+            <!-- "b = OA" as printed (PDF 73); OB is evidently meant. -->
+            <md>
+                <mrow>a \gt b.</mrow>
+            </md>
+            Diese Festsetzung bleibt auch in Kraft, wenn <m>A</m> oder <m>B</m> mit <m>O</m> oder <m>E</m> zusammenfallen, nur dass dann die zusammenfallenden Punkte als ein einziger Punkt anzusehen sind und somit lediglich die Anordnung dreier Punkte in Frage kommt.
+        </p>
+        <p>
+            Wir erkennen leicht, dass nunmehr in unserer Streckenrechnung auf Grund der Axiome II die Rechnungsgesetze 13<mdash/>16 in § 13<!-- XREF: kap3, § 13, the rules 13-16 --> erfüllt sind; somit bildet die Gesamtheit aller verschiedenen Strecken ein complexes Zahlensystem, für welches die Gesetze 1<mdash/>11, 13<mdash/>16 in § 13<!-- XREF: kap3, § 13, the rules 1-11, 13-16 -->, d. h. <em>die sämtlichen Vorschriften ausser dem commutativen Gesetze der Multiplikation und dem Archimedischen Satze gewiss gültig sind</em>; wir bezeichnen ein solches Zahlensystem im Folgenden kurz als ein <em>Desarguessches Zahlensystem</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 29. -->
+    <section xml:id="kap5-sec-29">
+        <title>Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems</title>
+
+        <p>
+            Es sei nun irgend ein Desarguessches Zahlensystem <m>D</m> vorgelegt; <em>dasselbe ermöglicht uns den Aufbau einer räumlichen
+            <!-- page 68 (PDF 74) -->
+            Geometrie, in der die Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> sämtlich erfüllt sind</em>.
+        </p>
+        <p>
+            Um dies einzusehen, denken wir uns das System von irgend drei Zahlen <m>(x, y, z)</m> des Desarguesschen Zahlensystems <m>D</m> als einen Punkt und das System von irgend vier Zahlen <m>(u:v:w:r)</m> in <m>D</m>, von denen die ersten drei Zahlen nicht zugleich <m>0</m> sind, als eine Ebene; doch sollen die Systeme <m>(u:v:w:r)</m> und <m>(au:av:aw:ar)</m>, wo <m>a</m> irgend eine von <m>0</m> verschiedene Zahl in <m>D</m> bedeutet, die nämliche Ebene darstellen. Das Bestehen der Gleichung
+            <md>
+                <mrow>ux+vy+wz+r = 0</mrow>
+            </md>
+            möge ausdrücken, dass der Punkt <m>(x, y, z)</m> auf der Ebene <m>(u:v:w:r)</m> liegt. Die Gerade endlich definiren wir mit Hülfe eines Systems zweier Ebenen <m>(u':v':w':r')</m> und <m>(u'':v'':w'':r'')</m>, wenn es nicht möglich ist, zwei von <m>0</m> verschiedene Zahlen <m>a'</m>, <m>a''</m> in <m>D</m> zu finden, sodass gleichzeitig
+            <md>
+                <mrow>a'u' = a''u'', \quad a'v' = a''v'', \quad a'w' = a''w''</mrow>
+            </md>
+            wird. Ein Punkt <m>(x, y, z)</m> heisst auf dieser Geraden <m>[(u':v':w':r'), (u'':v'':w'':r'')]</m> gelegen, wenn er den beiden Ebenen <m>(u':v':w':r')</m> und <m>(u'', v'', w'', r'')</m> gemeinsam ist. Zwei Gerade, welche dieselben Punkte enthalten, gelten als nicht verschieden.
+        </p>
+        <p>
+            Indem wir die Rechnungsgesetze 1<mdash/>11 in § 13<!-- XREF: kap3, § 13, the rules 1-11 --> anwenden, die nach Voraussetzung für die Zahlen in <m>D</m> gelten sollen, gelangen wir ohne Schwierigkeit zu dem Resultate, dass in der soeben aufgestellten räumlichen Geometrie die Axiome I und <xref ref="kap1-axiom-III" text="custom">III</xref> sämtlich erfüllt sind.
+        </p>
+        <p>
+            Damit auch den Axiomen II der Anordnung Genüge geschehe, treffen wir folgende Festsetzungen. Es seien
+            <md>
+                <mrow>(x_1, y_1, z_1), \quad (x_2, y_2, z_2), \quad (x_3, y_3, z_3)</mrow>
+            </md>
+            irgend drei Punkte einer Geraden
+            <md>
+                <mrow>[(u':v':w':r'), \quad (u'':v'':w'':r'')];</mrow>
+            </md>
+            dann heisse der Punkt <m>(x_2, y_2, z_2)</m> zwischen den beiden anderen gelegen, wenn wenigstens eine der sechs Doppelungleichungen
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="kap5-eq-1" number="yes">x_1 \lt x_2 \lt x_3, \amp \quad x_1 \gt x_2 \gt x_3</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="kap5-eq-2" number="yes">y_1 \lt y_2 \lt y_3, \amp \quad y_1 \gt y_2 \gt y_3</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="kap5-eq-3" number="yes">z_1 \lt z_2 \lt z_3, \amp \quad z_1 \gt z_2 \gt z_3</mrow>
+            </md>
+            erfüllt ist. Besteht nun etwa eine der beiden Doppelungleichungen <xref ref="kap5-eq-1"/>, so schliessen wir leicht, dass entweder <m>y_1 = y_2 = y_3</m> oder
+            <!-- page 69 (PDF 75) -->
+            notwendig eine der beiden Doppelungleichungen <xref ref="kap5-eq-2"/> und ebenso dass entweder <m>z_1 = z_2 = z_3</m> oder eine der Doppelungleichungen <xref ref="kap5-eq-3"/> gelten muss. In der That, aus den Gleichungen
+            <md>
+                <mrow>u'x_i+v'y_i+w'z_i+r' \amp = 0,</mrow>
+                <mrow>u''x_i+v''y_i+w''z_i+r'' \amp = 0,</mrow>
+                <mrow>(i \amp = 1, 2, 3)</mrow>
+            </md>
+            leiten wir durch linksseitige Multiplikation derselben mit geeigneten Zahlen aus <m>D</m> und durch nachherige Addition der entstehenden Gleichungen ein Gleichungssystem von der Gestalt
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="kap5-eq-4" number="yes">u'''x_i+v'''y_i+r''' \amp = 0</mrow>
+                <mrow>(i \amp = 1, 2, 3)</mrow>
+            </md>
+            ab. Hierin ist der Coefficient <m>v'''</m> sicher nicht <m>0</m>, da sonst die Gleichheit der drei Zahlen <m>x_1</m>, <m>x_2</m>, <m>x_3</m> folgen würde. Aus
+            <md>
+                <mrow>x_1 \lessgtr x_2 \lessgtr x_3</mrow>
+            </md>
+            schliessen wir
+            <md>
+                <mrow>u'''x_1 \lesseqqgtr u'''x_2 \lesseqqgtr u'''x_3</mrow>
+            </md>
+            und mithin wegen <xref ref="kap5-eq-4"/>
+            <md>
+                <mrow>v'''y_1+r''' \lesseqqgtr v'''y_2+r''' \lesseqqgtr v'''y_3+r'''</mrow>
+            </md>
+            und daher
+            <md>
+                <mrow>v'''y_1 \lesseqqgtr v'''y_2 \lesseqqgtr v'''y_3,</mrow>
+            </md>
+            und da <m>v'''</m> nicht <m>0</m> ist, so haben wir
+            <md>
+                <mrow>y_1 \lesseqqgtr y_2 \lesseqqgtr y_3;</mrow>
+            </md>
+            in jeder dieser Doppelungleichungen soll stets entweder durchweg das obere oder durchweg das mittlere oder durchweg das untere Zeichen gelten.
+        </p>
+        <p>
+            Die angestellten Ueberlegungen lassen erkennen, dass in unserer Geometrie die linearen Axiome <xref ref="kap1-axiom-II1" text="custom">II 1<mdash/>4</xref> der Anordnung zutreffen. Es bleibt noch zu zeigen übrig, dass in unserer Geometrie auch das ebene Axiom <xref ref="kap1-axiom-II5" text="custom">II 5</xref> gültig ist.
+        </p>
+        <p>
+            Zu dem Zwecke sei eine Ebene <m>(u:v:w:r)</m> und in ihr eine Gerade <m>[(u:v:w:r), (u':v':w':r')]</m> gegeben. Wir setzen fest, dass alle in der Ebene <m>(u:v:w:r)</m> gelegenen Punkte <m>(x, y, z)</m>, für die der Ausdruck <m>u'x+v'y+w'z+r'</m> kleiner oder grösser als <m>0</m> ausfällt, auf der einen bez. auf der anderen Seite von jener Geraden gelegen sein sollen, und haben dann zu beweisen, dass diese Fest-
+            <!-- page 70 (PDF 76) -->
+            setzung sich mit der vorigen in Uebereinstimmung befindet, was leicht geschehen kann.
+        </p>
+        <p>
+            Damit haben wir erkannt, dass die sämtlichen Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> in derjenigen räumlichen Geometrie erfüllt sind, die in der oben geschilderten Weise aus dem Desarguesschen Zahlensystem <m>D</m> entspringt. Bedenken wir, dass der Desarguessche Satz eine Folge der Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> ist, so sehen wir, dass die eben gefundene Thatsache die genaue Umkehrung desjenigen Ergebnisses darstellt, zu dem wir in <xref ref="kap5-sec-28" text="custom">§ 28</xref> gelangt sind.
+        </p>
+    </section>
+
+    <!-- Original: § 30. -->
+    <section xml:id="kap5-sec-30">
+        <title>Die Bedeutung des Desarguesschen Satzes</title>
+
+        <p>
+            Wenn in einer ebenen Geometrie die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind und überdies der Desarguessche Satz gilt, so ist es nach <xref ref="kap5-sec-24" text="custom">§ 24</xref><mdash/><xref ref="kap5-sec-28" text="custom">§ 28</xref> in dieser Geometrie stets möglich, eine Streckenrechnung einzuführen, für die die Regeln 1<mdash/>11, 13<mdash/>16 in § 13<!-- XREF: kap3, § 13, the rules 1-11, 13-16 --> anwendbar sind. Wir betrachten nun weiter den Inbegriff dieser Strecken als ein complexes Zahlensystem und bauen aus denselben nach den Entwickelungen in <xref ref="kap5-sec-29" text="custom">§ 29</xref> eine räumliche Geometrie auf, in der sämtliche Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> gültig sind.
+        </p>
+        <p>
+            Fassen wir in dieser räumlichen Geometrie lediglich die Punkte <m>(x, y, 0)</m> und diejenigen Geraden ins Auge, auf denen nur solche Punkte liegen, so entsteht eine ebene Geometrie, und wenn wir die in <xref ref="kap5-sec-27" text="custom">§ 27</xref> abgeleitete Thatsache berücksichtigen, so leuchtet ein, dass diese ebene Geometrie genau mit der zu Anfang vorgelegten ebenen Geometrie übereinstimmen muss. Damit gewinnen wir folgenden Satz, der als das Endziel der gesamten Entwickelungen dieses Kapitels V anzusehen ist:
+        </p>
+
+        <!-- Original: Satz 35. The statement is italic; the axiom labels in it are upright. -->
+        <theorem xml:id="kap5-satz-35">
+            <statement>
+                <p>
+                    Es seien in einer ebenen Geometrie die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt: dann ist die Gültigkeit des Desarguesschen Satzes die notwendige und hinreichende Bedingung dafür, dass diese ebene Geometrie sich auffassen lässt als ein Teil einer räumlichen Geometrie, in welcher die sämtlichen Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Der Desarguessche Satz kennzeichnet sich so gewissermassen für die ebene Geometrie als das Resultat der Elimination der räumlichen Axiome.
+        </p>
+        <p>
+            Die gefundenen Resultate setzen uns auch in den Stand zu erkennen, dass jede räumliche Geometrie, in der die Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> sämtlich erfüllt sind, sich stets als ein Teil einer <q>Geometrie von beliebig vielen Dimensionen</q> auffassen lässt; dabei ist
+            <!-- page 71 (PDF 77) -->
+            unter einer Geometrie von beliebig vielen Dimensionen eine Gesamtheit von Punkten, Geraden, Ebenen und noch weiteren linearen Elementen zu verstehen, für welche die entsprechenden Axiome der Verknüpfung und Anordnung sowie das Parallelenaxiom erfüllt sind.
+        </p>
+    </section>
 </chapter>
