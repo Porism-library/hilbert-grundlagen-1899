@@ -1,0 +1,10 @@
+entry: kap5
+decisions:
+  - pdf_page: 73
+    where: "§ 28, last paragraph, the letterspaced clause after 'd. h.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The letterspacing on the page runs on through 'gewiss gültig sind' and ends before the semicolon, so the em now closes after 'sind'."
+summary: "The one finding was right: the letterspaced emphasis on PDF 73 ended two words too early, and it now ends after 'gültig sind'. Nothing else needed changing."
