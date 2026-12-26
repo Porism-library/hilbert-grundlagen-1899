@@ -71,23 +71,23 @@
             <cell colspan="3" halign="center"><xref ref="kap2" text="custom">Kapitel II.</xref>  Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome.</cell>
         </row>
         <row>
-            <cell>§ 9<!-- XREF: kap2, § 9 -->.</cell>
+            <cell><xref ref="kap2-sec-9" text="custom">§ 9</xref>.</cell>
             <cell>Die Widerspruchslosigkeit der Axiome</cell>
             <cell>19</cell>
         </row>
         <row>
-            <cell>§ 10<!-- XREF: kap2, § 10 -->.</cell>
+            <cell><xref ref="kap2-sec-10" text="custom">§ 10</xref>.</cell>
             <cell>Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)</cell>
             <cell>21</cell>
         </row>
         <row>
-            <cell>§ 11<!-- XREF: kap2, § 11 -->.</cell>
+            <cell><xref ref="kap2-sec-11" text="custom">§ 11</xref>.</cell>
             <cell>Die Unabhängigkeit der Congruenzaxiome</cell>
             <cell>23</cell>
         </row>
         <row>
             <!-- "Nicht - Archimedische" is printed with spaces round the hyphen (spacing of a justified line). -->
-            <cell>§ 12<!-- XREF: kap2, § 12 -->.</cell>
+            <cell><xref ref="kap2-sec-12" text="custom">§ 12</xref>.</cell>
             <cell>Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)</cell>
             <cell>24</cell>
         </row>
@@ -97,27 +97,27 @@
             <cell colspan="3" halign="center"><xref ref="kap3" text="custom">Kapitel III.</xref>  Die Lehre von den Proportionen.</cell>
         </row>
         <row>
-            <cell>§ 13<!-- XREF: kap3, § 13 -->.</cell>
+            <cell><xref ref="kap3-sec-13" text="custom">§ 13</xref>.</cell>
             <cell>Complexe Zahlensysteme</cell>
             <cell>26</cell>
         </row>
         <row>
-            <cell>§ 14<!-- XREF: kap3, § 14 -->.</cell>
+            <cell><xref ref="kap3-sec-14" text="custom">§ 14</xref>.</cell>
             <cell>Beweis des Pascalschen Satzes</cell>
             <cell>28</cell>
         </row>
         <row>
-            <cell>§ 15<!-- XREF: kap3, § 15 -->.</cell>
+            <cell><xref ref="kap3-sec-15" text="custom">§ 15</xref>.</cell>
             <cell>Die Streckenrechnung auf Grund des Pascalschen Satzes</cell>
             <cell>32</cell>
         </row>
         <row>
-            <cell>§ 16<!-- XREF: kap3, § 16 -->.</cell>
+            <cell><xref ref="kap3-sec-16" text="custom">§ 16</xref>.</cell>
             <cell>Die Proportionen und die Aehnlichkeitssätze</cell>
             <cell>35</cell>
         </row>
         <row>
-            <cell>§ 17<!-- XREF: kap3, § 17 -->.</cell>
+            <cell><xref ref="kap3-sec-17" text="custom">§ 17</xref>.</cell>
             <cell>Die Gleichungen der Geraden und Ebenen</cell>
             <cell>37</cell>
         </row>
@@ -127,22 +127,22 @@
             <cell colspan="3" halign="center"><xref ref="kap4" text="custom">Kapitel IV.</xref>  Die Lehre von den Flächeninhalten in der Ebene.</cell>
         </row>
         <row>
-            <cell>§ 18<!-- XREF: kap4, § 18 -->.</cell>
+            <cell><xref ref="kap4-sec-18" text="custom">§ 18</xref>.</cell>
             <cell>Die Flächengleichheit und Inhaltsgleichheit von Polygonen</cell>
             <cell>40</cell>
         </row>
         <row>
-            <cell>§ 19<!-- XREF: kap4, § 19 -->.</cell>
+            <cell><xref ref="kap4-sec-19" text="custom">§ 19</xref>.</cell>
             <cell>Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe</cell>
             <cell>41</cell>
         </row>
         <row>
-            <cell>§ 20<!-- XREF: kap4, § 20 -->.</cell>
+            <cell><xref ref="kap4-sec-20" text="custom">§ 20</xref>.</cell>
             <cell>Das Flächenmass von Dreiecken und Polygonen</cell>
             <cell>43</cell>
         </row>
         <row>
-            <cell>§ 21<!-- XREF: kap4, § 21 -->.</cell>
+            <cell><xref ref="kap4-sec-21" text="custom">§ 21</xref>.</cell>
             <cell>Die Inhaltsgleichheit und das Flächenmass</cell>
             <cell>46</cell>
         </row>
@@ -152,49 +152,49 @@
             <cell colspan="3" halign="center"><xref ref="kap5" text="custom">Kapitel V.</xref>  Der Desarguessche Satz.</cell>
         </row>
         <row>
-            <cell>§ 22<!-- XREF: kap5, § 22 -->.</cell>
+            <cell><xref ref="kap5-sec-22" text="custom">§ 22</xref>.</cell>
             <cell>Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome</cell>
             <cell>49</cell>
         </row>
         <row>
-            <cell>§ 23<!-- XREF: kap5, § 23 -->.</cell>
+            <cell><xref ref="kap5-sec-23" text="custom">§ 23</xref>.</cell>
             <cell>Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome</cell>
             <cell>51</cell>
         </row>
         <row>
-            <cell>§ 24<!-- XREF: kap5, § 24 -->.</cell>
+            <cell><xref ref="kap5-sec-24" text="custom">§ 24</xref>.</cell>
             <cell>Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes</cell>
             <cell>55</cell>
         </row>
         <!-- page 92 (PDF 98) -->
         <!-- The page repeats the column head "Seite" at its top right: not transcribed again. -->
         <row>
-            <cell>§ 25<!-- XREF: kap5, § 25 -->.</cell>
+            <cell><xref ref="kap5-sec-25" text="custom">§ 25</xref>.</cell>
             <cell>Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung</cell>
             <cell>57</cell>
         </row>
         <row>
-            <cell>§ 26<!-- XREF: kap5, § 26 -->.</cell>
+            <cell><xref ref="kap5-sec-26" text="custom">§ 26</xref>.</cell>
             <cell>Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung</cell>
             <cell>59</cell>
         </row>
         <row>
-            <cell>§ 27<!-- XREF: kap5, § 27 -->.</cell>
+            <cell><xref ref="kap5-sec-27" text="custom">§ 27</xref>.</cell>
             <cell>Die Gleichung der Geraden auf Grund der neuen Streckenrechnung</cell>
             <cell>63</cell>
         </row>
         <row>
-            <cell>§ 28<!-- XREF: kap5, § 28 -->.</cell>
+            <cell><xref ref="kap5-sec-28" text="custom">§ 28</xref>.</cell>
             <cell>Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem</cell>
             <cell>66</cell>
         </row>
         <row>
-            <cell>§ 29<!-- XREF: kap5, § 29 -->.</cell>
+            <cell><xref ref="kap5-sec-29" text="custom">§ 29</xref>.</cell>
             <cell>Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems</cell>
             <cell>67</cell>
         </row>
         <row>
-            <cell>§ 30<!-- XREF: kap5, § 30 -->.</cell>
+            <cell><xref ref="kap5-sec-30" text="custom">§ 30</xref>.</cell>
             <cell>Die Bedeutung des Desarguesschen Satzes</cell>
             <cell>70</cell>
         </row>
@@ -204,29 +204,29 @@
             <cell colspan="3" halign="center"><xref ref="kap6" text="custom">Kapitel VI.</xref>  Der Pascalsche Satz.</cell>
         </row>
         <row>
-            <cell>§ 31<!-- XREF: kap6, § 31 -->.</cell>
+            <cell><xref ref="kap6-sec-31" text="custom">§ 31</xref>.</cell>
             <cell>Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes</cell>
             <cell>71</cell>
         </row>
         <row>
             <!-- "Zahlen-" / "system" is hyphenated at the line end; joined as in "Zahlensystem" of § 33. -->
-            <cell>§ 32<!-- XREF: kap6, § 32 -->.</cell>
+            <cell><xref ref="kap6-sec-32" text="custom">§ 32</xref>.</cell>
             <cell>Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem</cell>
             <cell>72</cell>
         </row>
         <row>
             <!-- "Nicht - Archimedischen" is printed with spaces round the hyphen (spacing of a justified line). -->
-            <cell>§ 33<!-- XREF: kap6, § 33 -->.</cell>
+            <cell><xref ref="kap6-sec-33" text="custom">§ 33</xref>.</cell>
             <cell>Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem</cell>
             <cell>73</cell>
         </row>
         <row>
-            <cell>§ 34<!-- XREF: kap6, § 34 -->.</cell>
+            <cell><xref ref="kap6-sec-34" text="custom">§ 34</xref>.</cell>
             <cell>Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)</cell>
             <cell>75</cell>
         </row>
         <row>
-            <cell>§ 35<!-- XREF: kap6, § 35 -->.</cell>
+            <cell><xref ref="kap6-sec-35" text="custom">§ 35</xref>.</cell>
             <cell>Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes</cell>
             <cell>76</cell>
         </row>
@@ -237,23 +237,23 @@
         </row>
         <row>
             <!-- "Streckenüber-" / "tragers" is hyphenated at the line end; joined as in "Streckenübertragers" of § 39. -->
-            <cell>§ 36<!-- XREF: kap7, § 36 -->.</cell>
+            <cell><xref ref="kap7-sec-36" text="custom">§ 36</xref>.</cell>
             <cell>Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers</cell>
             <cell>78</cell>
         </row>
         <row>
-            <cell>§ 37<!-- XREF: kap7, § 37 -->.</cell>
+            <cell><xref ref="kap7-sec-37" text="custom">§ 37</xref>.</cell>
             <cell>Analytische Darstellung der Coordinaten konstruirbarer Punkte</cell>
             <cell>80</cell>
         </row>
         <row>
             <!-- A speck below the line between "ganzer" and "rationaler": not transcribed. -->
-            <cell>§ 38<!-- XREF: kap7, § 38 -->.</cell>
+            <cell><xref ref="kap7-sec-38" text="custom">§ 38</xref>.</cell>
             <cell>Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten</cell>
             <cell>82</cell>
         </row>
         <row>
-            <cell>§ 39<!-- XREF: kap7, § 39 -->.</cell>
+            <cell><xref ref="kap7-sec-39" text="custom">§ 39</xref>.</cell>
             <cell>Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers</cell>
             <cell>85</cell>
         </row>
