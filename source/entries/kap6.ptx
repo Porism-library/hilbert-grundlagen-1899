@@ -12,10 +12,10 @@
         <title>Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes</title>
 
         <p>
-            Der Desarguessche Satz (Satz 32<!-- XREF: kap5, Satz 32 -->) lässt sich bekanntlich aus den Axiomen I, II, <xref ref="kap1-axiom-III" text="custom">III</xref>, d. h. unter wesentlicher Benutzung der räumlichen Axiome beweisen; in § 23<!-- XREF: kap5, § 23 --> habe ich gezeigt, dass der Beweis desselben ohne die räumlichen Axiome der Gruppe I und ohne die Congruenzaxiome IV nicht möglich ist, selbst wenn die <em>Benutzung des Archimedischen Axioms</em> gestattet wird.
+            Der Desarguessche Satz (Satz 32<!-- XREF: kap5, Satz 32 -->) lässt sich bekanntlich aus den Axiomen I, II, <xref ref="kap1-axiom-III" text="custom">III</xref>, d. h. unter wesentlicher Benutzung der räumlichen Axiome beweisen; in <xref ref="kap5-sec-23" text="custom">§ 23</xref> habe ich gezeigt, dass der Beweis desselben ohne die räumlichen Axiome der Gruppe I und ohne die Congruenzaxiome IV nicht möglich ist, selbst wenn die <em>Benutzung des Archimedischen Axioms</em> gestattet wird.
         </p>
         <p>
-            In § 14<!-- XREF: kap3, § 14 --> ist der Pascalsche Satz (Satz 21<!-- XREF: kap3, Satz 21 -->) und damit nach § 22<!-- XREF: kap5, § 22 --> auch der Desarguessche Satz aus den Axiomen <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/>IV, also mit Ausschluss der räumlichen Axiome und unter wesentlicher Benutzung der Congruenzaxiome abgeleitet worden. Es entsteht die Frage, <em>ob auch der Pascalsche Satz ohne Hinzuziehung der Congruenzaxiome bewiesen werden kann</em>. Unsere Untersuchung wird zeigen, dass in dieser Hinsicht der Pascalsche Satz sich völlig anders als der Desarguessche Satz verhält, indem bei dem Beweise des Pascalschen Satzes die <em>Zulassung oder Ausschliessung des Archimedischen Axioms</em> von entscheidendem Einflusse für seine Gültigkeit ist. Die wesentlichen Ergebnisse unserer Untersuchung fassen wir in den folgenden zwei Sätzen zusammen:
+            In <xref ref="kap3-sec-14" text="custom">§ 14</xref> ist der Pascalsche Satz (Satz 21<!-- XREF: kap3, Satz 21 -->) und damit nach <xref ref="kap5-sec-22" text="custom">§ 22</xref> auch der Desarguessche Satz aus den Axiomen <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/>IV, also mit Ausschluss der räumlichen Axiome und unter wesentlicher Benutzung der Congruenzaxiome abgeleitet worden. Es entsteht die Frage, <em>ob auch der Pascalsche Satz ohne Hinzuziehung der Congruenzaxiome bewiesen werden kann</em>. Unsere Untersuchung wird zeigen, dass in dieser Hinsicht der Pascalsche Satz sich völlig anders als der Desarguessche Satz verhält, indem bei dem Beweise des Pascalschen Satzes die <em>Zulassung oder Ausschliessung des Archimedischen Axioms</em> von entscheidendem Einflusse für seine Gültigkeit ist. Die wesentlichen Ergebnisse unserer Untersuchung fassen wir in den folgenden zwei Sätzen zusammen:
         </p>
 
         <!-- Original: Satz 36. -->
@@ -56,7 +56,7 @@
         <theorem xml:id="kap6-satz-38">
             <statement>
                 <p>
-                    Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze; d. h., wenn ein Zahlensystem die in § 13<!-- XREF: kap3, § 13 --> aufgezählten Eigenschaften 1<mdash/>11, 13<mdash/>17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.
+                    Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze; d. h., wenn ein Zahlensystem die in <xref ref="kap3-sec-13" text="custom">§ 13</xref> aufgezählten Eigenschaften 1<mdash/>11, 13<mdash/>17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.
                 </p>
             </statement>
             <proof>
@@ -79,7 +79,7 @@
                     <md>
                         <mrow>a \gt 0, \quad b \gt 0 \qquad ab-ba \gt 0</mrow>
                     </md>
-                    machen. Wegen der Forderung 6 in § 13<!-- XREF: kap3, § 13 --> giebt es eine Zahl <m>c\,(\gt 0)</m>, so dass
+                    machen. Wegen der Forderung 6 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> giebt es eine Zahl <m>c\,(\gt 0)</m>, so dass
                     <md>
                         <mrow>(a+b+1)\,c = ab-ba</mrow>
                     </md>
@@ -95,7 +95,7 @@
                     <md>
                         <mrow>nd \lt b \leqq (n+1)\,d</mrow>
                     </md>
-                    wird. Das Vorhandensein solcher Zahlen <m>m</m>, <m>n</m> ist eine unmittelbare Folgerung des Archimedischen Satzes (Satz 17 in § 13<!-- XREF: kap3, § 13, Satz 17 -->). Mit Rücksicht auf die Bemerkung zu Anfang dieses Beweises erhalten wir aus den letzteren Ungleichungen durch Multiplikation
+                    wird. Das Vorhandensein solcher Zahlen <m>m</m>, <m>n</m> ist eine unmittelbare Folgerung des Archimedischen Satzes (Satz 17 in <xref ref="kap3-sec-13" text="custom">§ 13</xref>). Mit Rücksicht auf die Bemerkung zu Anfang dieses Beweises erhalten wir aus den letzteren Ungleichungen durch Multiplikation
                     <md>
                         <mrow>ab \amp \leqq mnd^2+(m+n+1)\,d^2,</mrow>
                         <!-- The exponent of the second d² is broken in the print; it reads as 2. -->
@@ -136,7 +136,7 @@
         <theorem xml:id="kap6-satz-39">
             <statement>
                 <p>
-                    Für ein Nicht-Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation <em>nicht</em> eine notwendige Folge der übrigen Rechnungsgesetze; d. h. es giebt ein Zahlensystem, das die in § 13<!-- XREF: kap3, § 13 --> aufgezählten Eigenschaften 1<mdash/>11, 13<mdash/>16 besitzt <mdash/> ein Desarguessches Zahlensystem nach § 28<!-- XREF: kap5, § 28 --> <mdash/>, in welchem <em>nicht</em> das commutative Gesetz (12) der Multiplikation besteht.
+                    Für ein Nicht-Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation <em>nicht</em> eine notwendige Folge der übrigen Rechnungsgesetze; d. h. es giebt ein Zahlensystem, das die in <xref ref="kap3-sec-13" text="custom">§ 13</xref> aufgezählten Eigenschaften 1<mdash/>11, 13<mdash/>16 besitzt <mdash/> ein Desarguessches Zahlensystem nach <xref ref="kap5-sec-28" text="custom">§ 28</xref> <mdash/>, in welchem <em>nicht</em> das commutative Gesetz (12) der Multiplikation besteht.
                 </p>
             </statement>
             <proof>
@@ -149,7 +149,7 @@
                     <md>
                         <mrow>S = s^m T_0+s^{m+1}T_1+s^{m+2}T_2+\cdots;</mrow>
                     </md>
-                    darin mögen <m>T_0\,(\neq 0)</m>, <m>T_1</m>, <m>T_2, \ldots</m> beliebige Ausdrücke von der Gestalt <m>T</m> bezeichnen und <m>m</m> sei wiederum eine beliebige ganze rationale Zahl <m>\gtreqqless 0</m>. Die Gesamtheit aller Ausdrücke von der Gestalt <m>S</m> sehen wir als ein complexes Zahlensystem <m>\Omega(s, t)</m> an, in dem wir folgende Rechnungsregeln festsetzen: man rechne mit <m>s</m> und <m>t</m>, wie mit Parametern nach den Regeln 7<mdash/>11 in § 13<!-- XREF: kap3, § 13 -->, während man an Stelle der Regel 12 stets die Formel
+                    darin mögen <m>T_0\,(\neq 0)</m>, <m>T_1</m>, <m>T_2, \ldots</m> beliebige Ausdrücke von der Gestalt <m>T</m> bezeichnen und <m>m</m> sei wiederum eine beliebige ganze rationale Zahl <m>\gtreqqless 0</m>. Die Gesamtheit aller Ausdrücke von der Gestalt <m>S</m> sehen wir als ein complexes Zahlensystem <m>\Omega(s, t)</m> an, in dem wir folgende Rechnungsregeln festsetzen: man rechne mit <m>s</m> und <m>t</m>, wie mit Parametern nach den Regeln 7<mdash/>11 in <xref ref="kap3-sec-13" text="custom">§ 13</xref>, während man an Stelle der Regel 12 stets die Formel
                     <!-- Original: (1) -->
                     <md>
                         <mrow xml:id="kap6-eq-1" number="yes">ts = -st</mrow>
@@ -173,7 +173,7 @@
                     Dieser Ausdruck wird bei Benutzung der Formel <xref ref="kap6-eq-1"/> offenbar ein eindeutig bestimmter Ausdruck von der Gestalt <m>S</m>; der letztere heisse das Produkt der durch <m>S'</m> dargestellten Zahl in die durch <m>S''</m> dargestellte Zahl.
                 </p>
                 <p>
-                    Bei der so festgesetzten Rechnungsweise leuchtet die Gültigkeit der Rechnungsregeln 1<mdash/>5 in § 13<!-- XREF: kap3, § 13 --> unmittelbar ein. Auch die Gültigkeit der Vorschrift 6 in § 13<!-- XREF: kap3, § 13 --> ist nicht schwer einzusehen. Zu dem Zwecke nehmen wir an, es seien etwa
+                    Bei der so festgesetzten Rechnungsweise leuchtet die Gültigkeit der Rechnungsregeln 1<mdash/>5 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> unmittelbar ein. Auch die Gültigkeit der Vorschrift 6 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> ist nicht schwer einzusehen. Zu dem Zwecke nehmen wir an, es seien etwa
                     <md>
                         <mrow>S' = s^{m'}T'_0+s^{m'+1}T'_1+s^{m'+2}T'_2+\cdots</mrow>
                     </md>
@@ -197,16 +197,16 @@
                     bei Benutzung der Formel <xref ref="kap6-eq-1"/> der Gleichung <xref ref="kap6-eq-2"/> genügt; hiermit ist der gewünschte Nachweis erbracht.
                 </p>
                 <p>
-                    Um endlich die Anordnung der Zahlen unseres Zahlensystems <m>\Omega(s, t)</m> zu ermöglichen, treffen wir folgende Festsetzungen. Eine Zahl des Systems heisse <m>\lt</m> oder <m>\gt 0</m>, jenachdem in dem Ausdrucke <m>S</m>, der sie darstellt, der erste Coefficient <m>r_0</m> von <m>T_0</m> <m>\lt</m> oder <m>\gt 0</m> ausfällt. Sind irgend zwei Zahlen <m>a</m> und <m>b</m> des complexen Zahlensystems vorgelegt, so heisse <m>a \lt b</m> bez. <m>a \gt b</m>, jenachdem <m>a-b \lt 0</m> oder <m>\gt 0</m> wird. Es leuchtet unmittelbar ein, dass bei diesen Festsetzungen die Regeln 13<mdash/>16 in § 13<!-- XREF: kap3, § 13 --> gültig sind, d. h. <m>\Omega(s, t)</m> ist ein Desarguessches Zahlensystem (vgl. § 28<!-- XREF: kap5, § 28 -->).
+                    Um endlich die Anordnung der Zahlen unseres Zahlensystems <m>\Omega(s, t)</m> zu ermöglichen, treffen wir folgende Festsetzungen. Eine Zahl des Systems heisse <m>\lt</m> oder <m>\gt 0</m>, jenachdem in dem Ausdrucke <m>S</m>, der sie darstellt, der erste Coefficient <m>r_0</m> von <m>T_0</m> <m>\lt</m> oder <m>\gt 0</m> ausfällt. Sind irgend zwei Zahlen <m>a</m> und <m>b</m> des complexen Zahlensystems vorgelegt, so heisse <m>a \lt b</m> bez. <m>a \gt b</m>, jenachdem <m>a-b \lt 0</m> oder <m>\gt 0</m> wird. Es leuchtet unmittelbar ein, dass bei diesen Festsetzungen die Regeln 13<mdash/>16 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> gültig sind, d. h. <m>\Omega(s, t)</m> ist ein Desarguessches Zahlensystem (vgl. <xref ref="kap5-sec-28" text="custom">§ 28</xref>).
                 </p>
                 <p>
-                    Die Vorschrift 12 in § 13<!-- XREF: kap3, § 13 --> ist, wie Gleichung <xref ref="kap6-eq-1"/> zeigt, für unser complexes Zahlensystem <m>\Omega(s, t)</m> <em>nicht</em> erfüllt und damit ist die Richtigkeit des Satzes <xref ref="kap6-satz-39" text="custom">39</xref> vollständig erkannt.
+                    Die Vorschrift 12 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> ist, wie Gleichung <xref ref="kap6-eq-1"/> zeigt, für unser complexes Zahlensystem <m>\Omega(s, t)</m> <em>nicht</em> erfüllt und damit ist die Richtigkeit des Satzes <xref ref="kap6-satz-39" text="custom">39</xref> vollständig erkannt.
                 </p>
             </proof>
         </theorem>
 
         <p>
-            In Uebereinstimmung mit Satz <xref ref="kap6-satz-38" text="custom">38</xref> gilt der Archimedische Satz (Satz 17 in § 13<!-- XREF: kap3, § 13, Satz 17 -->) für das soeben aufgestellte Zahlensystem <m>\Omega(s, t)</m> nicht.
+            In Uebereinstimmung mit Satz <xref ref="kap6-satz-38" text="custom">38</xref> gilt der Archimedische Satz (Satz 17 in <xref ref="kap3-sec-13" text="custom">§ 13</xref>) für das soeben aufgestellte Zahlensystem <m>\Omega(s, t)</m> nicht.
         </p>
         <p>
             Es werde noch hervorgehoben, dass das Zahlensystem <m>\Omega(s, t)</m> <mdash/> ebenso wie die in <xref ref="kap2-sec-9" text="custom">§ 9</xref> und <xref ref="kap2-sec-12" text="custom">§ 12</xref> benutzten Zahlensysteme <m>\Omega</m> und <m>\Omega(t)</m> <mdash/> nur eine abzählbare Menge von Zahlen enthält.
@@ -219,10 +219,10 @@
         <title>Beweis der beiden Sätze über den Pascalschen Satz. (Nicht-Pascalsche Geometrie.)</title>
 
         <p>
-            Wenn in einer räumlichen Geometrie die sämtlichen Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind, so gilt auch der Desarguessche Satz (Satz 32<!-- XREF: kap5, Satz 32 -->) und mithin ist nach <xref ref="kap5" text="custom">Kapitel V</xref> § 24<!-- XREF: kap5, § 24 --> bis § 26<!-- XREF: kap5, § 26 --> in dieser Geometrie die Einführung einer Streckenrechnung möglich, für welche die Vorschriften 1<mdash/>11, 13<mdash/>16 in § 13<!-- XREF: kap3, § 13 --> gültig sind. Setzen wir nun das Archimedische Axiom <xref ref="kap1-axiom-V" text="custom">V</xref> in unserer Geometrie voraus, so gilt <!-- page 76 (PDF 82) --> offenbar für die Streckenrechnung der Archimedische Satz (Satz 17 in § 13<!-- XREF: kap3, § 13, Satz 17 -->) und mithin nach Satz <xref ref="kap6-satz-38" text="custom">38</xref> auch das commutative Gesetz der Multiplikation. Da aber die hier in Rede stehende in § 24<!-- XREF: kap5, § 24 --> (Fig. 40<!-- XREF: kap5, Fig. 40 -->) eingeführte Definition des Streckenproduktes mit der in § 15<!-- XREF: kap3, § 15 --> (Fig. 21<!-- XREF: kap3, Fig. 21 -->) angewandten Definition übereinstimmt, so bedeutet gemäss der in § 15<!-- XREF: kap3, § 15 --> ausgeführten Construktion das commutative Gesetz der Multiplikation zweier Strecken auch hier nichts anderes als den Pascalschen Satz. Damit ist die Richtigkeit des Satzes <xref ref="kap6-satz-36" text="custom">36</xref> erkannt.
+            Wenn in einer räumlichen Geometrie die sämtlichen Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind, so gilt auch der Desarguessche Satz (Satz 32<!-- XREF: kap5, Satz 32 -->) und mithin ist nach <xref ref="kap5" text="custom">Kapitel V</xref> <xref ref="kap5-sec-24" text="custom">§ 24</xref> bis <xref ref="kap5-sec-26" text="custom">§ 26</xref> in dieser Geometrie die Einführung einer Streckenrechnung möglich, für welche die Vorschriften 1<mdash/>11, 13<mdash/>16 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> gültig sind. Setzen wir nun das Archimedische Axiom <xref ref="kap1-axiom-V" text="custom">V</xref> in unserer Geometrie voraus, so gilt <!-- page 76 (PDF 82) --> offenbar für die Streckenrechnung der Archimedische Satz (Satz 17 in <xref ref="kap3-sec-13" text="custom">§ 13</xref>) und mithin nach Satz <xref ref="kap6-satz-38" text="custom">38</xref> auch das commutative Gesetz der Multiplikation. Da aber die hier in Rede stehende in <xref ref="kap5-sec-24" text="custom">§ 24</xref> (<xref ref="kap5-fig-40" text="custom">Fig. 40</xref>) eingeführte Definition des Streckenproduktes mit der in <xref ref="kap3-sec-15" text="custom">§ 15</xref> (<xref ref="kap3-fig-21" text="custom">Fig. 21</xref>) angewandten Definition übereinstimmt, so bedeutet gemäss der in <xref ref="kap3-sec-15" text="custom">§ 15</xref> ausgeführten Construktion das commutative Gesetz der Multiplikation zweier Strecken auch hier nichts anderes als den Pascalschen Satz. Damit ist die Richtigkeit des Satzes <xref ref="kap6-satz-36" text="custom">36</xref> erkannt.
         </p>
         <p>
-            Um den Satz <xref ref="kap6-satz-37" text="custom">37</xref> zu beweisen, fassen wir das in <xref ref="kap6-sec-33" text="custom">§ 33</xref> aufgestellte Desarguessche Zahlensystem <m>\Omega(s, t)</m> ins Auge und construiren mit Hülfe desselben auf die in § 29<!-- XREF: kap5, § 29 --> beschriebene Art eine räumliche Geometrie, in der die sämtlichen Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind. Trotzdem gilt der Pascalsche Satz in dieser Geometrie nicht, da das commutative Gesetz der Multiplikation in dem Desarguesschen Zahlensystem <m>\Omega(s, t)</m> nicht besteht. Die so aufgebaute <em><q>Nicht-Pascalsche</q> Geometrie</em> ist in Uebereinstimmung mit dem vorhin bewiesenen Satz <xref ref="kap6-satz-36" text="custom">36</xref> notwendig zugleich auch eine <em><q>Nicht-Archimedische</q> Geometrie</em>.
+            Um den Satz <xref ref="kap6-satz-37" text="custom">37</xref> zu beweisen, fassen wir das in <xref ref="kap6-sec-33" text="custom">§ 33</xref> aufgestellte Desarguessche Zahlensystem <m>\Omega(s, t)</m> ins Auge und construiren mit Hülfe desselben auf die in <xref ref="kap5-sec-29" text="custom">§ 29</xref> beschriebene Art eine räumliche Geometrie, in der die sämtlichen Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind. Trotzdem gilt der Pascalsche Satz in dieser Geometrie nicht, da das commutative Gesetz der Multiplikation in dem Desarguesschen Zahlensystem <m>\Omega(s, t)</m> nicht besteht. Die so aufgebaute <em><q>Nicht-Pascalsche</q> Geometrie</em> ist in Uebereinstimmung mit dem vorhin bewiesenen Satz <xref ref="kap6-satz-36" text="custom">36</xref> notwendig zugleich auch eine <em><q>Nicht-Archimedische</q> Geometrie</em>.
         </p>
         <p>
             Es ist offenbar, dass der Pascalsche Satz sich bei unseren Annahmen auch dann nicht beweisen lässt, wenn man die räumliche Geometrie als einen Teil einer Geometrie von beliebig vielen Dimensionen auffasst, in welcher neben den Punkten, Geraden und Ebenen noch weitere lineare Elemente vorhanden sind und für diese ein entsprechendes System von Axiomen der Verknüpfung und Anordnung, sowie das Parallelenaxiom zu Grunde gelegt wird.
@@ -237,17 +237,17 @@
             Ein jeder ebener Schnittpunktsatz hat notwendig diese Form: Man wähle zunächst ein System von Punkten und Geraden willkürlich, bez. mit der Bedingung, dass für gewisse von diesen Punkten und Geraden die vereinigte Lage vorgeschrieben ist; wenn man dann in bekannter Weise Verbindungsgerade und Schnittpunkte construirt, so gelangt man schliesslich zu einem bestimmten System von drei Geraden, von denen der Satz aussagt, dass sie durch den nämlichen Punkt hindurchlaufen.
         </p>
         <p>
-            Es sei nun eine ebene Geometrie vorgelegt, in der sämtliche Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/>V gültig sind; nach <xref ref="kap3" text="custom">Kap. III</xref> § 17<!-- XREF: kap3, § 17 --> können wir dann vermittelst eines rechtwinkligen Axenkreuzes jedem Punkte ein Zahlenpaar <m>(x, y)</m> und jeder Geraden ein Verhältnis <!-- page 77 (PDF 83) --> von drei Zahlen <m>(u : v : w)</m> entsprechen lassen; hierbei sind <m>x</m>, <m>y</m>, <m>u</m>, <m>v</m>, <m>w</m> jedenfalls <em>reelle</em> Zahlen, von denen <m>u</m>, <m>v</m> nicht beide verschwinden, und die Bedingung für die vereinigte Lage von Punkt und Geraden
+            Es sei nun eine ebene Geometrie vorgelegt, in der sämtliche Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/>V gültig sind; nach <xref ref="kap3" text="custom">Kap. III</xref> <xref ref="kap3-sec-17" text="custom">§ 17</xref> können wir dann vermittelst eines rechtwinkligen Axenkreuzes jedem Punkte ein Zahlenpaar <m>(x, y)</m> und jeder Geraden ein Verhältnis <!-- page 77 (PDF 83) --> von drei Zahlen <m>(u : v : w)</m> entsprechen lassen; hierbei sind <m>x</m>, <m>y</m>, <m>u</m>, <m>v</m>, <m>w</m> jedenfalls <em>reelle</em> Zahlen, von denen <m>u</m>, <m>v</m> nicht beide verschwinden, und die Bedingung für die vereinigte Lage von Punkt und Geraden
             <md>
                 <mrow>ux+vy+w = 0</mrow>
             </md>
             bedeutet eine Gleichung im gewöhnlichen Sinne. Umgekehrt dürfen wir, falls <m>x</m>, <m>y</m>, <m>u</m>, <m>v</m>, <m>w</m> Zahlen des in <xref ref="kap2-sec-9" text="custom">§ 9</xref> construirten algebraischen Bereiches <m>\Omega</m> sind und <m>u</m>, <m>v</m> nicht beide verschwinden, gewiss annehmen, dass das Zahlenpaar <m>(x, y)</m> und das Zahlentripel <m>(u : v : w)</m> einen Punkt bez. eine Gerade in der vorgelegten Geometrie liefert.
         </p>
         <p>
-            Führen wir für alle Punkte und Geraden, die in einem beliebigen ebenen Schnittpunktsatze auftreten, die betreffenden Zahlenpaare und Zahlentripel ein, so wird dieser Schnittpunktsatz aussagen, dass ein bestimmter, von gewissen Parametern <m>p_1, \ldots, p_r</m> rational abhängiger Ausdruck <m>A(p_1, \ldots, p_r)</m> mit reellen Coefficienten stets verschwindet, sobald wir für jene Parameter irgend welche Zahlen des in <xref ref="kap2-sec-9" text="custom">§ 9</xref> betrachteten Bereiches <m>\Omega</m> einsetzen. Wir schliessen hieraus, dass der Ausdruck <m>A(p_1, \ldots, p_r)</m> auch identisch auf Grund der Rechnungsgesetze 7<mdash/>12 in § 13<!-- XREF: kap3, § 13 --> verschwinden muss.
+            Führen wir für alle Punkte und Geraden, die in einem beliebigen ebenen Schnittpunktsatze auftreten, die betreffenden Zahlenpaare und Zahlentripel ein, so wird dieser Schnittpunktsatz aussagen, dass ein bestimmter, von gewissen Parametern <m>p_1, \ldots, p_r</m> rational abhängiger Ausdruck <m>A(p_1, \ldots, p_r)</m> mit reellen Coefficienten stets verschwindet, sobald wir für jene Parameter irgend welche Zahlen des in <xref ref="kap2-sec-9" text="custom">§ 9</xref> betrachteten Bereiches <m>\Omega</m> einsetzen. Wir schliessen hieraus, dass der Ausdruck <m>A(p_1, \ldots, p_r)</m> auch identisch auf Grund der Rechnungsgesetze 7<mdash/>12 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> verschwinden muss.
         </p>
         <p>
-            Da in der vorgelegten Geometrie nach § 22<!-- XREF: kap5, § 22 --> der Desarguessche Satz gilt, so können wir gewiss auch die in § 24<!-- XREF: kap5, § 24 --> eingeführte Streckenrechnung benutzen, und wegen der Gültigkeit des Pascalschen Satzes trifft für diese Streckenrechnung auch das commutative Gesetz der Multiplikation zu, sodass in dieser Streckenrechnung sämtliche Rechnungsgesetze 7<mdash/>12 in § 13<!-- XREF: kap3, § 13 --> gültig sind.
+            Da in der vorgelegten Geometrie nach <xref ref="kap5-sec-22" text="custom">§ 22</xref> der Desarguessche Satz gilt, so können wir gewiss auch die in <xref ref="kap5-sec-24" text="custom">§ 24</xref> eingeführte Streckenrechnung benutzen, und wegen der Gültigkeit des Pascalschen Satzes trifft für diese Streckenrechnung auch das commutative Gesetz der Multiplikation zu, sodass in dieser Streckenrechnung sämtliche Rechnungsgesetze 7<mdash/>12 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> gültig sind.
         </p>
         <p>
             Indem wir die Axen des bisher benutzten Axenkreuzes auch als Axen dieser neuen Streckenrechnung gewählt und die Einheitspunkte <m>E</m> und <m>E'</m> geeignet festgesetzt denken, erkennen wir die Uebereinstimmung der neuen Streckenrechnung mit der früheren Coordinatenrechnung.

@@ -46,11 +46,11 @@
             Wie bereits erwähnt, ist der Satz <xref ref="kap5-satz-32" text="custom">32</xref> eine Folge der Axiome I<mdash/>III; dieser Thatsache gemäss ist die Gültigkeit des Desarguesschen Satzes in der Ebene jedenfalls eine <em>notwendige</em> Bedingung dafür, dass die Geometrie dieser Ebene sich als Teil einer räumlichen Geometrie auffassen lässt, in welcher die Axiome der Gruppen I<mdash/>III sämtlich erfüllt sind.
         </p>
         <p>
-            Wir nehmen nun wie in den Kapiteln <xref ref="kap3" text="custom">III</xref> und <xref ref="kap4" text="custom">IV</xref> eine <em>ebene</em> Geometrie an, in welcher die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref> und II<mdash/>IV gelten, und denken uns in derselben nach § 15<!-- XREF: kap3, § 15 --> eine Streckenrechnung eingeführt: dann lässt sich, wie in § 17<!-- XREF: kap3, § 17 --> dargelegt worden ist, jedem Punkte der Ebene ein Paar von Strecken <m>(x, y)</m> und jeder Geraden ein Verhältnis von drei Strecken <m>(u:v:w)</m> zuordnen derart, dass die lineare Gleichung
+            Wir nehmen nun wie in den Kapiteln <xref ref="kap3" text="custom">III</xref> und <xref ref="kap4" text="custom">IV</xref> eine <em>ebene</em> Geometrie an, in welcher die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref> und II<mdash/>IV gelten, und denken uns in derselben nach <xref ref="kap3-sec-15" text="custom">§ 15</xref> eine Streckenrechnung eingeführt: dann lässt sich, wie in <xref ref="kap3-sec-17" text="custom">§ 17</xref> dargelegt worden ist, jedem Punkte der Ebene ein Paar von Strecken <m>(x, y)</m> und jeder Geraden ein Verhältnis von drei Strecken <m>(u:v:w)</m> zuordnen derart, dass die lineare Gleichung
             <md>
                 <mrow>ux+vy+w = 0</mrow>
             </md>
-            die Bedingung für die vereinigte Lage von Punkt und Gerade darstellt. Das System aller Strecken in unserer Geometrie bildet nach § 17<!-- XREF: kap3, § 17 --> einen Zahlenbereich, für welchen die in § 13<!-- XREF: kap3, § 13 --> aufgezählten Eigenschaften 1<mdash/>16<!-- XREF: kap3, § 13, the rules 1-16 --> bestehen, und wir können daher mittelst dieses Zahlenbereiches, ähnlich wie es in <xref ref="kap2-sec-9" text="custom">§ 9</xref> oder <xref ref="kap2-sec-12" text="custom">§ 12</xref> mittelst des Zahlensystems <m>\Omega</m> bez. <m>\Omega(t)</m> geschehen ist, eine räumliche Geometrie construiren: wir setzen zu dem Zwecke fest, dass ein System von drei Strecken <m>(x, y, z)</m> einen Punkt, die Verhältnisse von vier Strecken <m>(u:v:w:r)</m> eine Ebene darstellen möge, während die Geraden als Schnitte zweier Ebenen definirt sind; dabei drückt die lineare Gleichung
+            die Bedingung für die vereinigte Lage von Punkt und Gerade darstellt. Das System aller Strecken in unserer Geometrie bildet nach <xref ref="kap3-sec-17" text="custom">§ 17</xref> einen Zahlenbereich, für welchen die in <xref ref="kap3-sec-13" text="custom">§ 13</xref> aufgezählten Eigenschaften 1<mdash/>16<!-- XREF: kap3, § 13, the rules 1-16 --> bestehen, und wir können daher mittelst dieses Zahlenbereiches, ähnlich wie es in <xref ref="kap2-sec-9" text="custom">§ 9</xref> oder <xref ref="kap2-sec-12" text="custom">§ 12</xref> mittelst des Zahlensystems <m>\Omega</m> bez. <m>\Omega(t)</m> geschehen ist, eine räumliche Geometrie construiren: wir setzen zu dem Zwecke fest, dass ein System von drei Strecken <m>(x, y, z)</m> einen Punkt, die Verhältnisse von vier Strecken <m>(u:v:w:r)</m> eine Ebene darstellen möge, während die Geraden als Schnitte zweier Ebenen definirt sind; dabei drückt die lineare Gleichung
             <md>
                 <mrow>ux+vy+wz+r = 0</mrow>
             </md>
@@ -210,7 +210,7 @@
         </figure>
 
         <p>
-            Um das Produkt einer Strecke <m>a = OA</m> in eine Strecke <m>b = OB</m> zu definiren, bedienen wir uns genau der in § 15<!-- XREF: kap3, § 15 --> angegebenen Konstruktion, nur dass an Stelle der Schenkel des rechten Winkels hier die beiden festen Geraden <m>OE</m> und <m>OE'</m> treten. Die Konstruktion ist demnach folgende. Man bestimme auf <m>OE'</m> den Punkt <m>A'</m>, sodass <m>AA'</m> parallel der Einheitsgeraden <m>EE'</m> wird, verbinde
+            Um das Produkt einer Strecke <m>a = OA</m> in eine Strecke <m>b = OB</m> zu definiren, bedienen wir uns genau der in <xref ref="kap3-sec-15" text="custom">§ 15</xref> angegebenen Konstruktion, nur dass an Stelle der Schenkel des rechten Winkels hier die beiden festen Geraden <m>OE</m> und <m>OE'</m> treten. Die Konstruktion ist demnach folgende. Man bestimme auf <m>OE'</m> den Punkt <m>A'</m>, sodass <m>AA'</m> parallel der Einheitsgeraden <m>EE'</m> wird, verbinde
             <!-- page 57 (PDF 63) -->
             <m>E</m> mit <m>A'</m> und ziehe durch <m>B</m> eine Parallele zu <m>EA'</m>; trifft diese Parallele die feste Gerade <m>OE'</m> im Punkte <m>C'</m>, so heisst <m>c = OC'</m> das Produkt der Strecke <m>a = OA</m> in die Strecke <m>b = OB</m>, in Zeichen:
             <md>
@@ -236,7 +236,7 @@
         <title>Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung</title>
 
         <p>
-            Wir untersuchen jetzt, welche von den in § 13<!-- XREF: kap3, § 13 --> aufgestellten Rechnungsgesetzen für unsere neue Streckenrechnung gültig sind, wenn wir eine ebene Geometrie zu Grunde legen, in der die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/><xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind und überdies der Desarguessche Satz gilt.
+            Wir untersuchen jetzt, welche von den in <xref ref="kap3-sec-13" text="custom">§ 13</xref> aufgestellten Rechnungsgesetzen für unsere neue Streckenrechnung gültig sind, wenn wir eine ebene Geometrie zu Grunde legen, in der die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II<mdash/><xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind und überdies der Desarguessche Satz gilt.
         </p>
         <p>
             Vor Allem wollen wir beweisen, dass für die in <xref ref="kap5-sec-24" text="custom">§ 24</xref> definirte Addition der Strecken das <em>commutative</em> Gesetz
@@ -647,11 +647,11 @@
         <title>Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem</title>
 
         <p>
-            Wir sehen unmittelbar ein, dass für unsere neue in <xref ref="kap5-sec-24" text="custom">§ 24</xref> begründete Streckenrechnung die Sätze 1<mdash/>6 in § 13<!-- XREF: kap3, § 13, the rules 1-6 --> erfüllt sind.
+            Wir sehen unmittelbar ein, dass für unsere neue in <xref ref="kap5-sec-24" text="custom">§ 24</xref> begründete Streckenrechnung die Sätze 1<mdash/>6 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> erfüllt sind.
         </p>
         <!-- page 67 (PDF 73) -->
         <p>
-            Ferner haben wir in <xref ref="kap5-sec-25" text="custom">§ 25</xref> und <xref ref="kap5-sec-26" text="custom">§ 26</xref> mit Hülfe des Desarguesschen Satzes erkannt, dass für diese Streckenrechnung die Rechnungsgesetze 7<mdash/>11 in § 13<!-- XREF: kap3, § 13, the rules 7-11 --> gültig sind; es bestehen somit sämtliche Sätze der Verknüpfung, abgesehen vom commutativen Gesetze der Multiplikation.
+            Ferner haben wir in <xref ref="kap5-sec-25" text="custom">§ 25</xref> und <xref ref="kap5-sec-26" text="custom">§ 26</xref> mit Hülfe des Desarguesschen Satzes erkannt, dass für diese Streckenrechnung die Rechnungsgesetze 7<mdash/>11 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> gültig sind; es bestehen somit sämtliche Sätze der Verknüpfung, abgesehen vom commutativen Gesetze der Multiplikation.
         </p>
         <p>
             Um endlich eine Anordnung der Strecken zu ermöglichen, treffen wir folgende Festsetzung. Es seien <m>A</m>, <m>B</m> irgend zwei verschiedene Punkte der Geraden <m>OE</m>; dann bringen wir gemäss Axiom <xref ref="kap1-axiom-II4" text="custom">II 4</xref> die vier Punkte <m>O</m>, <m>E</m>, <m>A</m>, <m>B</m> in eine Reihenfolge. Ist dies auf eine der folgenden sechs Arten
@@ -674,7 +674,7 @@
             Diese Festsetzung bleibt auch in Kraft, wenn <m>A</m> oder <m>B</m> mit <m>O</m> oder <m>E</m> zusammenfallen, nur dass dann die zusammenfallenden Punkte als ein einziger Punkt anzusehen sind und somit lediglich die Anordnung dreier Punkte in Frage kommt.
         </p>
         <p>
-            Wir erkennen leicht, dass nunmehr in unserer Streckenrechnung auf Grund der Axiome II die Rechnungsgesetze 13<mdash/>16 in § 13<!-- XREF: kap3, § 13, the rules 13-16 --> erfüllt sind; somit bildet die Gesamtheit aller verschiedenen Strecken ein complexes Zahlensystem, für welches die Gesetze 1<mdash/>11, 13<mdash/>16 in § 13<!-- XREF: kap3, § 13, the rules 1-11, 13-16 -->, d. h. <em>die sämtlichen Vorschriften ausser dem commutativen Gesetze der Multiplikation und dem Archimedischen Satze gewiss gültig sind</em>; wir bezeichnen ein solches Zahlensystem im Folgenden kurz als ein <em>Desarguessches Zahlensystem</em>.
+            Wir erkennen leicht, dass nunmehr in unserer Streckenrechnung auf Grund der Axiome II die Rechnungsgesetze 13<mdash/>16 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> erfüllt sind; somit bildet die Gesamtheit aller verschiedenen Strecken ein complexes Zahlensystem, für welches die Gesetze 1<mdash/>11, 13<mdash/>16 in <xref ref="kap3-sec-13" text="custom">§ 13</xref>, d. h. <em>die sämtlichen Vorschriften ausser dem commutativen Gesetze der Multiplikation und dem Archimedischen Satze gewiss gültig sind</em>; wir bezeichnen ein solches Zahlensystem im Folgenden kurz als ein <em>Desarguessches Zahlensystem</em>.
         </p>
     </section>
 
@@ -699,7 +699,7 @@
             wird. Ein Punkt <m>(x, y, z)</m> heisst auf dieser Geraden <m>[(u':v':w':r'), (u'':v'':w'':r'')]</m> gelegen, wenn er den beiden Ebenen <m>(u':v':w':r')</m> und <m>(u'', v'', w'', r'')</m> gemeinsam ist. Zwei Gerade, welche dieselben Punkte enthalten, gelten als nicht verschieden.
         </p>
         <p>
-            Indem wir die Rechnungsgesetze 1<mdash/>11 in § 13<!-- XREF: kap3, § 13, the rules 1-11 --> anwenden, die nach Voraussetzung für die Zahlen in <m>D</m> gelten sollen, gelangen wir ohne Schwierigkeit zu dem Resultate, dass in der soeben aufgestellten räumlichen Geometrie die Axiome I und <xref ref="kap1-axiom-III" text="custom">III</xref> sämtlich erfüllt sind.
+            Indem wir die Rechnungsgesetze 1<mdash/>11 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> anwenden, die nach Voraussetzung für die Zahlen in <m>D</m> gelten sollen, gelangen wir ohne Schwierigkeit zu dem Resultate, dass in der soeben aufgestellten räumlichen Geometrie die Axiome I und <xref ref="kap1-axiom-III" text="custom">III</xref> sämtlich erfüllt sind.
         </p>
         <p>
             Damit auch den Axiomen II der Anordnung Genüge geschehe, treffen wir folgende Festsetzungen. Es seien
@@ -773,7 +773,7 @@
         <title>Die Bedeutung des Desarguesschen Satzes</title>
 
         <p>
-            Wenn in einer ebenen Geometrie die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind und überdies der Desarguessche Satz gilt, so ist es nach <xref ref="kap5-sec-24" text="custom">§ 24</xref><mdash/><xref ref="kap5-sec-28" text="custom">§ 28</xref> in dieser Geometrie stets möglich, eine Streckenrechnung einzuführen, für die die Regeln 1<mdash/>11, 13<mdash/>16 in § 13<!-- XREF: kap3, § 13, the rules 1-11, 13-16 --> anwendbar sind. Wir betrachten nun weiter den Inbegriff dieser Strecken als ein complexes Zahlensystem und bauen aus denselben nach den Entwickelungen in <xref ref="kap5-sec-29" text="custom">§ 29</xref> eine räumliche Geometrie auf, in der sämtliche Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> gültig sind.
+            Wenn in einer ebenen Geometrie die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref>, II, <xref ref="kap1-axiom-III" text="custom">III</xref> erfüllt sind und überdies der Desarguessche Satz gilt, so ist es nach <xref ref="kap5-sec-24" text="custom">§ 24</xref><mdash/><xref ref="kap5-sec-28" text="custom">§ 28</xref> in dieser Geometrie stets möglich, eine Streckenrechnung einzuführen, für die die Regeln 1<mdash/>11, 13<mdash/>16 in <xref ref="kap3-sec-13" text="custom">§ 13</xref> anwendbar sind. Wir betrachten nun weiter den Inbegriff dieser Strecken als ein complexes Zahlensystem und bauen aus denselben nach den Entwickelungen in <xref ref="kap5-sec-29" text="custom">§ 29</xref> eine räumliche Geometrie auf, in der sämtliche Axiome I, II, <xref ref="kap1-axiom-III" text="custom">III</xref> gültig sind.
         </p>
         <p>
             Fassen wir in dieser räumlichen Geometrie lediglich die Punkte <m>(x, y, 0)</m> und diejenigen Geraden ins Auge, auf denen nur solche Punkte liegen, so entsteht eine ebene Geometrie, und wenn wir die in <xref ref="kap5-sec-27" text="custom">§ 27</xref> abgeleitete Thatsache berücksichtigen, so leuchtet ein, dass diese ebene Geometrie genau mit der zu Anfang vorgelegten ebenen Geometrie übereinstimmen muss. Damit gewinnen wir folgenden Satz, der als das Endziel der gesamten Entwickelungen dieses Kapitels V anzusehen ist:

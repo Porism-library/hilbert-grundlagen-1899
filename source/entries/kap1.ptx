@@ -892,7 +892,7 @@
 
         <p>
             <!-- On PDF 25 many e's print without their bar ("dic", "Geometric", "cntweder", "Strcckencongruenz", "gleichc"): read as e. -->
-            Dieses Axiom ermöglicht die Einführung des Stetigkeitsbegriffes in die Geometrie; um dasselbe auszusprechen, müssen wir zuvor eine Festsetzung über die Gleichheit zweier Strecken auf einer Geraden treffen. Zu dem Zwecke können wir entweder die Axiome über Streckencongruenz zu Grunde legen und dementsprechend congruente Strecken als <q><em>gleiche</em></q> bezeichnen oder auf Grund der Axiomgruppen I<mdash/>II durch geeignete Constructionen (vgl. Kap. V § 24<!-- XREF: § 24 in entry kap5 (Kapitel V, Der Desarguessche Satz) -->) festsetzen, wie eine Strecke von einem Punkte einer gegebenen Geraden abzutragen ist, so dass eine bestimmte neue ihr <q><em>gleiche</em></q> Strecke entsteht. Nach einer solchen Festsetzung lautet das Archimedische Axiom, wie folgt:
+            Dieses Axiom ermöglicht die Einführung des Stetigkeitsbegriffes in die Geometrie; um dasselbe auszusprechen, müssen wir zuvor eine Festsetzung über die Gleichheit zweier Strecken auf einer Geraden treffen. Zu dem Zwecke können wir entweder die Axiome über Streckencongruenz zu Grunde legen und dementsprechend congruente Strecken als <q><em>gleiche</em></q> bezeichnen oder auf Grund der Axiomgruppen I<mdash/>II durch geeignete Constructionen (vgl. Kap. V <xref ref="kap5-sec-24" text="custom">§ 24</xref>) festsetzen, wie eine Strecke von einem Punkte einer gegebenen Geraden abzutragen ist, so dass eine bestimmte neue ihr <q><em>gleiche</em></q> Strecke entsteht. Nach einer solchen Festsetzung lautet das Archimedische Axiom, wie folgt:
         </p>
 
         <!-- Original: V. -->
