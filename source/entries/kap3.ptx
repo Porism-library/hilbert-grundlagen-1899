@@ -2,7 +2,785 @@
 <!-- Original: III. Die Lehre von den Proportionen -->
 <chapter xml:id="kap3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die Lehre von den Proportionen</title>
-    <p>
-        Not yet transcribed (printed pages 26-39).
-    </p>
+    <!-- page 26 (PDF 32): the chapter begins in the lower half of the page, after the end of § 12. -->
+    <!-- Original: Kapitel III. Die Lehre von den Proportionen. -->
+    <!-- Letterspaced (gesperrt) words are marked em, like the italic ones. -->
+
+    <!-- Original: § 13. -->
+    <section xml:id="kap3-sec-13">
+        <title>Complexe Zahlensysteme</title>
+
+        <p>
+            Am Anfang dieses Kapitels wollen wir einige kurze Auseinandersetzungen über complexe Zahlensysteme vorausschicken, die uns später insbesondere zur Erleichterung der Darstellung nützlich sein werden.
+        </p>
+        <p>
+            Die reellen Zahlen bilden in ihrer Gesamtheit ein System von Dingen mit folgenden Eigenschaften:
+        </p>
+        <!-- The properties 1.-17. are a numbered list in three groups, each under a letterspaced heading; a dl keeps the printed numbers. -->
+        <p>
+            <em>Sätze der Verknüpfung</em> (1<mdash/>12):
+        </p>
+        <p>
+            <dl width="narrow">
+                <li xml:id="kap3-regel-1">
+                    <title>1.</title>
+                    <p>
+                        Aus der Zahl <m>a</m> und der Zahl <m>b</m> entsteht durch <q><em>Addition</em></q> eine bestimmte Zahl <m>c</m>, in Zeichen
+                        <md>
+                            <mrow>a+b = c \quad\text{oder}\quad c = a+b.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-2">
+                    <title>2.</title>
+                    <p>
+                        Es giebt eine bestimmte Zahl <mdash/> sie heisse <m>0</m> <mdash/>, so dass für jedes <m>a</m> zugleich
+                        <md>
+                            <mrow>a+0 = a \quad\text{und}\quad 0+a = a</mrow>
+                        </md>
+                        ist.
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-3">
+                    <title>3.</title>
+                    <p>
+                        Wenn <m>a</m> und <m>b</m> gegebene Zahlen sind, so existirt stets eine und nur eine Zahl <m>x</m> und auch eine und nur eine Zahl <m>y</m>, so dass
+                        <md>
+                            <mrow>a+x = b \quad\text{bez.}\quad y+a = b</mrow>
+                        </md>
+                        wird.
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-4">
+                    <title>4.</title>
+                    <p>
+                        Aus der Zahl <m>a</m> und der Zahl <m>b</m> entsteht noch auf eine andere Art durch <q><em>Multiplikation</em></q> eine bestimmte Zahl <m>c</m>, in
+                        <!-- page 27 (PDF 33) -->
+                        Zeichen
+                        <md>
+                            <mrow>ab = c \quad\text{oder}\quad c = ab.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-5">
+                    <title>5.</title>
+                    <p>
+                        Es giebt eine bestimmte Zahl <mdash/> sie heisse <m>1</m> <mdash/>, so dass für jedes <m>a</m> zugleich
+                        <md>
+                            <mrow>a\cdot 1 = a \quad\text{und}\quad 1\cdot a = a</mrow>
+                        </md>
+                        ist.
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-6">
+                    <title>6.</title>
+                    <p>
+                        Wenn <m>a</m> und <m>b</m> beliebig gegebene Zahlen sind und <m>a</m> nicht <m>0</m> ist, so existirt stets eine und nur eine Zahl <m>x</m> und auch eine und nur eine Zahl <m>y</m>, so dass
+                        <md>
+                            <mrow>ax = b \quad\text{bez.}\quad ya = b</mrow>
+                        </md>
+                        wird.
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            Wenn <m>a, b, c</m> beliebige Zahlen sind, so gelten stets folgende Rechnungsgesetze:
+        </p>
+        <!-- The laws 7.-12. are printed as one aligned table of formulas, numbers at the left. -->
+        <p>
+            <dl width="narrow">
+                <li xml:id="kap3-regel-7">
+                    <title>7.</title>
+                    <p>
+                        <md>
+                            <mrow>a+(b+c) = (a+b)+c</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-8">
+                    <title>8.</title>
+                    <p>
+                        <md>
+                            <mrow>a+b = b+a</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-9">
+                    <title>9.</title>
+                    <p>
+                        <md>
+                            <mrow>a(bc) = (ab)c</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-10">
+                    <title>10.</title>
+                    <p>
+                        <md>
+                            <mrow>a(b+c) = ab+ac</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-11">
+                    <title>11.</title>
+                    <p>
+                        <md>
+                            <mrow>(a+b)c = ac+bc</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-12">
+                    <title>12.</title>
+                    <p>
+                        <md>
+                            <mrow>ab = ba.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            <em>Sätze der Anordnung</em> (13<mdash/>16).
+        </p>
+        <p>
+            <dl width="narrow">
+                <li xml:id="kap3-regel-13">
+                    <title>13.</title>
+                    <p>
+                        Wenn <m>a, b</m> irgend zwei verschiedene Zahlen sind, so ist stets eine bestimmte von ihnen (etwa <m>a</m>) grösser (<m>\gt</m>) als die andere; die letztere heisst dann die kleinere, in Zeichen:
+                        <md>
+                            <mrow>a \gt b \quad\text{und}\quad b \lt a.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-14">
+                    <title>14.</title>
+                    <p>
+                        Wenn <m>a \gt b</m> und <m>b \gt c</m>, so ist auch <m>a \gt c</m>.
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-15">
+                    <title>15.</title>
+                    <p>
+                        Wenn <m>a \gt b</m> ist, so ist auch stets
+                        <md>
+                            <mrow>a+c \gt b+c \quad\text{und}\quad c+a \gt c+b.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="kap3-regel-16">
+                    <title>16.</title>
+                    <p>
+                        Wenn <m>a \gt b</m> und <m>c \gt 0</m> ist, so ist auch stets
+                        <md>
+                            <mrow>ac \gt bc \quad\text{und}\quad ca \gt cb.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            <em>Archimedischer Satz</em> (17).
+        </p>
+        <p>
+            <dl width="narrow">
+                <li xml:id="kap3-regel-17">
+                    <title>17.</title>
+                    <p>
+                        Wenn <m>a \gt 0</m> und <m>b \gt 0</m> zwei beliebige Zahlen sind, so ist es stets möglich, <m>a</m> zu sich selbst so oft zu addiren, dass die entstehende Summe die Eigenschaft hat
+                        <md>
+                            <mrow>a+a+\cdots+a \gt b.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            Ein System von Dingen, das nur einen Teil der Eigenschaften <xref ref="kap3-regel-1" text="custom">1<mdash/>17</xref> besitzt, heisse ein <em>complexes Zahlensystem</em> oder auch ein <em>Zahlensystem</em> schlechthin. Ein Zahlensystem heisse ein <em>Archimedisches</em>
+            <!-- page 28 (PDF 34) -->
+            oder ein <em>Nicht-Archimedisches</em>, jenachdem dasselbe der Forderung <xref ref="kap3-regel-17" text="custom">17</xref> genügt oder nicht.
+        </p>
+        <p>
+            Von den aufgestellten Eigenschaften <xref ref="kap3-regel-1" text="custom">1<mdash/>17</xref> sind einige Folgen der übrigen. Es entsteht die Aufgabe, die logische Abhängigkeit dieser Eigenschaften zu untersuchen. Wir werden in <xref ref="kap6" text="custom">Kapitel VI</xref> § 32<!-- XREF: kap6, § 32 --> und § 33<!-- XREF: kap6, § 33 --> zwei bestimmte Fragen der angedeuteten Art wegen ihrer geometrischen Bedeutung beantworten und wollen hier nur darauf hinweisen, dass jedenfalls die letzte Forderung <xref ref="kap3-regel-17" text="custom">17</xref> keine logische Folge der übrigen Eigenschaften ist, da ja beispielsweise das in <xref ref="kap2-sec-12" text="custom">§ 12</xref> betrachtete complexe Zahlensystem <m>\Omega(t)</m> sämtliche Eigenschaften <xref ref="kap3-regel-1" text="custom">1<mdash/>16</xref> besitzt, aber nicht die Forderung <xref ref="kap3-regel-17" text="custom">17</xref> erfüllt.
+        </p>
+    </section>
+
+    <!-- Original: § 14. -->
+    <section xml:id="kap3-sec-14">
+        <title>Beweis des Pascalschen Satzes</title>
+
+        <p>
+            In diesem und dem folgenden Kapitel legen wir unserer Untersuchung die <em>ebenen</em> Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref> und II<mdash/>IV zu Grunde. In dem gegenwärtigen <xref ref="kap3" text="custom">Kapitel III</xref> gedenken wir Euklids Lehre von den Proportionen mittelst der genannten Axiome, d. h. <em>in der Ebene und unabhängig vom Archimedischen Axiom</em> zu begründen.
+        </p>
+        <p>
+            Zu dem Zwecke beweisen wir zunächst eine Thatsache, die ein besonderer Fall des bekannten Pascalschen Satzes aus der Lehre von den Kegelschnitten ist und die ich künftig kurz als den Pascalschen Satz bezeichnen will. Dieser Satz lautet:
+        </p>
+
+        <!-- Original: Satz 21 1) (Pascalscher Satz). The footnote mark stands after "Satz 21" in the heading; PreTeXt allows no footnote in a title, so the note hangs on the first words of the statement. -->
+        <theorem xml:id="kap3-satz-21">
+            <title>Pascalscher Satz</title>
+            <statement>
+                <p>
+                    Es seien<!-- Original: footnote 1), PDF 34 --><fn xml:id="kap3-fn-schur"><em>F. Schur</em> hat einen interessanten Beweis des Pascalschen Satzes auf Grund der sämtlichen Axiome I<mdash/>II, IV in den <pubtitle>Math. Ann.</pubtitle> Bd. 51 veröffentlicht.</fn> <m>A, B, C</m> bez. <m>A', B', C'</m> je drei Punkte auf zwei sich schneidenden Geraden, die vom Schnittpunkte der Geraden verschieden sind; ist dann <m>CB'</m> parallel <m>BC'</m> und <m>CA'</m> parallel <m>AC'</m>, so ist auch <m>BA'</m> parallel <m>AB'</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 16. (set beside the statement of Satz 21) -->
+        <figure xml:id="kap3-fig-16">
+            <caption/>
+            <image source="kap3-figure-1" width="56%">
+                <shortdescription>Zwei sich schneidende Geraden mit A, B, C auf der einen und A', B', C' auf der anderen, und die Verbindungsstrecken.</shortdescription>
+                <description>
+                    <p>
+                        Eine waagrechte Gerade und eine von links unten steil nach rechts oben ansteigende Gerade schneiden sich links unten. Auf der waagrechten liegen von links nach rechts <m>C</m>, <m>B</m>, <m>A</m>, auf der ansteigenden von unten nach oben <m>A'</m>, <m>B'</m>, <m>C'</m>. Gezeichnet sind die sechs Verbindungsstrecken <m>A'C</m>, <m>A'B</m>, <m>B'C</m>, <m>B'A</m>, <m>C'B</m> und <m>C'A</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Um den Beweis für diesen Satz zu erbringen, führen wir
+            <!-- page 29 (PDF 35) -->
+            zunächst folgende Bezeichnungsweise ein. In einem rechtwinkligen Dreiecke ist offenbar die Kathete <m>a</m> durch die Hypotenuse <m>c</m> und den von <m>a</m> und <m>c</m> eingeschlossenen Basiswinkel <m>\alpha</m> eindeutig bestimmt: wir setzen kurz
+            <md>
+                <mrow>a = \alpha c,</mrow>
+            </md>
+            sodass das Symbol <m>\alpha c</m> stets eine bestimmte Strecke bedeutet, sobald <m>c</m> eine beliebig gegebene Strecke und <m>\alpha</m> ein beliebig gegebener spitzer Winkel ist.
+        </p>
+
+        <!-- Original: Fig. 17. (set beside the paragraph above) -->
+        <figure xml:id="kap3-fig-17">
+            <caption/>
+            <image source="kap3-figure-2" width="27%">
+                <shortdescription>Rechtwinkliges Dreieck mit der Hypotenuse c, der Kathete a und dem Basiswinkel α.</shortdescription>
+                <description>
+                    <p>
+                        Ein rechtwinkliges Dreieck mit waagrechter Grundseite und dem rechten Winkel rechts unten. Die Hypotenuse ist mit <m>c</m> bezeichnet, die waagrechte Kathete mit <m>a</m>, der Winkel links unten zwischen beiden mit <m>\alpha</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Nunmehr möge <m>c</m> eine beliebige Strecke und <m>\alpha, \beta</m> mögen zwei beliebige spitze Winkel bedeuten; wir behaupten, dass allemal die Streckencongruenz
+            <md>
+                <mrow>\alpha\beta c \equiv \beta\alpha c</mrow>
+            </md>
+            besteht und somit die Symbole <m>\alpha, \beta</m> stets mit einander vertauschbar sind.
+        </p>
+        <p>
+            Um diese Behauptung zu beweisen, nehmen wir die Strecke <m>c = AB</m> und tragen an diese Strecke in <m>A</m> zu beiden Seiten die Winkel <m>\alpha</m> und <m>\beta</m> an. Dann fällen wir von <m>B</m> aus auf die anderen Schenkel dieser Winkel die Lote <m>BC</m> und <m>BD</m>, verbinden <m>C</m> mit <m>D</m> und fällen schliesslich von <m>A</m> aus das Lot <m>AE</m> auf <m>CD</m>.
+        </p>
+
+        <!-- Original: Fig. 18. (set beside the paragraph above) -->
+        <figure xml:id="kap3-fig-18">
+            <caption/>
+            <image source="kap3-figure-3" width="42%">
+                <shortdescription>Strecke AB = c mit den Winkeln α und β in A, den Loten BC, BD und dem Lot AE auf CD.</shortdescription>
+                <description>
+                    <p>
+                        Von <m>A</m> links unten gehen vier Strahlen aus: der waagrechte durch <m>C</m>, ein flacher durch <m>E</m>, der mittlere durch <m>B</m> (mit <m>c</m> bezeichnet) und der steilste durch <m>D</m>. Am Scheitel <m>A</m> sind zwischen dem steilsten und dem mittleren Strahl <m>\beta</m>, zwischen dem mittleren und dem flachen <m>\alpha</m>, zwischen dem flachen und dem waagrechten <m>\beta</m> eingetragen. Von <m>B</m> fallen die Lote <m>BC</m> senkrecht auf den waagrechten Strahl und <m>BD</m> auf den steilsten. Die Strecke <m>CD</m> ist gezogen, und der flache Strahl endet in ihrem Fusspunkt <m>E</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Da die Winkel <m>\sphericalangle ACB</m> und <m>\sphericalangle ADB</m> Rechte sind, so liegen die vier Punkte <m>A, B, C, D</m> auf einem Kreise und demnach sind die beiden Winkel <m>\sphericalangle ACD</m> und <m>\sphericalangle ABD</m> als Peripheriewinkel auf derselben Sehne <m>AD</m> einander congruent. Nun ist einerseits <m>\sphericalangle ACD</m> zusammen mit dem <m>\sphericalangle CAE</m> und andererseits <m>\sphericalangle ABD</m> zusammen mit <m>\sphericalangle BAD</m> je ein Rechter und folglich sind auch die Winkel <m>\sphericalangle CAE</m> und <m>\sphericalangle BAD</m> einander congruent, d. h. es ist
+            <md>
+                <mrow>\sphericalangle CAE \equiv \beta,</mrow>
+            </md>
+            und daher
+            <md>
+                <mrow>\sphericalangle DAE \equiv \alpha.</mrow>
+            </md>
+        </p>
+        <p>
+            Wir gewinnen nun unmittelbar die Streckencongruenzen
+            <!-- Printed in two columns separated by a vertical rule, both columns left-aligned. -->
+            <md>
+                <mrow>\beta c \equiv AD \amp \quad\Big|\quad \alpha c \equiv AC</mrow>
+                <mrow>\alpha\beta c \equiv \alpha(AD) \equiv AE \amp \quad\Big|\quad \beta\alpha c \equiv \beta(AC) \equiv AE,</mrow>
+            </md>
+            <!-- page 30 (PDF 36) -->
+            und hieraus folgt die Richtigkeit der vorhin behaupteten Congruenz.
+        </p>
+        <p>
+            Wir kehren nun zur Figur des Pascalschen Satzes zurück und bezeichnen den Schnittpunkt der beiden Geraden mit <m>O</m> und die Strecken <m>OA</m>, <m>OB</m>, <m>OC</m>, <m>OA'</m>, <m>OB'</m>, <m>OC'</m>, <m>CB'</m>, <m>BC'</m>, <m>CA'</m>, <m>AC'</m>, <m>BA'</m>, <m>AB'</m> bez. mit <m>a</m>, <m>b</m>, <m>c</m>, <m>a'</m>, <m>b'</m>, <m>c'</m>, <m>l</m>, <m>l^*</m>, <m>m</m>, <m>m^*</m>, <m>n</m>, <m>n^*</m>. Sodann fällen wir von <m>O</m> Lote auf <m>l, m, n</m>; das Lot auf <m>l</m> schliesse mit den beiden Geraden <m>OA</m>, <m>OA'</m> die spitzen Winkel <m>\lambda', \lambda</m> ein und die Lote auf <m>m</m> bez. <m>n</m> mögen mit den Geraden <m>OA</m> und <m>OA'</m> die spitzen Winkel <m>\mu', \mu</m> bez. <m>\nu', \nu</m> bilden. Drücken wir nun diese drei Lote in der vorhin angegebenen Weise mit Hülfe der Hypotenusen und Basiswinkel in den betreffenden rechtwinkligen Dreiecken auf doppelte Weise aus, so erhalten wir folgende drei Streckencongruenzen
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="kap3-eq-1">\lambda b' \equiv \lambda' c, \tag{1}</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="kap3-eq-2">\mu a' \equiv \mu' c, \tag{2}</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="kap3-eq-3">\nu a' \equiv \nu' b. \tag{3}</mrow>
+            </md>
+            Da nach Voraussetzung <m>l</m> parallel <m>l^*</m> und <m>m</m> parallel <m>m^*</m> sein soll, so stimmen die von <m>O</m> auf <m>l^*</m> bez. <m>m^*</m> zu fällenden Lote mit den Loten auf <m>l</m> bez. <m>m</m> überein und wir erhalten somit
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="kap3-eq-4">\lambda c' \equiv \lambda' b, \tag{4}</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="kap3-eq-5">\mu c' \equiv \mu' a. \tag{5}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 19. (set across the page between (5) and the next paragraph) -->
+        <figure xml:id="kap3-fig-19">
+            <caption/>
+            <image source="kap3-figure-4" width="64%">
+                <shortdescription>Die Figur des Pascalschen Satzes mit den Strecken a, b, c, a', b', c' und den Geraden l, l*, m, m*, n, n*.</shortdescription>
+                <description>
+                    <p>
+                        Die Figur des Pascalschen Satzes: zwei Geraden schneiden sich in <m>O</m> links unten. Auf der waagrechten liegen von links nach rechts die Endpunkte der Strecken <m>c</m>, <m>b</m>, <m>a</m>, auf der ansteigenden von unten nach oben die der Strecken <m>a'</m>, <m>b'</m>, <m>c'</m>. Die Verbindungsgeraden sind bezeichnet: <m>m</m> von <m>a'</m> nach <m>c</m>, <m>n</m> von <m>a'</m> nach <m>b</m>, <m>l</m> von <m>b'</m> nach <m>c</m>, <m>n^*</m> von <m>b'</m> nach <m>a</m>, <m>l^*</m> von <m>c'</m> nach <m>b</m> und <m>m^*</m> von <m>c'</m> nach <m>a</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Wenn wir auf die Congruenz <xref ref="kap3-eq-3" text="custom">(3)</xref> links und rechts das Symbol <m>\lambda'\mu</m> anwenden und bedenken, dass nach dem vorhin Bewiesenen die in Rede stehenden Symbole mit einander vertauschbar sind, so finden wir
+            <md>
+                <mrow>\nu\lambda'\mu a' \equiv \nu'\mu\lambda' b.</mrow>
+            </md>
+            In dieser Congruenz berücksichtigen wir links die Congruenz <xref ref="kap3-eq-2" text="custom">(2)</xref> und rechts <xref ref="kap3-eq-4" text="custom">(4)</xref>; dann wird
+            <md>
+                <mrow>\nu\lambda'\mu' c \equiv \nu'\mu\lambda c'</mrow>
+            </md>
+            <!-- page 31 (PDF 37) -->
+            oder
+            <md>
+                <mrow>\nu\mu'\lambda' c \equiv \nu'\lambda\mu c'.</mrow>
+            </md>
+            Hierin berücksichtigen wir links die Congruenz <xref ref="kap3-eq-1" text="custom">(1)</xref> und rechts <xref ref="kap3-eq-5" text="custom">(5)</xref>; dann wird
+            <md>
+                <mrow>\nu\mu'\lambda b' \equiv \nu'\lambda\mu' a</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\lambda\mu'\nu b' \equiv \lambda\mu'\nu' a.</mrow>
+            </md>
+            Wegen der Bedeutung unserer Symbole schliessen wir aus der letzten Congruenz sofort
+            <md>
+                <mrow>\mu'\nu b' \equiv \mu'\nu' a</mrow>
+            </md>
+            und hieraus
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="kap3-eq-6">\nu b' \equiv \nu' a. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Fassen wir nun das von <m>O</m> auf <m>n</m> gefällte Lot in's Auge und fällen auf dasselbe Lote von <m>A</m> und <m>B'</m> aus, so zeigt die Congruenz <xref ref="kap3-eq-6" text="custom">(6)</xref>, dass die Fusspunkte der letzteren beiden Lote zusammenfallen, d. h. die Gerade <m>n^* = AB'</m> steht zu dem Lote auf <m>n</m> senkrecht und ist mithin zu <m>n</m> parallel. Damit ist der Beweis für den Pascalschen Satz erbracht.
+        </p>
+        <p>
+            Wenn irgend eine Gerade, ein Punkt ausserhalb derselben und irgend ein Winkel gegeben ist, so kann man offenbar durch Abtragen dieses Winkels und Ziehen einer Parallelen eine Gerade finden, die durch den gegebenen Punkt geht und die gegebene Gerade unter dem gegebenen Winkel schneidet. Im Hinblick auf diesen Umstand dürfen wir uns zum Beweise des Pascalschen Satzes auch des folgenden einfachen Schlussverfahrens bedienen, das ich einer Mittheilung von anderer Seite verdanke.
+        </p>
+        <p>
+            Man ziehe durch <m>B</m> eine Gerade, die <m>OA'</m> im Punkte <m>D'</m> unter dem Winkel <m>OCA'</m> trifft, so dass die Congruenz
+            <md>
+                <!-- Original: (1*) -->
+                <mrow xml:id="kap3-eq-1s">\sphericalangle OCA' \equiv \sphericalangle OD'B \tag{1*}</mrow>
+            </md>
+            <!-- Fig. 20 stands here, at the foot of PDF 37; placed after this paragraph. -->
+            <!-- page 32 (PDF 38) -->
+            gilt; dann ist nach einem bekannten Satze aus der Lehre vom Kreise <m>CBD'A'</m> ein Kreisviereck und mithin gilt nach dem Satze von der Congruenz der Peripheriewinkel auf der nämlichen Sehne die Congruenz
+            <!-- A small dot after the full stop of (2*) on PDF 38 is a speck, not printed matter. -->
+            <md>
+                <!-- Original: (2*) -->
+                <mrow xml:id="kap3-eq-2s">\sphericalangle OBA' \equiv \sphericalangle OD'C. \tag{2*}</mrow>
+            </md>
+            Da <m>CA'</m> und <m>AC'</m> nach Voraussetzung einander parallel sind, so ist
+            <md>
+                <!-- Original: (3*) -->
+                <mrow xml:id="kap3-eq-3s">\sphericalangle OCA' \equiv \sphericalangle OAC'; \tag{3*}</mrow>
+            </md>
+            aus <xref ref="kap3-eq-1s" text="custom">(1*)</xref> und <xref ref="kap3-eq-3s" text="custom">(3*)</xref> folgern wir die Congruenz
+            <md>
+                <mrow>\sphericalangle OD'B \equiv \sphericalangle OAC';</mrow>
+            </md>
+            dann aber ist auch <m>BAD'C'</m> ein Kreisviereck und mithin gilt nach dem Satze von den Winkeln im Kreisviereck die Congruenz
+            <md>
+                <!-- Original: (4*) -->
+                <mrow xml:id="kap3-eq-4s">\sphericalangle OAD' \equiv \sphericalangle OC'B. \tag{4*}</mrow>
+            </md>
+            Da ferner nach Voraussetzung <m>CB'</m> parallel <m>BC'</m> ist, so haben wir auch
+            <md>
+                <!-- Original: (5*) -->
+                <mrow xml:id="kap3-eq-5s">\sphericalangle OB'C \equiv \sphericalangle OC'B; \tag{5*}</mrow>
+            </md>
+            aus <xref ref="kap3-eq-4s" text="custom">(4*)</xref> und <xref ref="kap3-eq-5s" text="custom">(5*)</xref> folgern wir die Congruenz
+            <md>
+                <mrow>\sphericalangle OAD' \equiv \sphericalangle OB'C;</mrow>
+            </md>
+            diese endlich lehrt, dass <m>CAD'B'</m> ein Kreisviereck ist, und mithin gilt auch die Congruenz
+            <md>
+                <!-- Original: (6*) -->
+                <mrow xml:id="kap3-eq-6s">\sphericalangle OAB' \equiv \sphericalangle OD'C. \tag{6*}</mrow>
+            </md>
+            Aus <xref ref="kap3-eq-2s" text="custom">(2*)</xref> und <xref ref="kap3-eq-6s" text="custom">(6*)</xref> folgt
+            <md>
+                <mrow>\sphericalangle OBA' \equiv \sphericalangle OAB'</mrow>
+            </md>
+            und die Congruenz lehrt, dass <m>BA'</m> und <m>AB'</m> einander parallel sind, wie es der Pascalsche Satz verlangt.
+        </p>
+
+        <!-- Original: Fig. 20. (foot of PDF 37, inside the paragraph above) -->
+        <figure xml:id="kap3-fig-20">
+            <caption/>
+            <image source="kap3-figure-5" width="64%">
+                <shortdescription>Die Figur des Pascalschen Satzes mit dem Punkt D' und dem gestrichelten Kreis durch D', C, B, A'.</shortdescription>
+                <description>
+                    <p>
+                        Die Figur des Pascalschen Satzes mit dem Schnittpunkt <m>O</m> links unten, <m>C</m>, <m>B</m>, <m>A</m> auf der waagrechten und <m>A'</m>, <m>B'</m>, <m>C'</m> auf der ansteigenden Geraden und den sechs Verbindungsstrecken. Oberhalb von <m>C'</m> liegt auf der ansteigenden Geraden der Punkt <m>D'</m>. Ein gestrichelter Kreis geht durch <m>D'</m>, <m>C</m>, <m>B</m> und <m>A'</m>; gestrichelte Strecken verbinden <m>D'</m> mit <m>C</m>, <m>B</m> und <m>A</m>. Kleine Bögen markieren die einander congruenten Winkel bei <m>C'</m>, <m>D'</m>, <m>B'</m>, <m>C</m>, <m>B</m> und <m>A</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Fällt <m>D'</m> mit einem der Punkte <m>A', B', C'</m> zusammen, so wird eine Abänderung dieses Schlussverfahrens nothwendig, die leicht ersichtlich ist.
+        </p>
+    </section>
+
+    <!-- Original: § 15. -->
+    <section xml:id="kap3-sec-15">
+        <title>Die Streckenrechnung auf Grund des Pascalschen Satzes</title>
+
+        <p>
+            Der im vorigen Paragraph bewiesene Pascalsche Satz setzt uns in den Stand, in die Geometrie eine Rechnung mit Strecken einzuführen, in der die Rechnungsregeln für reelle Zahlen sämtlich unverändert gültig sind.
+        </p>
+        <!-- page 33 (PDF 39) -->
+        <p>
+            Statt des Wortes <q>congruent</q> und des Zeichens <m>\equiv</m> bedienen wir uns in der Streckenrechnung des Wortes <q>gleich</q> und des Zeichens <m>=</m>.
+        </p>
+        <p>
+            Wenn <m>A, B, C</m> drei Punkte einer Geraden sind und <m>B</m> zwischen <m>A</m> und <m>C</m> liegt, so bezeichnen wir <m>c = AC</m> als die <em>Summe</em> der beiden Strecken <m>a = AB</m> und <m>b = BC</m> und setzen
+            <md>
+                <mrow>c = a+b.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered figure (set beside the paragraph above, PDF 39); no "Fig." label is printed, so it is a bare image, not a numbered figure. -->
+        <image xml:id="kap3-fig-summe" source="kap3-figure-6" width="44%">
+            <shortdescription>Zwei Strecken a und b hintereinander, darunter ihre Summe c = a + b.</shortdescription>
+            <description>
+                <p>
+                    Oben eine Strecke mit Pfeilspitzen an beiden Enden, durch ein Kreuz in zwei Teile geteilt, die mit <m>a</m> und <m>b</m> bezeichnet sind. Darunter ein waagrechter Strich und dann eine ebenso lange Strecke mit Pfeilspitzen, bezeichnet <m>c = a+b</m>.
+                </p>
+            </description>
+        </image>
+
+        <p>
+            Die Strecken <m>a</m> und <m>b</m> heissen kleiner als <m>c</m>, in Zeichen:
+            <md>
+                <mrow>a \lt c, \quad b \lt c,</mrow>
+            </md>
+            und <m>c</m> heisst grösser als <m>a</m> und <m>b</m>, in Zeichen:
+            <md>
+                <mrow>c \gt a, \quad c \gt b.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus den linearen Congruenzaxiomen <xref ref="kap1-axiom-IV1" text="custom">IV 1<mdash/>3</xref> entnehmen wir leicht, dass für die eben definirte Addition der Strecken das <em>associative</em> Gesetz
+            <md>
+                <mrow>a+(b+c) = (a+b)+c</mrow>
+            </md>
+            sowie das <em>commutative</em> Gesetz
+            <md>
+                <mrow>a+b = b+a</mrow>
+            </md>
+            gültig ist.
+        </p>
+        <p>
+            Um das Produkt einer Strecke <m>a</m> in eine Strecke <m>b</m> geometrisch zu definiren, bedienen wir uns folgender Construktion. Wir wählen zunächst eine beliebige Strecke, die für die ganze Betrachtung die nämliche bleibt, und bezeichnen dieselbe mit <m>1</m>. Nunmehr tragen wir auf dem einen Schenkel eines rechten Winkels vom Scheitel <m>O</m> aus die Strecke <m>1</m> und ferner ebenfalls vom Scheitel <m>O</m> aus die Strecke <m>b</m> ab; sodann tragen wir auf dem anderen Schenkel die Strecke <m>a</m> ab. Wir verbinden die Endpunkte der Strecken <m>1</m> und <m>a</m> durch eine Gerade und ziehen zu dieser Geraden durch den Endpunkt der Strecke <m>b</m> eine Parallele; dieselbe möge auf dem anderen Schenkel eine Strecke <m>c</m> abschneiden: dann nennen wir diese Strecke <m>c</m> das <em>Produkt</em> der Strecke <m>a</m> in die Strecke <m>b</m> und bezeichnen sie mit
+            <md>
+                <mrow>c = ab.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig 21. (printed without a period; set beside the paragraph above) -->
+        <figure xml:id="kap3-fig-21">
+            <caption/>
+            <image source="kap3-figure-7" width="49%">
+                <shortdescription>Rechter Winkel mit O, 1 und b auf dem waagrechten, a und ab auf dem senkrechten Schenkel und zwei Parallelen.</shortdescription>
+                <description>
+                    <p>
+                        Ein rechter Winkel mit dem Scheitel <m>O</m> links unten. Auf dem waagrechten Schenkel sind <m>1</m> und weiter rechts <m>b</m> markiert, auf dem senkrechten <m>a</m> und weiter oben <m>ab</m>. Die Strecke von <m>a</m> nach <m>1</m> und die zu ihr parallele Strecke von <m>ab</m> nach <m>b</m> sind gezogen.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 34 (PDF 40) -->
+        <p>
+            Wir wollen vor Allem beweisen, dass für die eben definirte Multiplikation der Strecken das <em>commutative</em> Gesetz
+            <md>
+                <mrow>ab = ba</mrow>
+            </md>
+            gültig ist. Zu dem Zwecke construiren wir zuerst auf die oben festgesetzte Weise die Strecke <m>ab</m>. Ferner tragen wir auf dem ersten Schenkel des rechten Winkels die Strecke <m>a</m> und auf dem anderen Schenkel die Strecke <m>b</m> ab, verbinden den Endpunkt der Strecke <m>1</m> mit dem Endpunkt von <m>b</m> auf dem anderen Schenkel durch eine Gerade und ziehen zu dieser Geraden durch den Endpunkt von <m>a</m> auf dem ersten Schenkel eine Parallele: dieselbe schneidet auf dem anderen Schenkel die Strecke <m>ba</m> ab; in der That fällt diese Strecke <m>ba</m>, wie die <xref ref="kap3-fig-22" text="custom">Figur 22</xref> zeigt, wegen der Parallelität der punktirten Hülfslinien nach dem Pascalschen Satze (Satz <xref ref="kap3-satz-21" text="custom">21</xref>) mit der vorhin construirten Strecke <m>ab</m> zusammen.
+        </p>
+
+        <!-- Original: Fig. 22. (set beside the paragraph above; the formula "ab = ba" is printed under the drawing) -->
+        <figure xml:id="kap3-fig-22">
+            <caption><m>ab = ba</m></caption>
+            <image source="kap3-figure-8" width="44%">
+                <shortdescription>Rechter Winkel mit a, 1, b auf dem waagrechten und a, ab, b auf dem senkrechten Schenkel; Parallelen, zwei davon punktiert.</shortdescription>
+                <description>
+                    <p>
+                        Ein rechter Winkel mit dem Scheitel <m>O</m> links unten. Auf dem waagrechten Schenkel sind von links nach rechts <m>a</m>, <m>1</m>, <m>b</m> markiert, auf dem senkrechten von unten nach oben <m>a</m>, <m>ab</m>, <m>b</m>. Ausgezogen sind die Strecken von <m>a</m> (senkrecht) nach <m>1</m>, von <m>ab</m> nach <m>b</m> (waagrecht), von <m>ab</m> nach <m>a</m> (waagrecht) und von <m>b</m> (senkrecht) nach <m>1</m>; punktiert die Hülfslinien von <m>a</m> (senkrecht) nach <m>a</m> (waagrecht) und von <m>b</m> (senkrecht) nach <m>b</m> (waagrecht).
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Um für unsere Multiplikation der Strecken das <em>associative</em> Gesetz
+            <md>
+                <mrow>a(bc) = (ab)c</mrow>
+            </md>
+            zu beweisen, construiren wir erst die Strecke <m>d = bc</m>, dann <m>da</m>, ferner die Strecke <m>e = ba</m> und dann <m>ec</m>. Dass die Endpunkte von <m>da</m> und <m>ec</m> zusammenfallen, ist wiederum auf Grund des Pascalschen
+            <!-- page 35 (PDF 41) -->
+            Satzes aus der <xref ref="kap3-fig-23" text="custom">Figur 23</xref> unmittelbar ersichtlich und mit Benutzung des bereits bewiesenen commutativen Gesetzes folgt hieraus die obige Formel für das associative Gesetz der Streckenmultiplikation.
+        </p>
+
+        <!-- Original: Fig. 23. (foot of PDF 40; the formula "a(bc) = (ab)c" is printed under the drawing) -->
+        <figure xml:id="kap3-fig-23">
+            <caption><m>a(bc) = (ab)c</m></caption>
+            <image source="kap3-figure-9" width="66%">
+                <shortdescription>Rechter Winkel mit 1, c, a auf dem waagrechten und b, d = bc, e = ba, da = (bc)a auf dem senkrechten Schenkel.</shortdescription>
+                <description>
+                    <p>
+                        Ein rechter Winkel mit dem Scheitel <m>O</m> links unten. Auf dem waagrechten Schenkel sind von links nach rechts <m>1</m>, <m>c</m>, <m>a</m> markiert, auf dem senkrechten von unten nach oben <m>b</m>, <m>d=bc</m>, <m>e=ba</m>, <m>da=(bc)a</m>. Gezogen sind die Strecken von <m>b</m> nach <m>1</m>, von <m>d</m> nach <m>c</m>, von <m>e</m> nach <m>a</m>, von <m>d</m> nach <m>1</m>, von <m>e</m> nach <m>1</m>, von <m>da</m> nach <m>c</m> und von <m>da</m> nach <m>a</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Endlich gilt in unserer Streckenrechnung auch das <em>distributive</em> Gesetz
+            <md>
+                <mrow>a(b+c) = ab+ac.</mrow>
+            </md>
+            Um dasselbe zu beweisen, construiren wir die Strecken <m>ab</m>, <m>ac</m> und <m>a(b+c)</m> und ziehen dann durch den Endpunkt der Strecke <m>c</m> (s. <xref ref="kap3-fig-24" text="custom">Figur 24</xref>) eine Parallele zu dem anderen Schenkel des rechten Winkels. Die Congruenz der beiden rechtwinkligen in der <xref ref="kap3-fig-24" text="custom">Figur 24</xref> schraffirten Dreiecke und die Anwendung des Satzes von der Gleichheit der Gegenseiten im Parallelogramm liefert dann den gewünschten Nachweis.
+        </p>
+
+        <!-- Original: Fig. 24. (set beside the paragraph above; the formula "a(b + c) = ab + ac" is printed under the drawing) -->
+        <figure xml:id="kap3-fig-24">
+            <caption><m>a(b+c) = ab+ac</m></caption>
+            <image source="kap3-figure-10" width="63%">
+                <shortdescription>Rechter Winkel mit b, 1, c, b+c und ab, a, ac, a(b+c); zwei schraffierte rechtwinklige Dreiecke.</shortdescription>
+                <description>
+                    <p>
+                        Ein rechter Winkel mit dem Scheitel <m>O</m> links unten. Auf dem waagrechten Schenkel sind von links nach rechts <m>b</m>, <m>1</m>, <m>c</m>, <m>b+c</m> markiert, auf dem senkrechten von unten nach oben <m>ab</m>, <m>a</m>, <m>ac</m>, <m>a(b+c)</m>. Vier parallele Strecken verbinden <m>ab</m> mit <m>b</m>, <m>a</m> mit <m>1</m>, <m>ac</m> mit <m>c</m> und <m>a(b+c)</m> mit <m>b+c</m>. In <m>c</m> ist eine Senkrechte bis zur obersten Strecke errichtet. Schraffiert sind das Dreieck aus <m>O</m>, <m>b</m> und <m>ab</m> und das Dreieck rechts von dieser Senkrechten über der Strecke von <m>c</m> bis <m>b+c</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Sind <m>b</m> und <m>c</m> zwei beliebige Strecken, so giebt es stets eine Strecke <m>a</m>, sodass <m>c = ab</m> wird; diese Strecke <m>a</m> wird mit <m>\frac{c}{b}</m> bezeichnet und der <em>Quotient</em> von <m>c</m> durch <m>b</m> genannt.
+        </p>
+    </section>
+
+    <!-- Original: § 16. -->
+    <section xml:id="kap3-sec-16">
+        <title>Die Proportionen und die Aehnlichkeitssätze</title>
+
+        <p>
+            Mit Hülfe der eben dargelegten Streckenrechnung lässt sich <em>Euklids</em> Lehre von den Proportionen einwandsfrei und ohne Archimedisches Axiom in folgender Weise begründen.
+        </p>
+        <p>
+            <em>Erklärung.</em> Sind <m>a, b, a', b'</m> irgend vier Strecken, so soll die <em>Proportion</em>
+            <md>
+                <mrow>a : b = a' : b'</mrow>
+            </md>
+            nichts anderes bedeuten als die Streckengleichung
+            <md>
+                <mrow>ab' = ba'.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Definition. (run-in, letterspaced) -->
+        <definition xml:id="kap3-def-aehnlich">
+            <statement>
+                <p>
+                    Zwei Dreiecke heissen <em>ähnlich</em>, wenn entsprechende Winkel in ihnen congruent sind.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 36 (PDF 42) -->
+        <!-- Original: Satz 22. (statement printed upright) -->
+        <theorem xml:id="kap3-satz-22">
+            <statement>
+                <p>
+                    Wenn <m>a, b</m> und <m>a', b'</m> entsprechende Seiten in zwei ähnlichen Dreiecken sind, so gilt die Proportion
+                    <md>
+                        <mrow>a : b = a' : b'.</mrow>
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wir betrachten zunächst den besonderen Fall, wo die von <m>a, b</m> und <m>a', b'</m> eingeschlossenen Winkel in beiden Dreiecken Rechte sind, und denken uns die beiden Dreiecke in ein und denselben rechten Winkel eingetragen. Wir tragen sodann vom Scheitel aus auf einem Schenkel die Strecke <m>1</m> ab und ziehen durch den Endpunkt dieser Strecke <m>1</m> die Parallele zu den beiden Hypotenusen; dieselbe schneide auf dem anderen Schenkel die Strecke <m>e</m> ab; dann ist nach unserer Definition des Streckenproduktes
+                    <md>
+                        <mrow>b = ea, \quad b' = ea';</mrow>
+                    </md>
+                    mithin haben wir
+                    <md>
+                        <mrow>ab' = ba'</mrow>
+                    </md>
+                    d. h.
+                    <md>
+                        <mrow>a : b = a' : b'.</mrow>
+                    </md>
+                </p>
+
+                <!-- Original: Fig. 25. (set beside the first paragraph of the proof) -->
+                <figure xml:id="kap3-fig-25">
+                    <caption/>
+                    <image source="kap3-figure-11" width="47%">
+                        <shortdescription>Rechter Winkel mit 1, a, a' auf dem waagrechten und e, b, b' auf dem senkrechten Schenkel und drei Parallelen.</shortdescription>
+                        <description>
+                            <p>
+                                Ein rechter Winkel mit dem Scheitel <m>O</m> links unten. Auf dem waagrechten Schenkel sind von links nach rechts <m>1</m>, <m>a</m>, <m>a'</m> markiert, auf dem senkrechten von unten nach oben <m>e</m>, <m>b</m>, <m>b'</m>. Drei parallele Strecken verbinden <m>e</m> mit <m>1</m>, <m>b</m> mit <m>a</m> und <m>b'</m> mit <m>a'</m>.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Nunmehr kehren wir zu dem allgemeinen Falle zurück. Wir construiren in jedem der beiden ähnlichen Dreiecke den Schnittpunkt <m>S</m> bez. <m>S'</m> der drei Winkelhalbirenden und fällen von diesem die drei Lote <m>r</m> bez. <m>r'</m> auf die Dreiecksseiten; die auf diesen entstehenden Abschnitte bezeichnen wir mit
+                    <md>
+                        <mrow>a_b,\ a_c,\ b_c,\ b_a,\ c_a,\ c_b</mrow>
+                        <mrow>\text{bez.}</mrow>
+                        <mrow>a'_b,\ a'_c,\ b'_c,\ b'_a,\ c'_a,\ c'_b.</mrow>
+                    </md>
+                    Der vorhin bewiesene spezielle Fall unseres Satzes liefert dann die Proportionen
+                    <!-- Printed in two columns separated by a vertical rule. The subscripts of the first column are blurred on PDF 42; read b and c, as in the list above. -->
+                    <md>
+                        <mrow>a_b : r = a'_b : r' \amp \quad\Big|\quad b_c : r = b'_c : r'</mrow>
+                        <mrow>a_c : r = a'_c : r' \amp \quad\Big|\quad b_a : r = b'_a : r';</mrow>
+                    </md>
+                    <!-- page 37 (PDF 43) -->
+                    aus diesen schliessen wir mittelst des distributiven Gesetzes
+                    <md>
+                        <mrow>a : r = a' : r', \quad b : r = b' : r'</mrow>
+                    </md>
+                    und folglich mit Rücksicht auf das commutative Gesetz der Multiplikation
+                    <md>
+                        <mrow>a : b = a' : b'.</mrow>
+                    </md>
+                </p>
+
+                <!-- Original: Fig. 26. (set beside the second paragraph of the proof, PDF 42) -->
+                <figure xml:id="kap3-fig-26">
+                    <caption/>
+                    <image source="kap3-figure-12" width="47%">
+                        <shortdescription>Dreieck mit dem Schnittpunkt S der Winkelhalbierenden, den drei Loten r und den Seitenabschnitten.</shortdescription>
+                        <description>
+                            <p>
+                                Ein Dreieck mit waagrechter Grundseite und der Spitze oben links von der Mitte. Von den drei Ecken gehen die Winkelhalbierenden zu ihrem Schnittpunkt <m>S</m>; von <m>S</m> fallen drei Lote, je mit <m>r</m> bezeichnet, auf die Seiten. Die Fusspunkte teilen die Seiten in Abschnitte: die linke Seite in <m>b_a</m> (unten) und <m>b_c</m> (oben), die rechte Seite in <m>a_c</m> (oben) und <m>a_b</m> (unten), die Grundseite in <m>c_a</m> (links) und <m>c_b</m> (rechts).
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+            </proof>
+        </theorem>
+
+        <p>
+            Aus dem eben bewiesenen Satze <xref ref="kap3-satz-22" text="custom">22</xref> entnehmen wir leicht den Fundamentalsatz in der Lehre von den Proportionen, der wie folgt lautet:
+        </p>
+
+        <!-- Original: Satz 23. -->
+        <theorem xml:id="kap3-satz-23">
+            <statement>
+                <p>
+                    Schneiden zwei Parallele auf den Schenkeln eines beliebigen Winkels die Strecken <m>a, b</m> bez. <m>a', b'</m> ab, so gilt die Proportion
+                    <md>
+                        <mrow>a : b = a' : b'.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Umgekehrt, wenn vier Strecken <m>a, b, a', b'</m> diese Proportion erfüllen und <m>a, a'</m> und <m>b, b'</m> je auf einem Schenkel eines beliebigen Winkels abgetragen werden, so sind die Verbindungsgeraden der Endpunkte von <m>a, b</m> bez. von <m>a', b'</m> einander parallel.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 17. -->
+    <section xml:id="kap3-sec-17">
+        <title>Die Gleichungen der Geraden und Ebenen</title>
+
+        <p>
+            Zu dem bisherigen System von Strecken fügen wir noch ein zweites ebensolches System von Strecken hinzu; die Strecken des neuen Systems denken wir uns durch ein Merkzeichen kenntlich gemacht und nennen sie dann <q><em>negative</em></q> Strecken zum Unterschiede von den bisher betrachteten <q><em>positiven</em></q> Strecken. Führen wir noch die durch einen einzigen Punkt bestimmte Strecke <m>0</m> ein, so gelten bei gehörigen Festsetzungen in dieser erweiterten Streckenrechnung sämtliche Rechnungsregeln für reelle Zahlen, die in <xref ref="kap3-sec-13" text="custom">§ 13</xref> zusammengestellt worden sind. Wir heben folgende specielle Thatsachen hervor:
+        </p>
+        <p>
+            Es ist stets <m>a\cdot 1 = 1\cdot a = a</m>.
+        </p>
+        <p>
+            Wenn <m>ab = 0</m>, so ist entweder <m>a = 0</m> oder <m>b = 0</m>.
+        </p>
+        <p>
+            Wenn <m>a \gt b</m> und <m>c \gt 0</m>, so folgt stets <m>ac \gt bc</m>.
+        </p>
+        <p>
+            Wir nehmen nun in einer Ebene <m>\alpha</m> durch einen Punkt <m>O</m> zwei zu einander senkrechte Gerade als festes rechtwinkliges Axenkreuz an und tragen dann die beliebigen Strecken <m>x</m>, <m>y</m> von <m>O</m> aus auf den beiden Geraden ab, und zwar nach der einen oder nach der anderen Seite hin, jenachdem die abzutragende Strecke <m>x</m> bez. <m>y</m> positiv oder negativ ist; sodann errichten wir die Lote
+            <!-- page 38 (PDF 44) -->
+            in den Endpunkten der Strecken <m>x</m>, <m>y</m> und bestimmen den Schnittpunkt <m>P</m> dieser Lote: die Strecken <m>x</m>, <m>y</m> heissen die <em>Coordinaten</em> des Punktes <m>P</m>; jeder Punkt der Ebene <m>\alpha</m> ist durch seine Coordinaten <m>x</m>, <m>y</m>, die positive oder negative Strecken oder <m>0</m> sein können, eindeutig bestimmt.
+        </p>
+        <p>
+            Es sei <m>l</m> irgend eine Gerade in der Ebene <m>\alpha</m>, die durch <m>O</m> und durch einen Punkt <m>C</m> mit den Coordinaten <m>a</m>, <m>b</m> gehe. Sind dann <m>x</m>, <m>y</m> die Coordinaten irgend eines Punktes von <m>l</m>, so finden wir leicht aus Satz <xref ref="kap3-satz-22" text="custom">22</xref>
+            <md>
+                <mrow>a : b = x : y</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>bx-ay = 0</mrow>
+            </md>
+            als die Gleichung der Geraden <m>l</m>. Ist <m>l'</m> eine zu <m>l</m> parallele Gerade, die auf der <m>x</m>-Axe die Strecke <m>c</m> abschneidet, so gelangen wir zu der Gleichung der Geraden <m>l'</m>, indem wir in der Gleichung der Geraden <m>l</m> die Strecke <m>x</m> durch die Strecke <m>x-c</m> ersetzen; die gewünschte Gleichung lautet also
+            <md>
+                <mrow>bx-ay-bc = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 27. (set beside the paragraph above) -->
+        <figure xml:id="kap3-fig-27">
+            <caption/>
+            <image source="kap3-figure-13" width="65%">
+                <shortdescription>Rechtwinkliges Axenkreuz X, Y mit der Geraden l durch O, C und P und der Parallelen l' durch c.</shortdescription>
+                <description>
+                    <p>
+                        Ein rechtwinkliges Axenkreuz mit dem Ursprung <m>O</m>, der waagrechten Axe <m>X</m> und der senkrechten Axe <m>Y</m> (beide mit Pfeilspitze). Eine ansteigende Gerade <m>l</m> geht durch <m>O</m>, den Punkt <m>C</m> und den Punkt <m>P</m>. Von <m>C</m> und <m>P</m> gehen Lote auf beide Axen; ihre Fusspunkte sind auf der <m>X</m>-Axe mit <m>a</m> und <m>x</m>, auf der <m>Y</m>-Axe mit <m>b</m> und <m>y</m> bezeichnet. Rechts verläuft parallel zu <m>l</m> die Gerade <m>l'</m>, die die <m>X</m>-Axe in <m>c</m> schneidet.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Aus diesen Entwickelungen schliessen wir leicht auf eine Weise, die von dem Archimedischen Axiom unabhängig ist, dass jede Gerade in einer Ebene durch eine lineare Gleichung in den Coordinaten <m>x</m>, <m>y</m> dargestellt wird und umgekehrt jede solche lineare Gleichung eine Gerade darstellt, wenn die Coefficienten derselben in der betreffenden Geometrie vorkommende Strecken sind.
+        </p>
+        <p>
+            Die entsprechenden Resultate beweist man ebenso leicht in der räumlichen Geometrie.
+        </p>
+        <p>
+            Der weitere Aufbau der Geometrie kann von nun an nach den Methoden geschehen, die man in der analytischen Geometrie gemeinhin anwendet.
+        </p>
+        <p>
+            Wir haben bisher in diesem <xref ref="kap3" text="custom">Kapitel III</xref> das Archimedische Axiom nirgends benutzt; setzen wir jetzt die Gültigkeit desselben voraus, so können wir den Punkten einer beliebigen Geraden im Raume reelle Zahlen zuordnen und zwar auf folgende Art.
+        </p>
+        <!-- page 39 (PDF 45) -->
+        <p>
+            Wir wählen auf der Geraden zwei beliebige Punkte aus und ordnen diesen die Zahlen <m>0</m> und <m>1</m> zu; sodann halbiren wir die durch sie bestimmte Strecke <m>01</m> und bezeichnen den entstehenden Mittelpunkt mit <m>\tfrac{1}{2}</m>, ferner den Mittelpunkt der Strecke <m>0\tfrac{1}{2}</m> mit <m>\tfrac{1}{4}</m> u. s. w.; nach <m>n</m>-maliger Ausführung dieses Verfahrens gelangen wir zu einem Punkte, dem die Zahl <m>\frac{1}{2^n}</m> zuzuordnen ist. Nun tragen wir die Strecke <m>0\frac{1}{2^n}</m> an den Punkt <m>0</m> sowohl nach der Seite des Punktes <m>1</m> als auch nach der anderen Seite hin etwa <m>m</m> mal hintereinander ab und erteilen den so entstehenden Punkten die Zahlenwerte <m>\frac{m}{2^n}</m> bez. <m>-\frac{m}{2^n}</m>. Aus dem Archimedischen Axiom kann leicht geschlossen werden, dass auf Grund dieser Zuordnung sich jedem beliebigem Punkte der Geraden in eindeutig bestimmter Weise eine reelle Zahl zuordnen lässt und zwar so dass dieser Zuordnung folgende Eigenschaft zukommt: wenn <m>A, B, C</m> irgend drei Punkte der Geraden und bez. <m>\alpha, \beta, \gamma</m> die zugehörigen reellen Zahlen sind und <m>B</m> zwischen <m>A</m> und <m>C</m> liegt, so erfüllen dieselben stets entweder die Ungleichung <m>\alpha \lt \beta \lt \gamma</m> oder <m>\alpha \gt \beta \gt \gamma</m>.
+        </p>
+        <p>
+            Aus den Entwicklungen in <xref ref="kap2" text="custom">Kap. II</xref> <xref ref="kap2-sec-9" text="custom">§ 9</xref> leuchtet ein, dass dort für jede Zahl, die dem algebraischen Zahlkörper <m>\Omega</m> angehört, notwendig ein Punkt der Geraden existiren muss, dem sie zugeordnet ist. Ob auch jeder anderen reellen Zahl ein Punkt entspricht, lässt sich im allgemeinen nicht entscheiden, sondern hängt von der vorgelegten Geometrie ab.
+        </p>
+        <p>
+            Dagegen ist es stets möglich, das ursprüngliche System von Punkten, Geraden und Ebenen so durch <q><em>ideale</em></q> oder <q><em>irrationale</em></q> Elemente zu erweitern, dass auf irgend einer Geraden der entstehenden Geometrie jedem System von drei reellen Zahlen ohne Ausnahme ein Punkt zugeordnet ist. Durch gehörige Festsetzung kann zugleich erreicht werden, dass in der erweiterten Geometrie <em>sämtliche</em> Axiome I<mdash/>V gültig sind. Diese (durch Hinzufügung der irrationalen Elemente) erweiterte Geometrie ist keine andere als die gewöhnliche analytische Geometrie des Raumes.
+        </p>
+        <!-- "jedem System von drei reellen Zahlen" (PDF 45): as printed, checked on a zoom. -->
+    </section>
 </chapter>
