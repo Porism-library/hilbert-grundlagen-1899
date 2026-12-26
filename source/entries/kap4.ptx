@@ -2,7 +2,430 @@
 <!-- Original: IV. Die Lehre von den Flächeninhalten in der Ebene -->
 <chapter xml:id="kap4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die Lehre von den Flächeninhalten in der Ebene</title>
-    <p>
-        Not yet transcribed (printed pages 40-49).
-    </p>
+    <!-- page 40 (PDF 46) -->
+    <!-- Original: Kapitel IV. Die Lehre von den Flächeninhalten in der Ebene. -->
+    <!-- Letterspaced (gesperrt) words are marked em, like the italic ones. -->
+    <!-- The triangle sign is the book's slanted capital delta, written \Delta. -->
+
+    <!-- Original: § 18. -->
+    <section xml:id="kap4-sec-18">
+        <title>Die Flächengleichheit und Inhaltsgleichheit von Polygonen</title>
+
+        <p>
+            Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im <xref ref="kap3" text="custom">Kapitel III</xref> zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome <xref ref="kap1-axiom-I1" text="custom">I 1<mdash/>2</xref> und II<mdash/>IV.
+        </p>
+        <p>
+            Die im <xref ref="kap3" text="custom">Kapitel III</xref> erörterte Lehre von den Proportionen und die daselbst eingeführte Streckenrechnung setzt uns in den Stand, die Euklidische Lehre von den Flächeninhalten mittelst der genannten Axiome, d. h. <em>in der Ebene und unabhängig vom Archimedischen Axiom</em> zu begründen.
+        </p>
+        <p>
+            Da nach den Entwickelungen im <xref ref="kap3" text="custom">Kapitel III</xref> die Lehre von den Proportionen wesentlich auf dem Pascalschen Satze (Satz 21<!-- XREF: kap3, Satz 21 -->) beruht, so gilt dies auch für die Lehre von den Flächeninhalten; diese Begründung der Lehre von den Flächeninhalten erscheint mir als eine der merkwürdigsten Anwendungen des Pascalschen Satzes in der Elementargeometrie.
+        </p>
+        <p>
+            <em>Erklärung.</em> Verbindet man zwei Punkte eines Polygons <m>P</m> durch irgend einen Streckenzug, der ganz im Inneren des Polygons verläuft, so entstehen zwei neue Polygone <m>P_1</m> und <m>P_2</m>, deren innere Punkte alle im Inneren von <m>P</m> liegen; wir sagen: <m>P</m> <em>zerfällt in</em> <m>P_1</m> und <m>P_2</m>, oder <m>P_1</m> und <m>P_2</m> <em>setzen</em> <m>P</m> <em>zusammen</em>.
+        </p>
+
+        <!-- Original: Definition. (unnumbered) -->
+        <definition xml:id="kap4-def-flaechengleich">
+            <statement>
+                <p>
+                    Zwei Polygone heissen <em>flächengleich</em>, wenn sie in eine endliche Anzahl von Dreiecken zerlegt werden können, die paarweise einander congruent sind.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Definition. (unnumbered) -->
+        <definition xml:id="kap4-def-inhaltsgleich">
+            <statement>
+                <p>
+                    Zwei Polygone heissen <em>inhaltsgleich</em> oder <em>von gleichem Inhalte</em>, wenn es möglich ist, zu denselben flächengleiche Polygone hinzuzufügen, so dass die beiden zusammengesetzten Polygone einander flächengleich sind.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Aus diesen Definitionen folgt sofort: durch Zusammenfügung flächengleicher Polygone entstehen wieder <em>flächengleiche</em> Polygone, und wenn man flächengleiche Polygone von flächengleichen Polygonen wegnimmt, so sind die übrigbleibenden Polygone <em>inhaltsgleich</em>.
+        </p>
+
+        <!-- page 41 (PDF 47) -->
+        <p>
+            Ferner gelten folgende Sätze:
+        </p>
+
+        <!-- Original: Satz 24. -->
+        <theorem xml:id="kap4-satz-24">
+            <statement>
+                <p>
+                    Sind zwei Polygone <m>P_1</m> und <m>P_2</m> mit einem dritten Polygon <m>P_3</m> flächengleich, so sind sie auch unter einander flächengleich. Sind zwei Polygone mit einem dritten inhaltsgleich, so sind sie unter einander inhaltsgleich.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Nach Voraussetzung lässt sich sowohl für <m>P_1</m>, als auch für <m>P_2</m> eine Zerlegung in Dreiecke angeben, so dass einer jeden dieser beiden Zerlegungen je eine Zerlegung des Polygons <m>P_3</m> in congruente Dreiecke entspricht. Indem wir diese Zerlegungen von <m>P_3</m> gleichzeitig in Betracht ziehen, wird im Allgemeinen jedes Dreieck der einen Zerlegung durch Strecken, welche der anderen Zerlegung angehören, in Polygone zerlegt. Wir fügen nun noch so viele Strecken hinzu, dass jedes dieser Polygone selbst wieder in Dreiecke zerfällt und bringen dann die zwei entsprechenden Zerlegungen in Dreiecke in <m>P_1</m> und in <m>P_2</m> an; dann zerfallen offenbar diese beiden Polygone <m>P_1</m> und <m>P_2</m> in gleich viele paarweise einander congruente Dreiecke und sind somit nach der Definition einander flächengleich.
+                </p>
+                <p>
+                    Der Beweis der zweiten Aussage des Satzes <xref ref="kap4-satz-24" text="custom">24</xref> ergiebt sich nunmehr ohne Schwierigkeit.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 28. (set inside the proof of Satz 24, PDF 47) -->
+        <figure xml:id="kap4-fig-28">
+            <caption/>
+            <image source="kap4-figure-28" width="100%">
+                <description>
+                    <p>
+                        Drei Polygone nebeneinander, links <m>P_1</m>, in der Mitte <m>P_2</m>, rechts <m>P_3</m>, jedes in sechzehn Dreiecke zerlegt, die mit den Zahlen 1 bis 16 beziffert sind. Die Zerlegungen sind teils durch ausgezogene, teils durch gestrichelte und punktierte Strecken gezeichnet. Gleich bezifferte Dreiecke in den drei Polygonen sind einander congruent: <m>P_1</m> und <m>P_2</m> sind aus denselben sechzehn Dreiecken anders zusammengesetzt als das sechseckige Polygon <m>P_3</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Wir definiren in der üblichen Weise die Begriffe: <em>Rechteck</em>, <em>Grundlinie</em> und <em>Höhe eines Parallelogrammes</em>, <em>Grundlinie</em> und <em>Höhe eines Dreiecks</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 19. -->
+    <section xml:id="kap4-sec-19">
+        <title>Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe</title>
+
+        <p>
+            Die bekannte in den nebenstehenden Figuren illustrirte Schlussweise <em>Euklids</em> liefert den Satz:
+        </p>
+
+        <!-- page 42 (PDF 48) -->
+        <!-- Original: Satz 25. -->
+        <theorem xml:id="kap4-satz-25">
+            <statement>
+                <p>
+                    Zwei Parallelogramme mit gleicher Grundlinie und Höhe sind einander inhaltsgleich.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 29. (PDF 48) -->
+        <figure xml:id="kap4-fig-29">
+            <caption/>
+            <image source="kap4-figure-29" width="93%">
+                <description>
+                    <p>
+                        Zwei Zeichnungen ohne Buchstaben. Links ein Trapez, dessen untere Seite die gemeinsame Grundlinie zweier Parallelogramme ist; die beiden Parallelogramme überdecken sich in einem Dreieck in der Mitte. Rechts ein Parallelogramm und ein zweites, weit nach rechts geneigtes, flaches Parallelogramm auf derselben Grundlinie und zwischen denselben Parallelen; ihre Seiten schneiden sich.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Ferner gilt die bekannte Thatsache:
+        </p>
+
+        <!-- Original: Satz 26. -->
+        <theorem xml:id="kap4-satz-26">
+            <statement>
+                <p>
+                    Ein jedes Dreieck <m>ABC</m> ist stets einem gewissen Parallelogramm mit gleicher Grundlinie und halber Höhe flächengleich.
+                </p>
+            </statement>
+            <!-- Original: "Beweis:" with a colon (PDF 48). -->
+            <proof>
+                <p>
+                    Halbirt man <m>AC</m> in <m>D</m> und <m>BC</m> in <m>E</m> und verlängert dann <m>DE</m> um sich selbst bis <m>F</m>, so sind die Dreiecke <m>DEC</m> und <m>FBE</m> einander congruent und folglich sind Dreieck <m>ABC</m> und Parallelogramm <m>ABFD</m> einander inhaltsgleich.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 30. (set beside Satz 26, PDF 48) -->
+        <figure xml:id="kap4-fig-30">
+            <caption/>
+            <image source="kap4-figure-30" width="36%">
+                <description>
+                    <p>
+                        Ein Dreieck <m>ABC</m> mit der waagrechten Grundlinie <m>AB</m> und der Spitze <m>C</m> oben. <m>D</m> ist die Mitte von <m>AC</m>, <m>E</m> die Mitte von <m>BC</m>; die Strecke <m>DE</m> ist über <m>E</m> hinaus um sich selbst bis <m>F</m> verlängert, und <m>F</m> ist mit <m>B</m> verbunden, so dass das Parallelogramm <m>ABFD</m> entsteht.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Aus Satz <xref ref="kap4-satz-25" text="custom">25</xref> und Satz <xref ref="kap4-satz-26" text="custom">26</xref> folgt mit Hinzuziehung von Satz <xref ref="kap4-satz-24" text="custom">24</xref> unmittelbar:
+        </p>
+
+        <!-- Original: Satz 27. -->
+        <theorem xml:id="kap4-satz-27">
+            <statement>
+                <p>
+                    Zwei Dreiecke mit gleicher Grundlinie und Höhe sind einander <em>inhaltsgleich</em>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Bekanntlich zeigt man gewöhnlich, dass zwei Dreiecke mit gleicher Grundlinie und Höhe auch stets flächengleich sind. Wir bemerken jedoch, dass <em>dieser Nachweis ohne Benutzung des Archimedischen Axioms nicht möglich ist</em>; in der That lassen sich in unserer Nicht-Archimedischen Geometrie (vgl. <xref ref="kap2-sec-12" text="custom">Kap. II § 12</xref>) ohne Schwierigkeit solche zwei Dreiecke angeben, die gleiche Grundlinie und Höhe besitzen und folglich dem Satze <xref ref="kap4-satz-27" text="custom">27</xref> entsprechend <em>inhaltsgleich</em>, aber die dennoch nicht <em>flächengleich</em> sind. Als Beispiel mögen zwei Dreiecke <m>ABC</m> und <m>ABD</m> mit der gemeinsamen Grundlinie <m>AB = 1</m> und der gleichen Höhe 1 dienen, wenn die Spitze <m>C</m> des ersteren Dreiecks senkrecht über <m>A</m> und im zweiten Dreiecke der Fusspunkt <m>F</m> der von der Spitze <m>D</m> gefällten Höhe so gelegen ist, dass <m>AF = t</m> wird.
+        </p>
+        <p>
+            Die übrigen Sätze aus der elementaren Geometrie über die Inhaltsgleichheit von Polygonen, insbesondere der Pythagoräische Lehrsatz sind leichte Folgerungen der eben aufgestellten Sätze. Wir begegnen aber dennoch bei der weiteren Durchführung der Theorie der Flächeninhalte einer wesentlichen Schwierigkeit. Insbesondere
+            <!-- page 43 (PDF 49) -->
+            lassen es unsere bisherigen Betrachtungen dahingestellt, ob nicht etwa alle Polygone stets einander inhaltsgleich sind. In diesem Falle wären die sämtlichen vorhin aufgestellten Sätze nichtssagend und ohne Bedeutung. Weiter entsteht die allgemeinere Frage, ob zwei inhaltsgleiche Rechtecke mit einer gemeinschaftlichen Seite auch notwendig in der anderen Seite übereinstimmen, d. h., ob ein Rechteck durch eine Seite und den Flächeninhalt eindeutig bestimmt ist.
+        </p>
+        <p>
+            Wie die nähere Ueberlegung zeigt, bedarf man zur Beantwortung der aufgeworfenen Fragen der Umkehrung des Satzes <xref ref="kap4-satz-27" text="custom">27</xref>, die folgendermassen lautet:
+        </p>
+
+        <!-- Original: Satz 28. (statement in italic) -->
+        <theorem xml:id="kap4-satz-28">
+            <statement>
+                <p>
+                    Wenn zwei inhaltsgleiche Dreiecke gleiche Grundlinie haben, so haben sie auch gleiche Höhe.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <!-- "39ster": the page sets "ster" as a superscript; PreTeXt has no superscript in text. -->
+            Dieser fundamentale Satz <xref ref="kap4-satz-28" text="custom">28</xref> findet sich im ersten Buch der Elemente des <em>Euklid</em> als 39ster Satz; beim Beweise desselben beruft sich jedoch <em>Euklid</em> auf den allgemeinen Grössensatz: <q><foreign xml:lang="grc">Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν</foreign></q> <mdash/> ein Verfahren, welches auf die Einführung eines neuen geometrischen Axioms über Flächeninhalte hinausläuft.
+        </p>
+        <p>
+            Es gelingt nun, den Satz <xref ref="kap4-satz-28" text="custom">28</xref> und damit die Lehre von den Flächeninhalten auf dem hier von uns in Aussicht genommenen Wege, d. h. lediglich mit Hülfe der ebenen Axiome ohne Benutzung des Archimedischen Axioms zu begründen. Um dies einzusehen. haben wir den Begriff des Flächenmasses nöthig.
+            <!-- "einzusehen." with a full stop before "haben", as printed (PDF 49). -->
+        </p>
+    </section>
+
+    <!-- Original: § 20. -->
+    <section xml:id="kap4-sec-20">
+        <title>Das Flächenmass von Dreiecken und Polygonen</title>
+
+        <!-- Original: Definition. (unnumbered) -->
+        <definition xml:id="kap4-def-flaechenmass-dreieck">
+            <statement>
+                <p>
+                    Wenn wir in einem Dreieck <m>ABC</m> mit den Seiten <m>a, b, c</m> die beiden Höhen <m>h_a = AD</m>, <m>h_b = BE</m> construiren, so folgt aus der Aehnlichkeit der Dreiecke <m>BCE</m> und <m>ACD</m> nach Satz 22<!-- XREF: kap3, Satz 22 --> die Proportion
+                    <md>
+                        <mrow>a : h_b = b : h_a,</mrow>
+                    </md>
+                    d. h.
+                    <md>
+                        <mrow>ah_a = bh_b;</mrow>
+                    </md>
+                    mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr gehörigen Höhe davon unabhängig, welche Seite des Dreiecks man als Grundlinie wählt. Das halbe Produkt aus Grundlinie und Höhe eines Dreiecks <m>\Delta</m> heisse das <em>Flächenmass des Dreiecks <m>\Delta</m></em> und werde mit <m>F(\Delta)</m> bezeichnet.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Fig. 31. (set beside the definition, PDF 49) -->
+        <figure xml:id="kap4-fig-31">
+            <caption/>
+            <image source="kap4-figure-31" width="36%">
+                <description>
+                    <p>
+                        Ein spitzwinkliges Dreieck mit den Ecken <m>A</m> unten links, <m>B</m> unten rechts und <m>C</m> oben; die Seiten tragen die Bezeichnungen <m>c</m> (unten), <m>a</m> (rechts) und <m>b</m> (links). Von <m>A</m> geht die Höhe <m>h_a</m> zum Fusspunkt <m>D</m> auf <m>BC</m>, von <m>B</m> die Höhe <m>h_b</m> zum Fusspunkt <m>E</m> auf <m>AC</m>; die beiden Höhen schneiden sich im Inneren des Dreiecks.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 44 (PDF 50) -->
+        <p>
+            <em>Erklärung.</em> Eine Strecke, welche eine Ecke eines Dreiecks mit einem Punkte der gegenüberliegenden Seite verbindet, heisst <em>Transversale</em>; dieselbe zerlegt das Dreieck in zwei Dreiecke mit gemeinsamer Höhe, deren Grundlinien in dieselbe Gerade fallen; eine solche Zerlegung heisse eine <em>transversale Zerlegung des Dreiecks</em>.
+        </p>
+
+        <!-- Original: Satz 29. -->
+        <theorem xml:id="kap4-satz-29">
+            <statement>
+                <p>
+                    Wenn ein Dreieck <m>\Delta</m> durch beliebige Gerade irgendwie in eine gewisse endliche Anzahl von Dreiecken <m>\Delta_k</m> zerlegt wird, so ist stets das Flächenmass des Dreiecks <m>\Delta</m> gleich der Summe der Flächenmasse der sämtlichen Dreiecke <m>\Delta_k</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Aus dem distributiven Gesetze in unserer Streckenrechnung folgt unmittelbar, dass das Flächenmass eines beliebigen Dreiecks gleich der Summe der Flächenmasse zweier solcher Dreiecke ist, die durch irgendwelche transversale Zerlegung aus jenem Dreieck hervorgehen. Die wiederholte Anwendung dieser Thatsache zeigt, dass das Flächenmass eines beliebigen Dreiecks auch gleich der Summe der Flächenmasse der sämtlichen Dreiecke ist, die aus dem vorgelegten Dreiecke entstehen, wenn man nach einander beliebig viele transversale Zerlegungen ausführt.
+                </p>
+                <p>
+                    Um nun den entsprechenden Nachweis für die beliebige Zerlegung des Dreiecks <m>\Delta</m> in Dreiecke <m>\Delta_k</m> zu erbringen, ziehen wir von der einen Ecke <m>A</m> des Dreieckes <m>\Delta</m> durch jeden Teilpunkt der Zerlegung, d. h. durch jeden Eckpunkt der Dreiecke <m>\Delta_k</m> eine Transversale; durch diese Transversalen zerfällt das Dreieck <m>\Delta</m> in gewisse Dreiecke <m>\Delta_t</m>. Jedes dieser Dreiecke <m>\Delta_t</m> zerfällt durch die Teilstrecken der gegebenen Zerlegung in gewisse Dreiecke und Vierecke. Wenn wir in den Vierecken noch je eine Diagonale construiren, so zerfällt jedes Dreieck <m>\Delta_t</m> in gewisse Dreiecke <m>\Delta_{ts}</m>. Wir wollen nun zeigen, dass die Zerlegung in Dreiecke <m>\Delta_{ts}</m> sowohl für die Dreiecke <m>\Delta_t</m> als auch für die Dreiecke <m>\Delta_k</m> nichts anderes als eine Kette von transversalen Zerlegungen bedeutet.
+                </p>
+                <p>
+                    In der That, zunächst ist klar, dass jede Zerlegung eines Dreiecks in Teildreiecke stets durch eine Reihe von transversalen
+                    <!-- page 45 (PDF 51) -->
+                    Zerlegungen bewirkt werden kann, wenn bei der Zerlegung im Inneren des Dreiecks keine Teilpunkte liegen und überdies wenigstens eine Seite des Dreiecks von Teilpunkten frei bleibt.
+                </p>
+                <p>
+                    Nun ist für die Dreiecke <m>\Delta_t</m> unsere Behauptung aus dem Umstande ersichtlich, dass für jedes derselben das Innere sowie eine Seite, nämlich die dem Punkte <m>A</m> gegenüberliegende Seite von weiteren Teilpunkten frei ist.
+                </p>
+                <p>
+                    Aber auch für jedes <m>\Delta_k</m> ist die Zerlegung in <m>\Delta_{ts}</m> auf transversale Zerlegungen zurückführbar. Betrachten wir nämlich ein Dreieck <m>\Delta_k</m>, so wird es unter den von <m>A</m> ausgehenden Transversalen im Dreieck <m>\Delta</m> eine bestimmte Transversale geben, in welche entweder eine Seite von <m>\Delta_k</m> hineinfällt oder welche selbst das Dreieck <m>\Delta_k</m> in zwei Dreiecke zerlegt. Im ersten Fall bleibt die betreffende Seite des Dreiecks <m>\Delta_k</m> überhaupt frei von weiteren Teilpunkten bei der Zerlegung in Dreiecke <m>\Delta_{ts}</m>; im letzteren Falle ist die im Inneren des Dreiecks <m>\Delta_k</m> verlaufende Strecke jener Transversale in den beiden entstehenden Dreiecken eine Seite, die bei der Teilung in Dreiecke <m>\Delta_{ts}</m> von weiteren Teilpunkten gewiss frei bleibt.
+                </p>
+                <p>
+                    Nach der am Anfang dieses Beweises angestellten Betrachtung ist das Flächenmass <m>F(\Delta)</m> des Dreiecks <m>\Delta</m> gleich der Summe aller Flächenmasse <m>F(\Delta_t)</m> der Dreiecke <m>\Delta_t</m>, und diese Summe ist gleich der Summe aller Flächenmasse <m>F(\Delta_{ts})</m>. Andererseits ist auch die Summe über die Flächenmasse <m>F(\Delta_k)</m> aller Dreiecke <m>\Delta_k</m> gleich der Summe aller Flächenmasse <m>F(\Delta_{ts})</m>, und hieraus folgt endlich, dass das Flächenmass <m>F(\Delta)</m> auch gleich der Summe aller Flächenmasse <m>F(\Delta_k)</m> ist. Damit ist der Beweis des Satzes <xref ref="kap4-satz-29" text="custom">29</xref> vollständig erbracht.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 32. (set inside the proof of Satz 29, PDF 50) -->
+        <figure xml:id="kap4-fig-32">
+            <caption/>
+            <image source="kap4-figure-32" width="35%">
+                <description>
+                    <p>
+                        Ein Dreieck ohne Buchstaben, dessen linke untere Ecke spitz ist. Von dieser Ecke gehen zwei Transversalen zur rechten Seite aus; in den so entstandenen Teildreiecken sind weitere Transversalen gezogen, von einer Ecke des jeweiligen Teildreiecks zu einem Punkt der gegenüberliegenden Seite, so dass das ganze Dreieck durch eine Folge transversaler Zerlegungen in kleinere Dreiecke zerfällt.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 33. (set inside the proof of Satz 29, PDF 50) -->
+        <figure xml:id="kap4-fig-33">
+            <caption/>
+            <image source="kap4-figure-33" width="32%">
+                <description>
+                    <p>
+                        Ein hohes Dreieck mit der Ecke <m>A</m> unten links. Ausgezogene Strecken zeigen eine beliebige Zerlegung des Dreiecks in Dreiecke. Von <m>A</m> aus sind gestrichelt die Transversalen durch die Eckpunkte dieser Teildreiecke gezogen; punktierte Strecken sind die Diagonalen, die die entstehenden Vierecke weiter in Dreiecke zerlegen.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Definition. (unnumbered; the paragraph continues past the definition proper, kept whole) -->
+        <definition xml:id="kap4-def-flaechenmass-polygon">
+            <statement>
+                <p>
+                    Definiren wir das Flächenmass <m>F(P)</m> eines Polygons als die Summe der Flächenmasse aller Dreiecke, in die dasselbe bei einer bestimmten Zerlegung zerfällt, so erkennen wir auf Grund des Satzes <xref ref="kap4-satz-29" text="custom">29</xref> durch eine ähnliche Schlussweise, wie wir sie in <xref ref="kap4-sec-18" text="custom">§ 18</xref> beim Beweise des Satzes <xref ref="kap4-satz-24" text="custom">24</xref> angewandt haben, dass das Flächenmass eines Polygons von der Art der Zerlegung in Dreiecke unabhängig ist und mithin allein durch das Polygon sich eindeutig bestimmt. Aus dieser Definition entnehmen wir vermittels des Satzes <xref ref="kap4-satz-29" text="custom">29</xref> die Thatsache, dass <em>flächengleiche Polygone gleiches Flächenmass</em> haben.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Sind ferner <m>P</m> und <m>Q</m> zwei inhaltsgleiche Polygone, so muss es nach der Definition zwei flächengleiche Polygone <m>P'</m> und <m>Q'</m> geben, so dass das aus <m>P</m> und <m>P'</m> zusammengesetzte Polygon mit
+            <!-- page 46 (PDF 52) -->
+            dem aus <m>Q</m> und <m>Q'</m> zusammengesetzten Polygon flächengleich ausfällt. Aus den beiden Gleichungen:
+            <md>
+                <mrow>F(P+P') \amp = F(Q+Q'),</mrow>
+                <mrow>F(P') \amp = F(Q')</mrow>
+            </md>
+            schliessen wir leicht
+            <md>
+                <mrow>F(P) = F(Q),</mrow>
+            </md>
+            d. h. <em>inhaltsgleiche Polygone</em> haben <em>gleiches Flächenmass</em>.
+        </p>
+        <p>
+            Aus der letzteren Thatsache entnehmen wir unmittelbar den Beweis des Satzes <xref ref="kap4-satz-28" text="custom">28</xref>. Bezeichnen wir nämlich die gleiche Grundlinie der beiden Dreiecke mit <m>g</m>, die zugehörigen Höhen mit <m>h</m> und <m>h'</m>, so schliessen wir aus der angenommenen Inhaltsgleichheit der beiden Dreiecke, dass dieselben auch gleiches Flächenmass haben müssen, d. h. es folgt:
+            <md>
+                <mrow>\tfrac{1}{2}gh = \tfrac{1}{2}gh'</mrow>
+            </md>
+            und mithin nach Division durch <m>\tfrac{1}{2}g</m>
+            <md>
+                <mrow>h = h';</mrow>
+            </md>
+            dies ist die Aussage des Satzes <xref ref="kap4-satz-28" text="custom">28</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 21. -->
+    <section xml:id="kap4-sec-21">
+        <title>Die Inhaltsgleichheit und das Flächenmass</title>
+
+        <p>
+            In <xref ref="kap4-sec-20" text="custom">§ 20</xref> haben wir gefunden, dass inhaltsgleiche Polygone stets gleiches Flächenmass haben. Diese Aussage lässt sich auch umkehren.
+        </p>
+        <p>
+            Um diese Umkehrung zu beweisen, betrachten wir zunächst zwei Dreiecke <m>ABC</m> und <m>AB'C'</m> mit gemeinsamem rechten Winkel bei <m>A</m>. Die Flächenmasse dieser beiden Dreiecke drücken sich durch die Formeln
+            <md>
+                <mrow>F(ABC) \amp = \tfrac{1}{2}AB \cdot AC,</mrow>
+                <mrow>F(AB'C') \amp = \tfrac{1}{2}AB' \cdot AC'</mrow>
+            </md>
+            <!-- page 47 (PDF 53) -->
+            aus. Nehmen wir an, dass diese beiden Flächenmasse einander gleich sind, so folgt:
+            <md>
+                <mrow>AB \cdot AC = AB' \cdot AC'</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>AB : AB' = AC' : AC</mrow>
+            </md>
+            und hieraus ergiebt sich nach Satz 23<!-- XREF: kap3, Satz 23 -->, dass die beiden Geraden <m>BC'</m> und <m>B'C</m> einander parallel sind und sodann erweisen sich nach Satz <xref ref="kap4-satz-27" text="custom">27</xref> die beiden Dreiecke <m>BC'B'</m> und <m>BC'C</m> als inhaltsgleich. Durch Hinzufügen des Dreiecks <m>ABC'</m> folgt, dass die beiden Dreiecke <m>ABC</m> und <m>AB'C'</m> einander inhaltsgleich sind. Wir haben damit erkannt, dass zwei rechtwinklige Dreiecke mit gleichem Flächenmass auch stets einander inhaltsgleich sind.
+        </p>
+
+        <!-- Original: Fig. 34. (set beside the opening of § 21, PDF 52) -->
+        <figure xml:id="kap4-fig-34">
+            <caption/>
+            <image source="kap4-figure-34" width="50%">
+                <description>
+                    <p>
+                        Ein rechter Winkel mit dem Scheitel <m>A</m> unten links, einem senkrechten und einem waagrechten Schenkel. Auf dem senkrechten Schenkel liegen <m>C</m> oben und <m>C'</m> darunter, auf dem waagrechten <m>B</m> und weiter rechts <m>B'</m>. Gezogen sind die Strecken <m>CB</m>, <m>CB'</m>, <m>C'B</m> und <m>C'B'</m>, so dass die rechtwinkligen Dreiecke <m>ABC</m> und <m>AB'C'</m> entstehen; <m>CB</m> und <m>C'B'</m> kreuzen sich.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Nehmen wir jetzt ein beliebiges Dreieck mit der Grundlinie <m>g</m> und der Höhe <m>h</m>, so ist dasselbe nach Satz <xref ref="kap4-satz-27" text="custom">27</xref> inhaltsgleich einem rechtwinkligen Dreieck mit den beiden Katheten <m>g</m> und <m>h</m>; und da das ursprüngliche Dreieck offenbar dasselbe Flächenmass wie das rechtwinklige Dreieck besitzt, so folgt, dass in der letzten Betrachtung die Einschränkung auf rechtwinklige Dreiecke nicht nötig war; damit haben wir erkannt, dass zwei <em>beliebige Dreiecke mit gleichem Flächenmass</em> auch stets einander <em>inhaltsgleich</em> sind.
+        </p>
+        <p>
+            Es sei nunmehr ein beliebiges Polygon <m>P</m> mit dem Flächenmass <m>g</m> vorgelegt; <m>P</m> zerfalle in <m>n</m> Dreiecke mit den Flächenmassen bez. <m>g_1, g_2, \ldots, g_n</m>; dann ist
+            <md>
+                <mrow>g = g_1 + g_2 + \cdots + g_n.</mrow>
+            </md>
+        </p>
+        <p>
+            Wir construiren nun ein Dreieck <m>ABC</m> mit der Grundlinie <m>AB = g</m> und der Höhe <m>h = 1</m> und markiren auf der Grundlinie die Punkte <m>A_1, A_2, \ldots, A_{n-1}</m>, sodass
+            <md>
+                <mrow>g_1 = AA_1, \quad g_2 = A_1A_2, \ldots, \quad g_{n-1} = A_{n-2}A_{n-1}, \quad g_n = A_{n-1}B</mrow>
+            </md>
+            ausfällt. Da die Dreiecke innerhalb des Polygons <m>P</m> bez. die
+            <!-- page 48 (PDF 54) -->
+            gleichen Flächenmasse besitzen, wie die Dreiecke <m>AA_1C</m>, <m>A_1A_2C</m>, <m>\ldots</m>, <m>A_{n-2}A_{n-1}C</m>, <m>A_{n-1}BC</m>, so sind sie nach dem vorhin Bewiesenen diesen auch inhaltsgleich; folglich ist das Polygon <m>P</m> einem Dreiecke mit der Grundlinie <m>g</m> und der Höhe <m>h = 1</m> inhaltsgleich. Hieraus folgt mit Hülfe von Satz <xref ref="kap4-satz-24" text="custom">24</xref>, dass zwei Polygone mit gleichem Flächenmass einander stets inhaltsgleich sind.
+        </p>
+
+        <!-- Original: Fig. 35. (set inside the preceding paragraph, PDF 53) -->
+        <figure xml:id="kap4-fig-35">
+            <caption/>
+            <image source="kap4-figure-35" width="66%">
+                <description>
+                    <p>
+                        Ein langgestrecktes Dreieck <m>ABC</m> mit der waagrechten Grundlinie <m>AB</m> und der Spitze <m>C</m> über dem linken Teil der Grundlinie. Auf der Grundlinie liegen von links nach rechts die Punkte <m>A_1</m>, <m>A_2</m>, <m>A_3</m> und, nach einer Lücke, <m>A_{n-1}</m>; die Abschnitte <m>AA_1</m>, <m>A_1A_2</m>, <m>A_2A_3</m> und <m>A_{n-1}B</m> sind mit <m>g_1</m>, <m>g_2</m>, <m>g_3</m> und <m>g_n</m> bezeichnet. Von <m>C</m> führen gestrichelte Strecken zu den Teilpunkten, und eine ausgezogene senkrechte Strecke von <m>C</m> auf die Grundlinie trägt die Bezeichnung <m>h = 1</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Die beiden in diesem und dem vorigen Paragraph gefundenen Thatsachen fassen wir in den folgenden Satz zusammen:
+        </p>
+
+        <!-- Original: Satz 30. (statement in italic, except the upright words "und umgekehrt:") -->
+        <theorem xml:id="kap4-satz-30">
+            <statement>
+                <p>
+                    Zwei inhaltsgleiche Polygone haben stets das gleiche Flächenmass; und umgekehrt: Zwei Polygone mit gleichem Flächenmass sind stets einander inhaltsgleich.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Insbesondere müssen zwei inhaltsgleiche Rechtecke mit einer gemeinsamen Seite auch in den anderen Seiten übereinstimmen. Auch folgt der Satz:
+        </p>
+
+        <!-- Original: Satz 31. -->
+        <theorem xml:id="kap4-satz-31">
+            <statement>
+                <p>
+                    Zerlegt man ein Rechteck durch Gerade in mehrere Dreiecke und lässt auch nur eines dieser Dreiecke fort, so kann man mit den übrigen Dreiecken das Rechteck nicht mehr ausfüllen.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Dieser Satz <xref ref="kap4-satz-31" text="custom">31</xref> ist von <em>F. Schur</em><!-- Original: footnote 1), PDF 54 --><fn xml:id="kap4-fn-schur"><pubtitle>Sitzungsberichte der Dorpater Naturf. Ges.</pubtitle> 1892.</fn> und <em>W. Killing</em><!-- Original: footnote 2), PDF 54 --><fn xml:id="kap4-fn-killing"><pubtitle>Grundlagen der Geometrie</pubtitle>, Bd. 2, Absch. 5, § 5, 1898.</fn> mit Hülfe des Archimedischen Axioms bewiesen und von <em>O. Stolz</em><!-- Original: footnote 3), PDF 54 --><fn xml:id="kap4-fn-stolz"><pubtitle>Monatshefte für Math. und Phys.</pubtitle>, Jahrgang 5, 1894.</fn> als Axiom hingestellt worden. Im Vorstehenden ist gezeigt, dass derselbe völlig unabhängig von dem Archimedischen Axiom gilt. Der Satz <xref ref="kap4-satz-31" text="custom">31</xref> reicht übrigens zur Begründung des Euklidischen Satzes von der Gleichheit der Höhen in inhaltsgleichen Dreiecken auf gleicher Grundlinie (Satz <xref ref="kap4-satz-28" text="custom">28</xref>) an sich nicht aus, wenn man von der Anwendung des Archimedischen Axioms absieht.
+        </p>
+        <p>
+            Zum Beweise der Sätze <xref ref="kap4-satz-28" text="custom">28</xref>, <xref ref="kap4-satz-29" text="custom">29</xref>, <xref ref="kap4-satz-30" text="custom">30</xref> haben wir wesentlich die in Kapitel III § 15<!-- XREF: kap3, § 15 --> eingeführte Streckenrechnung benutzt, und da diese im Wesentlichen auf dem Pascalschen Satze (Satz 21<!-- XREF: kap3, Satz 21 -->) beruht, so erweist sich für die Lehre von den Flächeninhalten der Pascalsche Satz als der wichtigste Baustein. Wir erkennen leicht, dass auch umgekehrt aus den Sätzen <xref ref="kap4-satz-27" text="custom">27</xref> und <xref ref="kap4-satz-28" text="custom">28</xref> der Pascalsche Satz wieder gewonnen werden kann.
+        </p>
+        <p>
+            Von zwei Polygonen <m>P</m> und <m>Q</m> nennen wir <m>P</m> <em>inhaltskleiner</em> bez. <em>inhaltsgrösser</em> als <m>Q</m>, je nachdem das Flächenmass <m>F(P)</m> kleiner oder grösser als <m>F(Q)</m> ausfällt. Es ist nach dem Vorstehenden klar, dass die Begriffe inhaltsgleich, inhaltskleiner und inhaltsgrösser sich gegenseitig ausschliessen. Ferner erkennen wir leicht,
+            <!-- page 49 (PDF 55) -->
+            dass ein Polygon, welches ganz im Inneren eines anderen Polygons liegt, stets inhaltskleiner als dieses sein muss.
+        </p>
+        <p>
+            Hiermit haben wir die wesentlichen Sätze der Lehre von den Flächeninhalten begründet.
+        </p>
+    </section>
 </chapter>
