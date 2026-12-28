@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: markup
     note: "The letterspacing on the page runs on through 'gewiss gültig sind' and ends before the semicolon, so the em now closes after 'sind'."
+  - pdf_page: 73
+    where: 'p. 67'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'als die Strecke <m>b = OA</m>'
+    corrected: 'als die Strecke <m>b = OB</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding was right: the letterspaced emphasis on PDF 73 ended two words too early, and it now ends after 'gültig sind'. Nothing else needed changing."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

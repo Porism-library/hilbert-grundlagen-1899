@@ -666,8 +666,7 @@
             <md>
                 <mrow>BAOE, \quad BOAE, \quad BOEA, \quad OBAE, \quad OBEA, \quad OEBA</mrow>
             </md>
-            statt, so nennen wir die Strecke <m>a = OA</m> <em>grösser</em> als die Strecke <m>b = OA</m>, in Zeichen
-            <!-- "b = OA" as printed (PDF 73); OB is evidently meant. -->
+            statt, so nennen wir die Strecke <m>a = OA</m> <em>grösser</em> als die Strecke <m>b = OB</m><fn xml:id="kap5-corrected-1">The original prints <m>b = OA</m>, an apparent misprint. It is <m>a</m> that is <m>OA</m>.</fn>, in Zeichen
             <md>
                 <mrow>a \gt b.</mrow>
             </md>

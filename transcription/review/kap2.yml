@@ -1,3 +1,13 @@
 entry: kap2
-decisions: []
+decisions:
+  - pdf_page: 28
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'uud'
+    corrected: 'und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 25-32 and reported no findings, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

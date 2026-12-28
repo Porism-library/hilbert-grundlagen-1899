@@ -18,3 +18,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Ω**: Italic capital omega with feet, for number domains Ω, Ω(t), Ω(s, t). The OCR reads it as '&' or '2'. Write: `\Omega`. (see PDF 26)
 - **ϑ, φ, ϱ (variant Greek)**: On PDF 90-91 theta is the script form ϑ, phi the open curly form φ, and rho the form with a curled tail ϱ. Write the variant forms. Write: `\vartheta, \varphi, \varrho`. (see PDF 90)
 - **old-style surd**: Radical sign with a vinculum over the whole radicand. Write: `\sqrt{\,}`. (see PDF 26)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.
